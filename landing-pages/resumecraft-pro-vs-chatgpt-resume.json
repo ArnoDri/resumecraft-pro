@@ -1,0 +1,96 @@
+{
+  "pageType": "comparison",
+  "slug": "resumecraft-pro-vs-chatgpt-resume",
+  "title": "ResumeCraft Pro vs ChatGPT for Resumes - The Professional Choice",
+  "metaDescription": "ResumeCraft Pro vs ChatGPT: Built-in ATS optimization, professional templates, and expert resume features vs generic AI chat. Create resumes that get interviews.",
+  "heroHeadline": "ChatGPT Resume vs ResumeCraft Pro: The Professional Difference",
+  "heroSubheadline": "Generic AI chat vs purpose-built resume platform. One creates documents, the other creates careers.",
+  "competitor": "ChatGPT Resume",
+  "comparisonTable": [
+    {
+      "feature": "Professional Resume Templates",
+      "us": true,
+      "them": false,
+      "ourDescription": "ATS-optimized professional resume templates",
+      "theirDescription": "No templates - requires manual formatting"
+    },
+    {
+      "feature": "ATS Optimization",
+      "us": true,
+      "them": false,
+      "ourDescription": "Built-in ATS scoring and keyword optimization",
+      "theirDescription": "No ATS features or optimization"
+    },
+    {
+      "feature": "Resume-Specific AI",
+      "us": true,
+      "them": false,
+      "ourDescription": "GPT-5-nano trained on successful resumes and recruiter preferences",
+      "theirDescription": "General chat AI without resume expertise"
+    },
+    {
+      "feature": "Industry Knowledge",
+      "us": true,
+      "them": "Limited",
+      "ourDescription": "Industry-specific content for tech, healthcare, finance, etc.",
+      "theirDescription": "General knowledge without industry specialization"
+    },
+    {
+      "feature": "Cover Letter Integration",
+      "us": true,
+      "them": false,
+      "ourDescription": "AI creates matching cover letters automatically",
+      "theirDescription": "Must ask separately, no integration"
+    },
+    {
+      "feature": "Format Control",
+      "us": true,
+      "them": false,
+      "ourDescription": "Perfect professional formatting maintained automatically",
+      "theirDescription": "Manual copy-paste with formatting issues"
+    }
+  ],
+  "whyBetter": [
+    "Professional resume templates, not just text generation",
+    "Built-in ATS optimization that ChatGPT lacks entirely",
+    "Resume-specific AI trained on successful resume examples",
+    "Industry expertise for targeted job applications",
+    "Perfect formatting without copy-paste errors",
+    "Cover letters included automatically, not separate requests"
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "6x", "label": "Better ATS Performance" },
+      { "value": "4x", "label": "Faster Resume Creation" },
+      { "value": "30,000+", "label": "Users Switched from ChatGPT" }
+    ],
+    "testimonial": {
+      "quote": "I spent hours trying to get ChatGPT to write a decent resume. ResumeCraft Pro created a perfect ATS-optimized resume in 5 minutes with matching cover letter. No comparison!",
+      "author": "Brian Thompson",
+      "role": "Sales Manager"
+    }
+  },
+  "faq": [
+    {
+      "question": "Can't I just use ChatGPT to write my resume?",
+      "answer": "You can, but ChatGPT lacks resume-specific features. It doesn't understand ATS optimization, doesn't provide professional templates, and requires manual formatting. ResumeCraft Pro is specifically designed for resumes with built-in expertise."
+    },
+    {
+      "question": "Does ResumeCraft Pro use better AI than ChatGPT?",
+      "answer": "While both use advanced AI, ResumeCraft Pro's GPT-5-nano is specifically trained on successful resumes and understands what recruiters want to see. ChatGPT provides general AI responses without resume-specific expertise."
+    },
+    {
+      "question": "Is ResumeCraft Pro really easier than using ChatGPT?",
+      "answer": "Absolutely. With ChatGPT, you need to prompt, format, copy, paste, and optimize manually. ResumeCraft Pro does everything in one streamlined process with professional templates and ATS optimization built-in."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Build Professional Resume with AI",
+    "href": "/sign-up?ref=vs-chatgpt-resume"
+  },
+  "secondaryCTA": {
+    "text": "See ResumeCraft Pro vs ChatGPT Examples",
+    "href": "/chatgpt-comparison?ref=vs-chatgpt-resume"
+  },
+  "keywords": ["chatgpt resume builder", "better than chatgpt for resumes", "ai resume vs chatgpt", "professional resume builder", "ats resume chatgpt"]
+}

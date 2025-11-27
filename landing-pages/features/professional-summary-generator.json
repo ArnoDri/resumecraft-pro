@@ -1,0 +1,137 @@
+{
+  "pageType": "feature",
+  "slug": "professional-summary-generator",
+  "title": "Professional Summary Generator - Compelling Resume Intros in Seconds | ResumeCraft Pro",
+  "metaDescription": "Create powerful professional summaries that grab recruiter attention. AI writes compelling resume introductions tailored to your industry and experience. Try free!",
+  "heroHeadline": "Write Compelling Professional Summaries Instantly",
+  "heroSubheadline": "AI crafts powerful resume introductions that showcase your value and make recruiters want to read more.",
+  "primaryCTA": {
+    "text": "Generate My Summary",
+    "href": "/sign-up?feature=summary-generator"
+  },
+  "secondaryCTA": {
+    "text": "See Example Summaries",
+    "href": "#examples"
+  },
+  "benefits": [
+    {
+      "title": "Industry-Specific Content",
+      "description": "AI understands your industry and creates summaries with the right terminology and focus areas.",
+      "icon": "briefcase"
+    },
+    {
+      "title": "Experience-Level Tailoring",
+      "description": "Whether entry-level or executive, AI adjusts tone, length, and focus to match your career stage.",
+      "icon": "user-graduate"
+    },
+    {
+      "title": "Keyword Optimization",
+      "description": "Includes industry keywords and skills that ATS systems and recruiters search for.",
+      "icon": "search"
+    },
+    {
+      "title": "Multiple Variations",
+      "description": "Generate 3-5 different summary styles to choose the one that best represents you.",
+      "icon": "layers"
+    },
+    {
+      "title": "Achievement Focused",
+      "description": "Highlights your biggest accomplishments and value proposition in the opening lines.",
+      "icon": "trophy"
+    },
+    {
+      "title": "Career Story Integration",
+      "description": "Weaves your experience into a compelling narrative that shows career progression and growth.",
+      "icon": "book-open"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "75,000+", "label": "Summaries Generated" },
+      { "value": "92%", "label": "User Satisfaction" },
+      { "value": "4.9/5", "label": "Summary Quality" },
+      { "value": "3x", "label": "More Profile Views" }
+    ],
+    "testimonial": {
+      "quote": "I struggled for weeks with my professional summary. AI generated 4 amazing options in 30 seconds, and the one I chose landed me my dream job!",
+      "author": "Amanda Foster",
+      "role": "HR Manager"
+    }
+  },
+  "summaryTypes": [
+    {
+      "type": "Executive Summary",
+      "description": "Strategic overview highlighting leadership, business impact, and vision for senior-level positions.",
+      "example": "Strategic executive with 15+ years driving digital transformation and revenue growth across multiple industries. Proven track record of leading teams of 200+ and delivering $50M+ in cost savings."
+    },
+    {
+      "type": "Professional Summary",
+      "description": "Balanced overview of skills, experience, and achievements for mid-career professionals.",
+      "example": "Results-driven marketing professional with 8+ years of experience developing campaigns that increase brand awareness by 40% and drive 25% revenue growth. Expert in digital strategy and team leadership."
+    },
+    {
+      "type": "Career Objective",
+      "description": "Forward-looking summary perfect for entry-level or career-change professionals.",
+      "example": "Motivated recent graduate with strong analytical skills and passion for data science. Seeking to apply academic knowledge and internship experience to drive insights and innovation in a data-focused role."
+    },
+    {
+      "type": "Qualifications Summary",
+      "description": "Skills-focused summary that highlights technical abilities and certifications.",
+      "example": "Certified Full Stack Developer with expertise in React, Node.js, and cloud technologies. 5+ years building scalable applications and leading development teams in agile environments."
+    }
+  ],
+  "howItWorks": [
+    {
+      "step": 1,
+      "title": "Enter Your Information",
+      "description": "Tell AI about your experience level, industry, key skills, and career achievements."
+    },
+    {
+      "step": 2,
+      "title": "Choose Summary Style",
+      "description": "Select from executive, professional, objective, or qualification-focused summary styles."
+    },
+    {
+      "step": 3,
+      "title": "Generate & Customize",
+      "description": "AI creates multiple professional summaries instantly. Edit and refine until perfect."
+    }
+  ],
+  "tips": [
+    {
+      "tip": "Keep It Concise",
+      "description": "Professional summaries should be 3-5 lines maximum - enough to intrigue but not overwhelm."
+    },
+    {
+      "tip": "Lead with Achievements",
+      "description": "Start with your most impressive accomplishment or metric to immediately grab attention."
+    },
+    {
+      "tip": "Include Keywords",
+      "description": "Make sure to include industry-specific keywords and skills relevant to your target roles."
+    },
+    {
+      "tip": "Show Career Progression",
+      "description": "Highlight how you've grown and taken on more responsibility throughout your career."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long should my professional summary be?",
+      "answer": "Professional summaries should be 3-5 lines long. Our AI automatically generates summaries with optimal length for maximum impact and readability."
+    },
+    {
+      "question": "Can AI generate summaries for career changers?",
+      "answer": "Absolutely! AI excels at creating career objective summaries that highlight transferable skills and explain career transitions effectively."
+    },
+    {
+      "question": "Do you offer summaries for my specific industry?",
+      "answer": "Yes! Our AI is trained on successful resumes across all industries including tech, healthcare, finance, creative, education, and many more."
+    },
+    {
+      "question": "Can I generate multiple versions for different jobs?",
+      "answer": "Definitely! Create unlimited professional summaries tailored to different job applications and industries with just a few clicks each."
+    }
+  ],
+  "keywords": ["professional summary generator", "resume summary examples", "career objective generator", "resume introduction", "professional profile summary", "resume opening statement"]
+}

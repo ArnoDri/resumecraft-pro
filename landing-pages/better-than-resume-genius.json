@@ -1,0 +1,96 @@
+{
+  "pageType": "comparison",
+  "slug": "better-than-resume-genius",
+  "title": "Why ResumeCraft Pro is Better Than Resume Genius in 2025",
+  "metaDescription": "ResumeCraft Pro beats Resume Genius with AI content generation, ATS optimization, free templates, and matching cover letters. Build better resumes faster!",
+  "heroHeadline": "ResumeCraft Pro: The Resume Genius Alternative That Gets You Hired",
+  "heroSubheadline": "Stop using outdated templates. Get AI-powered resumes that actually pass ATS and land interviews.",
+  "competitor": "Resume Genius",
+  "comparisonTable": [
+    {
+      "feature": "AI-Powered Content",
+      "us": true,
+      "them": false,
+      "ourDescription": "GPT-5-nano writes professional resume content tailored to your target job",
+      "theirDescription": "Generic templates require manual content writing"
+    },
+    {
+      "feature": "ATS Optimization Score",
+      "us": true,
+      "them": false,
+      "ourDescription": "Real-time ATS scoring with improvement suggestions",
+      "theirDescription": "No ATS optimization or scoring"
+    },
+    {
+      "feature": "Cover Letter Generation",
+      "us": true,
+      "them": false,
+      "ourDescription": "AI generates matching cover letters automatically",
+      "theirDescription": "Separate cover letter templates, no AI generation"
+    },
+    {
+      "feature": "Industry-Specific Content",
+      "us": true,
+      "them": false,
+      "ourDescription": "Content tailored for tech, healthcare, finance, education, and more",
+      "theirDescription": "One-size-fits-all professional templates"
+    },
+    {
+      "feature": "Free Resume Creation",
+      "us": true,
+      "them": false,
+      "ourDescription": "Create and download professional resumes completely free",
+      "theirDescription": "Subscription required for full access"
+    },
+    {
+      "feature": "Real-time Editing",
+      "us": true,
+      "them": true,
+      "ourDescription": "Live editing with instant AI suggestions and improvements",
+      "theirDescription": "Basic editing without AI assistance"
+    }
+  ],
+  "whyBetter": [
+    "AI writes your resume content - no more writer's block",
+    "ATS optimization ensures 90%+ pass rate with recruiters",
+    "Industry-specific content for your target role",
+    "Matching cover letters created automatically",
+    "Free professional resume creation - no subscription needed",
+    "Built for 2025 job market, not 2010 standards"
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "4x", "label": "Higher Interview Rate" },
+      { "value": "0$", "label": "Cost vs Resume Genius" },
+      { "value": "92%", "label": "ATS Success Rate" }
+    ],
+    "testimonial": {
+      "quote": "I used Resume Genius for 3 months with zero callbacks. Switched to ResumeCraft Pro and got 4 interviews in the first week. The AI content and ATS scoring made all the difference!",
+      "author": "Jennifer Wong",
+      "role": "Data Analyst"
+    }
+  },
+  "faq": [
+    {
+      "question": "How is ResumeCraft Pro really better than Resume Genius?",
+      "answer": "Resume Genius offers static templates, but ResumeCraft Pro provides AI content generation, ATS optimization, and industry-specific content. Most importantly, our users get significantly more interviews because their resumes are optimized for how recruiters actually screen candidates."
+    },
+    {
+      "question": "Can I import my Resume Genius resume?",
+      "answer": "Yes! You can copy-paste your existing resume content, and our AI will enhance it with better keywords, formatting, and ATS optimization. Many users report improving their old resumes in just a few minutes."
+    },
+    {
+      "question": "Is the free version actually usable?",
+      "answer": "Absolutely. Unlike Resume Genius which locks features behind subscriptions, ResumeCraft Pro offers complete resume creation, AI content generation, and downloads completely free. No hidden fees or feature restrictions."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Try ResumeCraft Pro Free - No Card",
+    "href": "/sign-up?ref=better-than-resume-genius"
+  },
+  "secondaryCTA": {
+    "text": "Import Your Existing Resume",
+    "href": "/import-resume?ref=better-than-resume-genius"
+  },
+  "keywords": ["resume genius alternative", "better than resume genius", "resume genius competitor", "free resume builder", "ai resume generator"]
+}

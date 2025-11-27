@@ -1,0 +1,154 @@
+{
+  "pageType": "feature",
+  "slug": "pdf-export-tools",
+  "title": "PDF Export Tools - Professional Resume Downloads | ResumeCraft Pro",
+  "metaDescription": "Export your resume as a perfect PDF every time. ATS-compatible, print-ready, and email-friendly PDF exports with one click. Professional formatting guaranteed!",
+  "heroHeadline": "Export Perfect PDFs Every Time",
+  "heroSubheadline": "Professional, ATS-compatible PDF exports that look great on screen and in print. Share your resume with confidence.",
+  "primaryCTA": {
+    "text": "Export My Resume PDF",
+    "href": "/sign-up?feature=pdf-export"
+  },
+  "secondaryCTA": {
+    "text": "See PDF Samples",
+    "href": "#samples"
+  },
+  "benefits": [
+    {
+      "title": "ATS-Optimized PDFs",
+      "description": "Export PDFs that are perfectly compatible with Applicant Tracking Systems and won't cause parsing errors.",
+      "icon": "check-circle"
+    },
+    {
+      "title": "Print-Ready Quality",
+      "description": "High-resolution 300 DPI exports that look professional when printed on any paper type.",
+      "icon": "printer"
+    },
+    {
+      "title": "Email-Friendly Size",
+      "description": "Optimized file sizes that email systems accept without bouncing or compression issues.",
+      "icon": "mail"
+    },
+    {
+      "title": "Multiple PDF Options",
+      "description": "Choose from standard, compact, or interactive PDF versions with different features.",
+      "icon": "layers"
+    },
+    {
+      "title": "Format Preservation",
+      "description": "Your resume looks exactly the same in PDF as it does in the editor - no surprises.",
+      "icon": "eye"
+    },
+    {
+      "title": "Batch Export",
+      "description": "Export multiple resume versions or different format variations in one click.",
+      "icon": "download"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "200,000+", "label": "PDFs Exported" },
+      { "value": "99.9%", "label": "Format Accuracy" },
+      { "value": "0", "label": "Export Errors" },
+      { "value": "4.9/5", "label": "Export Quality" }
+    ],
+    "testimonial": {
+      "quote": "The PDF export is flawless. My resume looks exactly the same online and in print, and it passes every ATS system I've applied through.",
+      "author": "Carlos Martinez",
+      "role": "Project Manager"
+    }
+  },
+  "exportOptions": [
+    {
+      "option": "Standard PDF",
+      "description": "Perfect balance of quality and file size. Ideal for most applications and ATS systems.",
+      "features": ["300 DPI", "Embedded fonts", "Optimized for ATS", "Small file size"],
+      "size": "~150KB"
+    },
+    {
+      "option": "High-Quality PDF",
+      "description": "Maximum resolution and quality. Best for printing and premium applications.",
+      "features": ["600 DPI", "Full font embedding", "Print optimization", "Professional quality"],
+      "size": "~500KB"
+    },
+    {
+      "option": "Interactive PDF",
+      "description": "Includes clickable links and interactive elements for digital applications.",
+      "features": ["Clickable email/LinkedIn", "Portfolio links", "Navigation bookmarks", "Digital optimization"],
+      "size": "~250KB"
+    },
+    {
+      "option": "Compact PDF",
+      "description": "Smallest file size while maintaining professional appearance.",
+      "features": ["200 DPI", "Optimized fonts", "Email friendly", "Fast loading"],
+      "size": "~75KB"
+    }
+  ],
+  "exportFeatures": [
+    {
+      "feature": "Custom Watermarks",
+      "description": "Add 'Confidential' or 'Draft' watermarks for internal review versions."
+    },
+    {
+      "feature": "Page Setup",
+      "description": "Control margins, page size, and orientation for specific requirements."
+    },
+    {
+      "feature": "Color Options",
+      "description": "Export in color, grayscale, or black & white depending on application needs."
+    },
+    {
+      "feature": "Version Control",
+      "description": "Automatically include version numbers and creation dates in the PDF footer."
+    },
+    {
+      "feature": "Security Settings",
+      "description": "Optional password protection and print restrictions for confidential versions."
+    },
+    {
+      "feature": "Metadata Optimization",
+      "description": "Includes proper title, author, and keywords for PDF search optimization."
+    }
+  ],
+  "technicalSpecs": [
+    {
+      "specification": "File Compatibility",
+      "value": "PDF 1.4+ compatible with all modern PDF readers and ATS systems"
+    },
+    {
+      "specification": "Font Handling",
+      "value": "Full font embedding ensures consistent appearance across all devices"
+    },
+    {
+      "specification": "Color Support",
+      "value": "RGB and CMYK color spaces for screen and print optimization"
+    },
+    {
+      "specification": "Compression",
+      "value": "Lossless compression maintains quality while optimizing file size"
+    },
+    {
+      "specification": "Standards",
+      "value": "Complies with PDF/A-1b for long-term archiving and ATS compatibility"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Will the PDF look the same on different computers?",
+      "answer": "Yes! We embed all fonts and use standard PDF specifications to ensure your resume looks identical on all devices and operating systems."
+    },
+    {
+      "question": "Are the PDFs ATS-compatible?",
+      "answer": "Absolutely! All PDF exports are specifically optimized for ATS systems with proper text encoding, no graphics overlays, and clean formatting."
+    },
+    {
+      "question": "Can I export multiple resume versions at once?",
+      "answer": "Yes! Use our batch export feature to create multiple versions or formats simultaneously, perfect for applying to different types of positions."
+    },
+    {
+      "question": "What's the maximum file size for email applications?",
+      "answer": "Our standard PDFs are typically 150-300KB, well below most email limits. We also offer a compact option under 100KB for strict email systems."
+    }
+  ],
+  "keywords": ["pdf export tools", "resume pdf download", "ats pdf export", "professional resume pdf", "print resume pdf", "resume file exporter"]
+}

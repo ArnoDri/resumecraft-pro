@@ -1,0 +1,98 @@
+{
+  "pageType": "problemSolution",
+  "slug": "stand-out-in-job-applications",
+  "title": "Stand Out in Job Applications - Get Noticed First | ResumeCraft Pro",
+  "metaDescription": "Stop blending in with hundreds of applicants. Our AI makes your application impossible to ignore. Be the resume recruiters remember and call first. Try free today!",
+  "heroHeadline": "Stop Being Invisible",
+  "heroSubheadline": "When you're one of 200 applicants, our AI makes sure you're the one they call first.",
+  "problem": {
+    "title": "The Application Pile Nightmare",
+    "description": "You know you're perfect for the job. But so are 199 other people. Your resume gets lost in a sea of similar qualifications.",
+    "painPoints": [
+      "Being just another face in a crowded applicant pool",
+      "Recruiters spending 6 seconds on your resume before moving on",
+      "Strong competition with similar experience levels",
+      "Not knowing how to differentiate yourself",
+      "Feeling like your achievements don't stand out",
+      "Getting overlooked despite being highly qualified"
+    ]
+  },
+  "solution": {
+    "title": "AI Creates Applications That Demand Attention",
+    "description": "Our AI has studied what makes applicants stand out in 50+ industries. It crafts your application to be memorable, impressive, and impossible to ignore.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Differentiation Analysis",
+        "description": "AI identifies your unique value propositions others don't have"
+      },
+      {
+        "step": 2,
+        "title": "Impact Storytelling",
+        "description": "Transform your experience into compelling narratives that stick"
+      },
+      {
+        "step": 3,
+        "title": "Visual Distinction",
+        "description": "Create resumes and applications that look different from the competition"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "title": "Memorable First Impression",
+      "description": "Make recruiters stop and really read your application instead of scanning",
+      "icon": "star"
+    },
+    {
+      "title": "Unique Value Proposition",
+      "description": "Highlight what makes you different from every other applicant",
+      "icon": "fingerprint"
+    },
+    {
+      "title": "Visual Impact",
+      "description": "Stand out with modern formatting and strategic design elements",
+      "icon": "eye"
+    },
+    {
+      "title": "Recall Factor",
+      "description": "Be the applicant recruiters remember when making decisions",
+      "icon": "brain"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "92%", "label": "Recruiter Recall Rate" },
+      { "value": "4x", "label": "More Likely to Remember" },
+      { "value": "#1", "label": "Position in Applicant List" }
+    ],
+    "testimonial": {
+      "quote": "Applied for a job with 500+ applicants. Recruiters told me my resume stood out so much they called me first. Got the job offer that week. ResumeCraft Pro is magic.",
+      "author": "Lisa K.",
+      "role": "Marketing Director"
+    }
+  },
+  "primaryCTA": {
+    "text": "Stand Out From Competition",
+    "href": "/sign-up?problem=stand-out"
+  },
+  "secondaryCTA": {
+    "text": "See Differentiation Examples",
+    "href": "#examples"
+  },
+  "faq": [
+    {
+      "question": "How do I stand out when I have similar experience to others?",
+      "answer": "Our AI identifies your unique achievements, skills, and experiences that differentiate you, then crafts compelling narratives that highlight what makes you special."
+    },
+    {
+      "question": "Won't standing out make me look unprofessional?",
+      "answer": "No, our AI helps you stand out through strategic differentiation and impact storytelling, not gimmicks. You'll appear more professional and memorable."
+    },
+    {
+      "question": "What if I'm in a competitive field with many qualified applicants?",
+      "answer": "Perfect. That's when standing out matters most. Our AI specializes in helping exceptional candidates differentiate themselves in crowded applicant pools."
+    }
+  ],
+  "keywords": ["stand out in job applications", "be unique applicant", "differentiate yourself", "ai resume builder", "impressive resume", "job application success"]
+}

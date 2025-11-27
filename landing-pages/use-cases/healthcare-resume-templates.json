@@ -1,0 +1,119 @@
+{
+  "pageType": "useCase",
+  "slug": "healthcare-resume-templates",
+  "title": "Healthcare Resume Templates - Medical Professional Resume | ResumeCraft Pro",
+  "metaDescription": "Healthcare professional? Our AI creates ATS-compliant healthcare resumes with certifications, clinical experience, and patient care achievements. Start your healthcare career!",
+  "heroHeadline": "Healthcare Excellence, Professionally Documented",
+  "heroSubheadline": "AI-powered resume builder specifically designed for healthcare professionals and medical careers",
+  "targetAudience": "Healthcare Professionals & Medical Staff",
+  "painPoints": [
+    "Medical certifications hard to display properly",
+    "Clinical experience doesn't translate to business impact",
+    "Patient care achievements hard to quantify",
+    "Healthcare-specific ATS requirements",
+    "Compliance and regulatory language needed"
+  ],
+  "solutions": [
+    {
+      "pain": "Medical certifications hard to display properly",
+      "solution": "AI formats and prioritizes healthcare certifications, licenses, and credentials according to industry standards"
+    },
+    {
+      "pain": "Clinical experience doesn't translate to business impact",
+      "solution": "AI translates patient care outcomes into measurable improvements and organizational value"
+    },
+    {
+      "pain": "Patient care achievements hard to quantify",
+      "solution": "AI quantifies clinical outcomes, patient satisfaction scores, and quality improvements"
+    }
+  ],
+  "primaryCTA": {
+    "text": "Create Healthcare Resume",
+    "href": "/sign-up?use-case=healthcare"
+  },
+  "secondaryCTA": {
+    "text": "View Medical Examples",
+    "href": "#examples"
+  },
+  "benefits": [
+    {
+      "title": "Certification Showcase",
+      "description": "Properly formatted medical licenses, certifications, and continuing education credits",
+      "icon": "shield-check"
+    },
+    {
+      "title": "Clinical Impact Quantification",
+      "description": "Transforms patient care into measurable outcomes and quality metrics",
+      "icon": "heart"
+    },
+    {
+      "title": "Healthcare Compliance",
+      "description": "Includes HIPAA, OSHA, and regulatory compliance language employers seek",
+      "icon": "file-check"
+    },
+    {
+      "title": "Specialty-Specific Content",
+      "description": "Tailored content for nurses, doctors, therapists, administrators, and technicians",
+      "icon": "stethoscope"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "12,000+", "label": "Healthcare Professionals" },
+      { "value": "91%", "label": "Clinical Placement Rate" },
+      { "value": "4.8/5", "label": "Medical Rating" },
+      { "value": "50+", "label": "Healthcare Specialties" }
+    ],
+    "testimonial": {
+      "quote": "As a registered nurse, I struggled to show my value beyond basic duties. ResumeCraft Pro helped me quantify patient outcomes and quality improvements. Got promoted to Charge Nurse!",
+      "author": "Emily Rodriguez, RN",
+      "role": "Charge Nurse"
+    }
+  },
+  "features": [
+    "Medical license verification format",
+    "Clinical skills assessment",
+    "Patient care metrics tracking",
+    "Healthcare keyword optimization",
+    "Compliance documentation",
+    "Specialty-specific templates"
+  ],
+  "faq": [
+    {
+      "question": "How do I list medical licenses and certifications?",
+      "answer": "Our AI formats healthcare credentials according to industry standards, including license numbers, expiration dates, and state certifications in the proper order."
+    },
+    {
+      "question": "Can you help with different healthcare specialties?",
+      "answer": "Yes! We have specialized templates for nurses, physicians, therapists, medical technicians, healthcare administrators, and allied health professionals."
+    },
+    {
+      "question": "How do you quantify patient care achievements?",
+      "answer": "The AI helps you document patient satisfaction scores, care outcome improvements, reduced readmission rates, and quality metrics that demonstrate your clinical impact."
+    },
+    {
+      "question": "Should I include compliance training?",
+      "answer": "Absolutely! Our AI includes HIPAA, OSHA, BCLS/ACLS, and other mandatory healthcare certifications that employers require and value."
+    },
+    {
+      "question": "Can you help with healthcare leadership resumes?",
+      "answer": "Yes! For healthcare administrators and managers, our AI focuses on departmental improvements, cost savings, patient experience enhancements, and team leadership metrics."
+    }
+  ],
+  "keywords": [
+    "healthcare resume builder",
+    "medical professional resume maker",
+    "nurse resume generator",
+    "healthcare ATS optimization",
+    "clinical resume service",
+    "medical resume templates online"
+  ],
+  "targetKeywords": [
+    "how to write healthcare resume",
+    "nurse resume template maker",
+    "doctor resume writing service",
+    "healthcare professional resume builder",
+    "medical staff resume creator",
+    "clinical skills resume maker"
+  ]
+}

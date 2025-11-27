@@ -1,0 +1,184 @@
+{
+  "pageType": "feature",
+  "slug": "multi-format-export",
+  "title": "Multi-Format Export - PDF, Word, HTML & More | ResumeCraft Pro",
+  "metaDescription": "Export your resume in any format needed. PDF, Word, HTML, plain text, and more. ATS-compatible and application-ready formats for every situation. Try free!",
+  "heroHeadline": "Export Your Resume in Any Format",
+  "heroSubheadline": "From ATS-optimized PDFs to editable Word docs. Perfect formatting for every application system and requirement.",
+  "primaryCTA": {
+    "text": "Export in All Formats",
+    "href": "/sign-up?feature=multi-format-export"
+  },
+  "secondaryCTA": {
+    "text": "See Format Examples",
+    "href": "#examples"
+  },
+  "benefits": [
+    {
+      "title": "7+ Export Formats",
+      "description": "PDF, Word, HTML, Plain Text, RTF, LaTeX, and Google Docs compatible formats.",
+      "icon": "file-text"
+    },
+    {
+      "title": "One-Click Export",
+      "description": "Export to any format instantly without losing formatting or content quality.",
+      "icon": "download"
+    },
+    {
+      "title": "Format-Specific Optimization",
+      "description": "Each export is optimized for its intended use - ATS, editing, web, or print.",
+      "icon": "settings"
+    },
+    {
+      "title": "Perfect Formatting Preservation",
+      "description": "Your resume looks perfect in every format with no layout issues or text reflow.",
+      "icon": "eye"
+    },
+    {
+      "title": "Application System Compatibility",
+      "description": "Formats work with all major job application systems and company portals.",
+      "icon": "check-circle"
+    },
+    {
+      "title": "Batch Export Options",
+      "description": "Export your resume in multiple formats simultaneously for maximum flexibility.",
+      "icon": "layers"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "7", "label": "Export Formats" },
+      { "value": "99.8%", "label": "Format Compatibility" },
+      { "value": "250,000+", "label": "Multi-Format Exports" },
+      { "value": "4.9/5", "label": "Export Satisfaction" }
+    ],
+    "testimonial": {
+      "quote": "The multi-format export saved my application! The company required a specific Word format, and ResumeCraft Pro exported it perfectly while other tools failed.",
+      "author": "Thomas Wilson",
+      "role": "Financial Analyst"
+    }
+  },
+  "exportFormats": [
+    {
+      "format": "PDF (ATS-Optimized)",
+      "description": "Professional PDF perfect for most applications and ATS systems",
+      "bestFor": "Online job applications, email submissions, ATS systems",
+      "features": ["300 DPI resolution", "Embedded fonts", "Small file size", "Perfect formatting"],
+      "fileSize": "~150KB"
+    },
+    {
+      "format": "Microsoft Word (.docx)",
+      "description": "Fully editable Word document maintaining perfect formatting",
+      "bestFor": "Applications requiring Word format, recruiter editing",
+      "features": ["Editable content", "Customizable formatting", "Compatible with all Word versions", "Print-ready"],
+      "fileSize": "~200KB"
+    },
+    {
+      "format": "HTML Web Format",
+      "description": "Web-ready HTML perfect for online portfolios and email signatures",
+      "bestFor": "Personal websites, LinkedIn profile sections, email links",
+      "features": ["Responsive design", "Clickable links", "SEO optimized", "Mobile friendly"],
+      "fileSize": "~50KB"
+    },
+    {
+      "format": "Plain Text (.txt)",
+      "description": "Clean text format for strict application systems and databases",
+      "bestFor": "Database uploads, basic forms, text-only applications",
+      "features": ["Universal compatibility", "ASCII encoded", "Line-break optimized", "No formatting issues"],
+      "fileSize": "~10KB"
+    },
+    {
+      "format": "Rich Text Format (.rtf)",
+      "description": "Cross-platform format with basic formatting preservation",
+      "bestFor": "Older application systems, cross-platform sharing",
+      "features": ["Basic formatting", "Universal compatibility", "Lightweight", "Widely supported"],
+      "fileSize": "~100KB"
+    },
+    {
+      "format": "LaTeX (.tex)",
+      "description": "Academic and technical format for scholarly applications",
+      "bestFor": "Academic positions, research applications, technical roles",
+      "features": ["Professional typesetting", "Mathematical formulas", "Bibliography support", "Print-perfect"],
+      "fileSize": "~25KB"
+    },
+    {
+      "format": "Google Docs Compatible",
+      "description": "Format optimized for importing into Google Docs",
+      "bestFor": "Collaboration, cloud editing, Google Workspace users",
+      "features": ["Direct import", "Maintains formatting", "Shareable", "Cloud accessible"],
+      "fileSize": "~150KB"
+    }
+  ],
+  "useCases": [
+    {
+      "scenario": "Online Job Applications",
+      "recommendedFormats": ["PDF (ATS-Optimized)", "Plain Text"],
+      "reasoning": "Most online systems prefer ATS-compatible PDFs or plain text for database processing"
+    },
+    {
+      "scenario": "Recruiter Email Submissions",
+      "recommendedFormats": ["PDF (ATS-Optimized)", "Microsoft Word"],
+      "reasoning": "Recruiters prefer professional PDFs but appreciate editable Word documents for their systems"
+    },
+    {
+      "scenario": "Company Career Portals",
+      "recommendedFormats": ["PDF", "Plain Text", "Microsoft Word"],
+      "reasoning": "Different portals have different requirements - have all formats ready"
+    },
+    {
+      "scenario": "Personal Website/Portfolio",
+      "recommendedFormats": ["HTML Web Format", "PDF"],
+      "reasoning": "HTML integrates seamlessly into websites while PDF serves as downloadable version"
+    },
+    {
+      "scenario": "Academic Applications",
+      "recommendedFormats": ["PDF", "LaTeX", "Microsoft Word"],
+      "reasoning": "Academic institutions often prefer PDF or LaTeX for professional document formatting"
+    }
+  ],
+  "exportFeatures": [
+    {
+      "feature": "Smart Format Detection",
+      "description": "AI analyzes application requirements and suggests the best format to use"
+    },
+    {
+      "feature": "Custom Format Settings",
+      "description": "Adjust margins, fonts, and layout specific to each export format"
+    },
+    {
+      "feature": "Format-Specific Optimization",
+      "description": "Each export is optimized for its intended use case and platform requirements"
+    },
+    {
+      "feature": "Instant Preview",
+      "description": "Preview exactly how your resume will look in each format before exporting"
+    },
+    {
+      "feature": "Metadata Inclusion",
+      "description": "Automatically includes name, contact info, and keywords appropriate to each format"
+    },
+    {
+      "feature": "Quality Assurance",
+      "description": "Automatic validation ensures exports meet professional and ATS standards"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which format should I use for most job applications?",
+      "answer": "PDF (ATS-Optimized) is the best choice for 95% of applications. It maintains formatting perfectly and passes ATS systems reliably."
+    },
+    {
+      "question": "Do I lose any formatting when exporting to different formats?",
+      "answer": "No! Our smart export technology preserves formatting perfectly across all formats. Each format is optimized for its specific use while maintaining visual integrity."
+    },
+    {
+      "question": "Can I export in multiple formats at once?",
+      "answer": "Yes! Use our batch export feature to create all formats simultaneously, perfect for having options ready for different application requirements."
+    },
+    {
+      "question": "Are all formats ATS-compatible?",
+      "answer": "PDF, Plain Text, and RTF are fully ATS-compatible. Word and HTML are ATS-friendly but may require minor adjustments depending on the system."
+    }
+  ],
+  "keywords": ["multi format export", "resume export formats", "pdf word export", "ats resume formats", "resume file types", "professional resume download"]
+}

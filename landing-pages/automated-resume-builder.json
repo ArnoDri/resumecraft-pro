@@ -1,0 +1,94 @@
+{
+  "pageType": "problemSolution",
+  "slug": "automated-resume-builder",
+  "title": "Automated Resume Builder - Zero Effort, Perfect Results | ResumeCraft Pro",
+  "metaDescription": "The only fully automated resume builder that creates perfect resumes without any work. AI writes, formats, and optimizes everything. Just sign up and get hired. Try free!",
+  "heroHeadline": "Your Resume Builds Itself",
+  "heroSubheadline": "Zero typing, zero formatting, zero stress. Just perfect resumes, automatically.",
+  "problem": {
+    "title": "Building a Resume is Tedious and Time-Consuming",
+    "description": "You have better things to do than spend hours formatting documents, writing bullet points, and optimizing keywords. You need a resume that just works.",
+    "painPoints": [
+      "Hours spent on formatting and layout",
+      "Trying to remember dates and details from old jobs",
+      "Struggling to write compelling achievement statements",
+      "Dealing with font issues and alignment problems",
+      "Creating multiple versions for different applications",
+      "Constant updates and maintenance"
+    ]
+  },
+  "solution": {
+    "title": "The Resume That Builds and Updates Itself",
+    "description": "Our AI doesn't just help you build a resume - it does everything for you automatically, even keeping it updated with new skills and achievements.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "AI Information Gathering",
+        "description": "Simply provide basic info or link your LinkedIn - AI handles the rest"
+      },
+      {
+        "step": 2,
+        "title": "Automated Generation",
+        "description": "Resume content, formatting, and optimization created automatically"
+      },
+      {
+        "step": 3,
+        "title": "Smart Maintenance",
+        "description": "AI keeps your resume fresh with new skills and achievements"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "title": "Zero Manual Work",
+      "description": "No typing, formatting, or writing required from you",
+      "icon": "robot"
+    },
+    {
+      "title": "Auto-Optimization",
+      "description": "Resume automatically adapts to job requirements and industry trends",
+      "icon": "sync"
+    },
+    {
+      "title": "Multiple Variations",
+      "description": "AI creates different versions for different job applications automatically",
+      "icon": "clone"
+    },
+    {
+      "title": "Career Growth Tracking",
+      "description": "Resume evolves as you gain new skills and experiences",
+      "icon": "chart-line"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "100%", "label": "Automated Process" },
+      { "value": "2 minutes", "label": "Time to Complete" },
+      { "value": "10x", "label": "Faster Than Manual" }
+    ],
+    "testimonial": {
+      "quote": "I hate admin work. Thought I'd have to spend hours on my resume. ResumeCraft Pro literally built it for me while I made coffee. Got 4 interviews first week.",
+      "author": "Chris P.",
+      "role": "Data Analyst"
+    }
+  },
+  "primaryCTA": {
+    "text": "Build My Resume Automatically",
+    "href": "/sign-up?problem=automated-builder"
+  },
+  "secondaryCTA": {
+    "text": "See Automation Demo",
+    "href": "#demo"
+  },
+  "faq": [
+    {
+      "question": "How automated is the resume building process?",
+      "answer": "Completely automated. You provide basic information, and our AI handles all writing, formatting, optimization, and even creates multiple versions for different applications."
+    },
+    {
+      "question": "Do I need to provide all my work history?",
+      "description": "Nope. Just basic information or link your LinkedIn profile. The AI handles everything else automatically."
+    }
+  ],
+  "keywords": ["automated resume builder", "automatic resume creator", "ai resume generator", "no effort resume", "smart resume builder", "resume automation"]
+}

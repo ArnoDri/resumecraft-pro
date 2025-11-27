@@ -1,0 +1,79 @@
+{
+  "pageType": "industry",
+  "slug": "business-analyst-resume-generator",
+  "title": "Business Analyst Resume Generator - Process Improvement Experts | ResumeCraft Pro",
+  "metaDescription": "Create professional business analyst resumes. Showcase process optimization, requirements gathering, and stakeholder management skills. ATS-friendly templates.",
+  "heroHeadline": "AI Resume Builder for Business Analysts & Process Improvement Experts",
+  "heroSubheadline": "Build compelling business analyst resumes that highlight your analytical skills, process improvements, and business transformation achievements.",
+  "targetAudience": "Business Analysts, Process Improvement Experts, Systems Analysts",
+  "industrySpecificBenefits": [
+    {
+      "title": "Process Improvement Metrics",
+      "description": "Quantify your efficiency gains, cost reductions, and process optimization successes in measurable business terms."
+    },
+    {
+      "title": "Requirements Gathering Showcase",
+      "description": "Highlight your stakeholder management, business requirements documentation, and technical translation expertise."
+    },
+    {
+      "title": "Data Analysis Achievements",
+      "description": "Present your business intelligence, data-driven insights, and analytical methodology implementations."
+    },
+    {
+      "title": "Project Delivery Impact",
+      "description": "Showcase your successful project deliveries, timeline improvements, and cross-functional collaboration successes."
+    }
+  ],
+  "keyFeatures": [
+    "Business process optimization",
+    "Requirements documentation highlights",
+    "Stakeholder management achievements",
+    "Data analysis and reporting",
+    "System implementation successes",
+    "Change management impact"
+  ],
+  "caseStudy": {
+    "company": "Senior Business Analyst at Fortune 500",
+    "result": "Showcased process improvements saving $1.2M annually, received consulting firm offers",
+    "metric": "40% efficiency improvement highlighted"
+  },
+  "socialProof": {
+    "stats": [
+      { "value": "9,800+", "label": "Business Analyst Resumes" },
+      { "value": "89%", "label": "Analytics Role Success" },
+      { "value": "4.8/5", "label": "Business Analyst Rating" }
+    ],
+    "testimonial": {
+      "quote": "The AI helped me translate my business process improvements into quantifiable business impact. Recruiters specifically mentioned how impressed they were with my cost savings and efficiency metrics!",
+      "author": "Marcus Johnson",
+      "role": "Senior Business Analyst"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How does it optimize business analyst achievements?",
+      "answer": "Our AI helps you quantify process improvements, cost savings, efficiency gains, and business impact in measurable terms that recruiters and hiring managers understand."
+    },
+    {
+      "question": "Can it handle different business analysis specializations?",
+      "answer": "Yes. We have templates for IT business analysts, financial analysts, systems analysts, and process improvement specialists with relevant terminology."
+    },
+    {
+      "question": "How does it showcase requirements gathering?",
+      "answer": "The templates highlight your stakeholder management, business requirements documentation, technical translation, and project delivery successes."
+    },
+    {
+      "question": "Is it suitable for entry-level business analysts?",
+      "answer": "Absolutely. We help entry-level business analysts highlight internships, academic projects, relevant certifications, and transferable skills effectively."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Generate Business Analyst Resume",
+    "href": "/sign-up?industry=business-analysis"
+  },
+  "secondaryCTA": {
+    "text": "View Business Analyst Examples",
+    "href": "#examples"
+  },
+  "keywords": ["business analyst resume generator", "process improvement resume template", "systems analyst resume builder", "business intelligence resume ai", "requirements gathering resume optimizer"]
+}

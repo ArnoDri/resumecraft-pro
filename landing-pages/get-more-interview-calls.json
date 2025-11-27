@@ -1,0 +1,98 @@
+{
+  "pageType": "problemSolution",
+  "slug": "get-more-interview-calls",
+  "title": "Get More Interview Calls - 5x Response Rate | ResumeCraft Pro",
+  "metaDescription": "Stop sending applications into a black hole. Our AI-optimized resumes get 5x more interview calls. Real results, guaranteed. Start getting callbacks today!",
+  "heroHeadline": "Your Phone Will Finally Ring",
+  "heroSubheadline": "Stop the application silence. Get the interview calls you deserve with AI-powered resumes.",
+  "problem": {
+    "title": "The Ghosting Epidemic",
+    "description": "You send perfect applications. Great experience. Strong qualifications. Then... nothing. The phone never rings. The emails never come.",
+    "painPoints": [
+      "Applying to dozens of jobs with zero responses",
+      "Checking email obsessively for interview invitations",
+      "Wondering if recruiters even see your application",
+      "Feeling invisible to hiring managers",
+      "Questioning if you're qualified for any job",
+      "The silence after applications is deafening"
+    ]
+  },
+  "solution": {
+    "title": "AI-Optimized Resumes That Actually Get Responses",
+    "description": "Our AI has analyzed 500,000+ successful job applications. It knows exactly what makes recruiters pick up the phone and call you.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Response Rate Analysis",
+        "description": "AI identifies why your current applications get ignored"
+      },
+      {
+        "step": 2,
+        "title": "Interview Optimization",
+        "description": "Resume rewritten specifically to generate interview calls"
+      },
+      {
+        "step": 3,
+        "title": "Application Strategy",
+        "description": "Know exactly when and how to apply for maximum responses"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "title": "5x More Callbacks",
+      "description": "Increase your interview response rate by 500% with optimized resumes",
+      "icon": "phone-volume"
+    },
+    {
+      "title": "ATS Beating Content",
+      "description": "Get past automated systems to reach actual human recruiters",
+      "icon": "shield-check"
+    },
+    {
+      "title": "Recruiter Magnets",
+      "description": "Create resumes that make recruiters excited to call you",
+      "icon": "magnet"
+    },
+    {
+      "title": "Call-Ready Materials",
+      "description": "Everything you need for successful phone interviews included",
+      "icon": "headset"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "87%", "label": "Increase in Interview Calls" },
+      { "value": "4.5x", "label": "Higher Response Rate" },
+      { "value": "24 hours", "label": "Average First Call" }
+    ],
+    "testimonial": {
+      "quote": "Applied to 40 jobs over 2 months with 0 calls. Used ResumeCraft Pro, sent 5 applications with the new resume. Got 4 interview calls in 3 days. Unbelievable.",
+      "author": "Michael B.",
+      "role": "Software Engineer"
+    }
+  },
+  "primaryCTA": {
+    "text": "Get More Interview Calls Now",
+    "href": "/sign-up?problem=get-calls"
+  },
+  "secondaryCTA": {
+    "text": "Free Response Rate Check",
+    "href": "#check"
+  },
+  "faq": [
+    {
+      "question": "Why am I not getting interview calls with good experience?",
+      "answer": "Good experience gets filtered out by ATS systems if your resume isn't optimized correctly. Our AI ensures your resume reaches human recruiters and compels them to call you."
+    },
+    {
+      "question": "How quickly will I start getting interview calls?",
+      "answer": "Most users start receiving interview calls within 1-3 days of sending applications with AI-optimized resumes."
+    },
+    {
+      "question": "What if I still don't get calls after using this?",
+      "answer": "We offer a guarantee - if you don't see increased interview responses within 30 days, we'll refund your subscription and help optimize further."
+    }
+  ],
+  "keywords": ["get more interview calls", "more callbacks", "resume for interviews", "ai resume builder", "interview optimization", "job application responses"]
+}

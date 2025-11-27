@@ -1,0 +1,114 @@
+{
+  "pageType": "feature",
+  "slug": "ai-content-optimization",
+  "title": "AI Content Optimization - Make Your Resume 10x More Effective | ResumeCraft Pro",
+  "metaDescription": "Transform your resume content with AI optimization. Improve wording, impact, and ATS compatibility. Get 3x more interviews with optimized content. Try free!",
+  "heroHeadline": "Transform Your Resume Content with AI",
+  "heroSubheadline": "Turn good resumes into great ones. AI optimizes every word for maximum impact and ATS compatibility.",
+  "primaryCTA": {
+    "text": "Optimize My Resume Now",
+    "href": "/sign-up?feature=ai-optimization"
+  },
+  "secondaryCTA": {
+    "text": "See Before/After Examples",
+    "href": "#examples"
+  },
+  "benefits": [
+    {
+      "title": "Impact Word Enhancement",
+      "description": "AI replaces weak words with powerful action verbs that demonstrate leadership and achievement.",
+      "icon": "arrow-up"
+    },
+    {
+      "title": "Quantification Suggestions",
+      "description": "Transform vague statements into measurable achievements with numbers, percentages, and metrics.",
+      "icon": "chart-line"
+    },
+    {
+      "title": "ATS Keyword Optimization",
+      "description": "Identify and add the exact keywords recruiters and ATS systems are looking for in your industry.",
+      "icon": "search"
+    },
+    {
+      "title": "Achievement Reframing",
+      "description": "Turn job duties into impressive accomplishments that show your value and impact.",
+      "icon": "trophy"
+    },
+    {
+      "title": "Industry-Specific Language",
+      "description": "AI uses the terminology and phrasing that resonates with hiring managers in your field.",
+      "icon": "briefcase"
+    },
+    {
+      "title": "Readability Scoring",
+      "description": "Optimize sentence structure and length for maximum readability and impact.",
+      "icon": "book-open"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "87%", "label": "Content Improvement" },
+      { "value": "3x", "label": "More Interview Calls" },
+      { "value": "4.9/5", "label": "Optimization Rating" },
+      { "value": "40,000+", "label": "Resumes Optimized" }
+    ],
+    "testimonial": {
+      "quote": "The AI optimization transformed my resume completely. It changed how I described my experience and I started getting callbacks immediately. Game changer!",
+      "author": "David Martinez",
+      "role": "Sales Director"
+    }
+  },
+  "optimizationAreas": [
+    {
+      "area": "Professional Summary",
+      "before": "Experienced manager with good communication skills",
+      "after": "Strategic leader with 10+ years experience driving 25% revenue growth through cross-functional team leadership"
+    },
+    {
+      "area": "Experience Bullet Points",
+      "before": "Responsible for managing projects and teams",
+      "after": "Led cross-functional teams of 15+ to deliver 50+ projects on time, achieving 98% client satisfaction rate"
+    },
+    {
+      "area": "Skills Section",
+      "before": "Good at Microsoft Office and communication",
+      "after": "Advanced proficiency in Office 365 Suite, Power BI, and stakeholder communication with proven track record"
+    }
+  ],
+  "howItWorks": [
+    {
+      "step": 1,
+      "title": "Upload Your Resume",
+      "description": "Paste your current resume content or upload an existing document for analysis."
+    },
+    {
+      "step": 2,
+      "title": "AI Analysis & Optimization",
+      "description": "GPT-5-nano analyzes every word and suggests improvements for impact and ATS compatibility."
+    },
+    {
+      "step": 3,
+      "title": "Apply Optimizations",
+      "description": "Review suggestions and apply changes with one click to transform your resume content."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much can AI really improve my resume content?",
+      "answer": "Our users see an average 87% improvement in content quality. AI transforms passive language into active achievements, adds quantifiable results, and optimizes for ATS systems."
+    },
+    {
+      "question": "Will my resume still sound like me?",
+      "answer": "Yes! AI enhances your voice while maintaining your authentic style. You have full control to accept, reject, or modify any suggestions."
+    },
+    {
+      "question": "Does this work for all industries and career levels?",
+      "answer": "Absolutely! AI is trained on successful resumes across all industries and career levels, from entry-level to executive positions."
+    },
+    {
+      "question": "How does this compare to professional resume writers?",
+      "answer": "AI optimization is faster, more affordable, and available 24/7. While professional writers charge hundreds, our AI provides instant optimization with proven results."
+    }
+  ],
+  "keywords": ["ai content optimization", "resume content improvement", "ats keyword optimization", "resume impact words", "resume achievement writing", "professional resume enhancement"]
+}

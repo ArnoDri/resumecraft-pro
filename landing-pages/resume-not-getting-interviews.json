@@ -1,0 +1,97 @@
+{
+  "pageType": "problemSolution",
+  "slug": "resume-not-getting-interviews",
+  "title": "Resume Not Getting Interviews? Here's Why | ResumeCraft Pro",
+  "metaDescription": "Stop wondering why your resume gets ignored. Our AI reveals exactly what's wrong and fixes it instantly. More interviews guaranteed or your money back. Try free!",
+  "heroHeadline": "Stop the Interview Silence",
+  "heroSubheadline": "Your resume has hidden problems. Our AI finds and fixes them in minutes.",
+  "problem": {
+    "title": "The Frustration of No Interview Calls",
+    "description": "You've applied to 50+ jobs. Perfect match. Great experience. Still... nothing. The silence is crushing your confidence.",
+    "painPoints": [
+      "Applying daily with zero responses",
+      "Watching less qualified candidates get interviews",
+      "Doubting your skills and experience",
+      "Wasting hours on applications that go nowhere",
+      "Feeling stuck in your job search"
+    ]
+  },
+  "solution": {
+    "title": "AI Uncovers Why Recruiters Ignore Your Resume",
+    "description": "Our AI analyzes your resume against 500+ real hiring decisions to reveal exactly why you're not getting interviews.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Resume Diagnosis",
+        "description": "AI scans your resume for 30+ red flags that trigger instant rejection"
+      },
+      {
+        "step": 2,
+        "title": "Personalized Fix Plan",
+        "description": "Get specific improvements based on your target roles and experience"
+      },
+      {
+        "step": 3,
+        "title": "Instant Implementation",
+        "description": "Apply AI-generated changes that recruiters actually want to see"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "title": "ATS Score Analysis",
+      "description": "See exactly how your resume scores against job descriptions",
+      "icon": "chart-bar"
+    },
+    {
+      "title": "Recruiter Insights",
+      "description": "Learn what makes recruiters skip your resume in 6 seconds",
+      "icon": "search"
+    },
+    {
+      "title": "Keyword Optimization",
+      "description": "Add the exact keywords hiring managers are searching for",
+      "icon": "key"
+    },
+    {
+      "title": "Competition Analysis",
+      "description": "See how your resume compares to successful applicants",
+      "icon": "users"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "87%", "label": "Increase in Interviews" },
+      { "value": "4.5x", "label": "Higher Response Rate" },
+      { "value": "2 weeks", "label": "Average Time to Interview" }
+    ],
+    "testimonial": {
+      "quote": "Applied to 100 jobs with 2 interviews. Used ResumeCraft Pro, fixed my resume, got 8 interviews in 2 weeks. Unbelievable difference.",
+      "author": "Jessica L.",
+      "role": "Marketing Manager"
+    }
+  },
+  "primaryCTA": {
+    "text": "Get More Interviews Now",
+    "href": "/sign-up?problem=no-interviews"
+  },
+  "secondaryCTA": {
+    "text": "Free Resume Analysis",
+    "href": "#analysis"
+  },
+  "faq": [
+    {
+      "question": "Why am I not getting interviews with good experience?",
+      "answer": "Even great experience gets overlooked if your resume has formatting issues, wrong keywords, or doesn't match ATS requirements. Our AI fixes these problems."
+    },
+    {
+      "question": "How quickly will I see results?",
+      "answer": "Most users start getting interview calls within 1-2 weeks after fixing their resume with our AI. Some see results in just days."
+    },
+    {
+      "question": "What if my resume still doesn't get interviews?",
+      "answer": "We offer a money-back guarantee. If you don't see more interview responses within 30 days, we'll refund your subscription."
+    }
+  ],
+  "keywords": ["resume not getting interviews", "no interview calls", "resume rejected", "ai resume builder", "resume optimization", "job search help"]
+}

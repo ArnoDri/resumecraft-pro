@@ -1,0 +1,96 @@
+{
+  "pageType": "comparison",
+  "slug": "resumecraft-pro-vs-indeed-resume-builder",
+  "title": "ResumeCraft Pro vs Indeed Resume Builder - Which Gets More Interviews?",
+  "metaDescription": "ResumeCraft Pro vs Indeed Resume Builder: AI content generation vs basic templates. ResumeCraft Pro offers ATS optimization and better formatting. Compare now!",
+  "heroHeadline": "Indeed Resume Builder vs ResumeCraft Pro: The 2025 Comparison",
+  "heroSubheadline": "Basic templates vs AI-powered resumes with ATS optimization. One gets you seen, the other gets you hired.",
+  "competitor": "Indeed Resume Builder",
+  "comparisonTable": [
+    {
+      "feature": "AI Content Generation",
+      "us": true,
+      "them": false,
+      "ourDescription": "GPT-5-nano writes professional, keyword-optimized resume content",
+      "theirDescription": "Basic templates requiring manual content writing"
+    },
+    {
+      "feature": "ATS Optimization",
+      "us": true,
+      "them": false,
+      "ourDescription": "Advanced ATS scoring and optimization for recruiter screening",
+      "theirDescription": "No ATS optimization features"
+    },
+    {
+      "feature": "Industry-Specific Templates",
+      "us": true,
+      "them": false,
+      "ourDescription": "Templates designed for tech, healthcare, finance, and specific roles",
+      "theirDescription": "Generic one-size-fits-all templates"
+    },
+    {
+      "feature": "Cover Letter Integration",
+      "us": true,
+      "them": false,
+      "ourDescription": "AI generates matching cover letters automatically",
+      "theirDescription": "No cover letter features"
+    },
+    {
+      "feature": "Export Flexibility",
+      "us": true,
+      "them": false,
+      "ourDescription": "Multiple format exports with ATS-friendly PDFs",
+      "theirDescription": "Limited to Indeed platform only"
+    },
+    {
+      "feature": "Privacy & Data Control",
+      "us": true,
+      "them": false,
+      "ourDescription": "Your resume stays private until you choose to share",
+      "theirDescription": "Data shared with Indeed for job matching"
+    }
+  ],
+  "whyBetter": [
+    "AI writes compelling resume content tailored to your target job",
+    "ATS optimization ensures your resume passes recruiter screening",
+    "Industry-specific templates for better job targeting",
+    "Professional cover letters included automatically",
+    "Use your resume anywhere, not just on Indeed",
+    "Complete privacy control over your career information"
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "4x", "label": "More Interviews Outside Indeed" },
+      { "value": "95%", "label": "ATS Pass Rate" },
+      { "value": "18,000+", "label": "Users Switched from Indeed" }
+    ],
+    "testimonial": {
+      "quote": "I used Indeed's resume builder for months with zero results. ResumeCraft Pro's AI content and ATS optimization got me 6 interviews across multiple job boards in 3 weeks!",
+      "author": "Robert Kim",
+      "role": "Project Manager"
+    }
+  },
+  "faq": [
+    {
+      "question": "Can I use my Indeed resume on other platforms?",
+      "answer": "Indeed resumes are designed primarily for their platform. ResumeCraft Pro creates versatile, ATS-optimized resumes that work across all job boards, company career sites, and email applications."
+    },
+    {
+      "question": "Does ResumeCraft Pro integrate with Indeed job applications?",
+      "answer": "Yes! You can export your ResumeCraft Pro resume and use it for Indeed applications. The benefit is you get a much better, AI-optimized resume that stands out from Indeed's generic templates."
+    },
+    {
+      "question": "Is the AI content better than writing it myself for Indeed?",
+      "answer": "Definitely. Our AI analyzes job descriptions and industry standards to create keyword-optimized content. Many users report 4x more interview responses when using AI-written resumes vs self-written ones on Indeed."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Build a Better Resume Than Indeed",
+    "href": "/sign-up?ref=vs-indeed-resume"
+  },
+  "secondaryCTA": {
+    "text": "Export for Indeed Applications",
+    "href": "/export-resume?ref=vs-indeed-resume"
+  },
+  "keywords": ["indeed resume builder alternative", "better than indeed resume", "ai resume vs indeed", "ats resume for indeed", "resume builder comparison"]
+}

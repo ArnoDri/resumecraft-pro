@@ -1,0 +1,175 @@
+{
+  "pageType": "feature",
+  "slug": "interview-preparation-assistant",
+  "title": "Interview Preparation Assistant - Ace Your Job Interviews | ResumeCraft Pro",
+  "metaDescription": "Prepare for job interviews with AI. Get personalized questions, practice answers, and industry-specific preparation. Boost interview confidence and success rate. Try free!",
+  "heroHeadline": "Walk Into Any Interview with Confidence",
+  "heroSubheadline": "AI-powered interview preparation with personalized questions, practice sessions, and real-time feedback to help you ace any interview.",
+  "primaryCTA": {
+    "text": "Start Interview Prep",
+    "href": "/sign-up?feature=interview-prep"
+  },
+  "secondaryCTA": {
+    "text": "See Practice Examples",
+    "href": "#examples"
+  },
+  "benefits": [
+    {
+      "title": "Role-Specific Questions",
+      "description": "Get tailored interview questions based on your job title, industry, and experience level.",
+      "icon": "help-circle"
+    },
+    {
+      "title": "Company Research Integration",
+      "description": "AI researches the company and prepares company-specific questions and talking points.",
+      "icon": "building"
+    },
+    {
+      "title": "Answer Optimization",
+      "description": "Practice your answers and get AI feedback on content, structure, and impact.",
+      "icon": "message-square"
+    },
+    {
+      "title": "STAR Method Training",
+      "description": "Learn and practice the STAR method for behavioral questions with AI guidance.",
+      "icon": "target"
+    },
+    {
+      "title": "Mock Interview Sessions",
+      "description": "Interactive practice interviews with real-time AI feedback and scoring.",
+      "icon": "video"
+    },
+    {
+      "title": "Confidence Building",
+      "description": "Build interview confidence through progressive practice and performance tracking.",
+      "icon": "shield"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "25,000+", "label": "Interview Sessions Completed" },
+      { "value": "73%", "label": "Higher Success Rate" },
+      { "value": "89%", "label": "User Confidence Increase" },
+      { "value": "4.9/5", "label": "Preparation Rating" }
+    ],
+    "testimonial": {
+      "quote": "The interview prep was incredible! AI asked me exactly the questions I got in my real interview. I felt prepared and confident - and I got the job!",
+      "author": "Michael Park",
+      "role": "Software Developer"
+    }
+  },
+  "preparationTypes": [
+    {
+      "type": "Behavioral Questions",
+      "description": "Practice STAR method responses for questions about teamwork, leadership, problem-solving, and conflict resolution.",
+      "examples": [
+        "Tell me about a time you faced a challenge",
+        "Describe a situation where you showed leadership",
+        "How do you handle difficult team members?"
+      ]
+    },
+    {
+      "type": "Technical Questions",
+      "description": "Industry-specific technical questions and scenarios relevant to your role and experience level.",
+      "examples": [
+        "System design questions for engineers",
+        "Financial analysis scenarios for analysts",
+        "Marketing strategy questions for managers"
+      ]
+    },
+    {
+      "type": "Situational Questions",
+      "description": "Hypothetical scenarios that test judgment, decision-making, and problem-solving abilities.",
+      "examples": [
+        "What would you do if deadlines changed suddenly?",
+        "How would you handle a dissatisfied client?",
+        "Describe your approach to learning new technologies"
+      ]
+    },
+    {
+      "type": "Company-Specific Prep",
+      "description": "Tailored questions based on the company's values, culture, and recent developments.",
+      "examples": [
+        "Why do you want to work here specifically?",
+        "How do your values align with our culture?",
+        "What do you know about our recent projects?"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "title": "Answer Scoring",
+      "description": "Get scored on clarity, relevance, confidence, and impact for each practice answer.",
+      "highlight": true
+    },
+    {
+      "title": "Question Bank",
+      "description": "Access 500+ interview questions organized by industry, role, and difficulty level.",
+      "highlight": true
+    },
+    {
+      "title": "Progress Tracking",
+      "description": "Monitor your improvement over time with detailed performance analytics.",
+      "highlight": false
+    },
+    {
+      "title": "Common Mistakes Detection",
+      "description": "AI identifies and helps you fix common interview mistakes before they happen.",
+      "highlight": false
+    }
+  ],
+  "howItWorks": [
+    {
+      "step": 1,
+      "title": "Input Interview Details",
+      "description": "Provide the job title, company, industry, and your experience level for personalized prep."
+    },
+    {
+      "step": 2,
+      "title": "Practice with AI",
+      "description": "Engage in mock interviews or practice specific question types with real-time feedback."
+    },
+    {
+      "step": 3,
+      "title": "Refine & Improve",
+      "description": "Review AI feedback, practice weak areas, and track your progress until interview day."
+    }
+  ],
+  "interviewTips": [
+    {
+      "tip": "Research the Company",
+      "description": "Study the company's mission, recent news, and key people. AI helps you identify important talking points."
+    },
+    {
+      "tip": "Prepare Your Stories",
+      "description": "Have 3-5 compelling stories ready that showcase your skills and achievements in different situations."
+    },
+    {
+      "tip": "Ask Smart Questions",
+      "description": "Prepare thoughtful questions about the role, team, and company culture that show genuine interest."
+    },
+    {
+      "tip": "Practice Body Language",
+      "description": "Work on confident posture, eye contact, and professional demeanor through video practice sessions."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How realistic are the AI interview questions?",
+      "answer": "Very realistic! Our AI is trained on thousands of real interview questions from actual companies across all industries and experience levels."
+    },
+    {
+      "question": "Can I prepare for specific companies?",
+      "answer": "Yes! Input the company name and AI will research their interview style, culture, and recent activities to create company-specific preparation."
+    },
+    {
+      "question": "Does this work for technical interviews?",
+      "answer": "Absolutely! We offer specialized technical interview preparation for software engineering, data science, finance, marketing, and other technical roles."
+    },
+    {
+      "question": "How many practice sessions should I do?",
+      "answer": "We recommend 3-5 practice sessions per interview, focusing on different question types each time. Most users see significant improvement after just 2-3 sessions."
+    }
+  ],
+  "keywords": ["interview preparation assistant", "ai interview practice", "mock interview simulator", "job interview prep", "interview questions practice", "interview confidence training"]
+}

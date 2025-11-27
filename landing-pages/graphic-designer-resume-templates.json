@@ -1,0 +1,80 @@
+{
+  "pageType": "industry",
+  "slug": "graphic-designer-resume-templates",
+  "title": "Graphic Designer Resume Templates - Creative Portfolio | ResumeCraft Pro",
+  "metaDescription": "Professional graphic designer resume templates with portfolio integration. Showcase design skills, client work, and creative achievements. ATS-friendly for creative roles.",
+  "heroHeadline": "AI Resume Builder for Graphic Designers & Creative Professionals",
+  "heroSubheadline": "Create stunning designer resumes that showcase your portfolio, creative achievements, and design expertise with professional formatting.",
+  "targetAudience": "Graphic Designers, Creative Professionals, UI/UX Designers",
+  "industrySpecificBenefits": [
+    {
+      "title": "Portfolio Integration",
+      "description": "Showcase your design portfolio, client projects, and creative work with embedded links and visual presentations."
+    },
+    {
+      "title": "Design Software Expertise",
+      "description": "Highlight your proficiency in Adobe Creative Suite, Figma, Sketch, and other design tools with proper industry terminology."
+    },
+    {
+      "title": "Client Project Impact",
+      "description": "Quantify your design contributions to brand awareness, user engagement, and client business growth metrics."
+    },
+    {
+      "title": "Creative Achievement Showcase",
+      "description": "Present your awards, publications, exhibitions, and industry recognition in the creative field."
+    }
+  ],
+  "keyFeatures": [
+    "Design portfolio integration",
+    "Brand development achievements",
+    "Digital design expertise",
+    "Print and web design projects",
+    "Client satisfaction metrics",
+    "Creative collaboration highlights"
+  ],
+  "caseStudy": {
+    "company": "Senior Graphic Designer at Marketing Agency",
+    "result": "Showcased portfolio with measurable client impact, received multiple agency offers",
+    "metric": "50+ successful client projects highlighted"
+  },
+  "socialProof": {
+    "stats": [
+      { "value": "8,200+", "label": "Designer Resumes Created" },
+      { "value": "91%", "label": "Creative ATS Success" },
+      { "value": "4.8/5", "label": "Designer Rating" }
+    ],
+    {
+      "testimonial": {
+      "quote": "The AI helped me integrate my portfolio with quantifiable business results. Creative directors were impressed that I could show both design excellence and measurable business impact!",
+      "author": "Rachel Kim",
+      "role": "Senior Graphic Designer"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How does it integrate design portfolios?",
+      "answer": "Our AI helps you embed portfolio links, QR codes, and visual project showcases while ensuring your resume still passes ATS systems and highlights your creative achievements."
+    },
+    {
+      "question": "Can it handle different design specializations?",
+      "answer": "Yes. We have templates for UI/UX designers, brand designers, web designers, print designers, and motion graphics specialists with relevant terminology."
+    },
+    {
+      "question": "How does it showcase design business impact?",
+      "answer": "The templates help you translate design projects into business metrics like brand awareness growth, conversion improvements, and customer engagement increases."
+    },
+    {
+      "question": "Is it suitable for freelance designers?",
+      "answer": "Absolutely. We help freelance designers highlight client work, project management skills, business development, and creative entrepreneurship effectively."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Create Designer Resume Free",
+    "href": "/sign-up?industry=graphic-design"
+  },
+  "secondaryCTA": {
+    "text": "View Designer Resume Examples",
+    "href": "#examples"
+  },
+  "keywords": ["graphic designer resume templates", "creative resume builder", "ui ux designer resume ai", "portfolio resume template", "creative professional resume generator"]
+}

@@ -1,0 +1,79 @@
+{
+  "pageType": "industry",
+  "slug": "healthcare-administration-resume",
+  "title": "Healthcare Administration Resume - Hospital Management | ResumeCraft Pro",
+  "metaDescription": "Professional healthcare administration resume templates for hospital administrators, healthcare managers, and medical executives. Showcase leadership and management skills.",
+  "heroHeadline": "AI Resume Builder for Healthcare Administrators & Managers",
+  "heroSubheadline": "Create compelling healthcare leadership resumes that highlight your management expertise, operational improvements, and healthcare achievements.",
+  "targetAudience": "Healthcare Administrators, Hospital Managers, Medical Executives",
+  "industrySpecificBenefits": [
+    {
+      "title": "Healthcare Operations Metrics",
+      "description": "Quantify your operational improvements, cost savings, and efficiency gains in healthcare management."
+    },
+    {
+      "title": "Regulatory Compliance Showcase",
+      "description": "Highlight your expertise in HIPAA compliance, healthcare regulations, and quality management systems."
+    },
+    {
+      "title": "Financial Management Impact",
+      "description": "Showcase your budget management, revenue optimization, and financial leadership in healthcare settings."
+    },
+    {
+      "title": "Staff Leadership Achievements",
+      "description": "Present your team management, training initiatives, and healthcare staff development successes."
+    }
+  ],
+  "keyFeatures": [
+    "Healthcare budget management",
+    "Patient satisfaction improvements",
+    "Regulatory compliance achievements",
+    "Healthcare IT implementations",
+    "Staff training and development",
+    "Strategic planning initiatives"
+  ],
+  "caseStudy": {
+    "company": "Healthcare Administrator at Regional Hospital",
+    "result": "Showcased operational efficiency improvements, resulted in executive director role offer",
+    "metric": "$2M operational savings highlighted"
+  },
+  "socialProof": {
+    "stats": [
+      { "value": "5,200+", "label": "Healthcare Admin Resumes" },
+      { "value": "88%", "label": "Management Role Success" },
+      { "value": "4.8/5", "label": "Healthcare Admin Rating" }
+    ],
+    "testimonial": {
+      "quote": "The AI helped me quantify my healthcare operational achievements and cost savings. Recruiters were impressed with the measurable impact I had on patient care and financial performance.",
+      "author": "Lisa Thompson",
+      "role": "Healthcare Operations Director"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How does it optimize healthcare administration achievements?",
+      "answer": "Our AI helps you quantify operational improvements, patient outcome enhancements, cost savings, and staff development initiatives in measurable business terms that recruiters value."
+    },
+    {
+      "question": "Can it handle healthcare regulatory compliance?",
+      "answer": "Yes. The templates include sections for HIPAA compliance, healthcare regulations, quality management systems, and regulatory audit successes."
+    },
+    {
+      "question": "Does it work for healthcare IT roles?",
+      "answer": "Absolutely. We have specialized templates for healthcare IT managers focusing on EMR implementations, healthcare software, and technology infrastructure management."
+    },
+    {
+      "question": "How does it showcase healthcare leadership?",
+      "answer": "Our AI helps you highlight strategic planning, cross-department collaboration, stakeholder management, and healthcare policy implementation achievements."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Build Healthcare Admin Resume",
+    "href": "/sign-up?industry=healthcare-administration"
+  },
+  "secondaryCTA": {
+    "text": "View Healthcare Management Examples",
+    "href": "#examples"
+  },
+  "keywords": ["healthcare administration resume", "hospital manager resume builder", "healthcare executive resume ai", "medical administrator resume template", "healthcare management resume generator"]
+}

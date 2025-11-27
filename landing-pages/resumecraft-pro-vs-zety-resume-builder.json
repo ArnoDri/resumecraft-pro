@@ -1,0 +1,95 @@
+{
+  "pageType": "comparison",
+  "slug": "resumecraft-pro-vs-zety-resume-builder",
+  "title": "ResumeCraft Pro vs Zety 2025 - The Better Resume Builder?",
+  "metaDescription": "ResumeCraft Pro vs Zety: Compare AI resume generation vs template builder. ResumeCraft Pro offers free AI content, ATS scoring, and better pricing. Start free!",
+  "heroHeadline": "ResumeCraft Pro vs Zety: The 2025 Resume Builder Showdown",
+  "heroSubheadline": "AI-powered resume creation vs traditional template builder. Which gets you hired faster?",
+  "competitor": "Zety Resume Builder",
+  "comparisonTable": [
+    {
+      "feature": "AI Resume Content Generation",
+      "us": true,
+      "them": false,
+      "ourDescription": "GPT-5-nano writes tailored resume content instantly",
+      "theirDescription": "Manual content writing with suggestions only"
+    },
+    {
+      "feature": "Free Resume Creation",
+      "us": true,
+      "them": false,
+      "ourDescription": "Create and download resumes completely free",
+      "theirDescription": "Subscription required for downloads"
+    },
+    {
+      "feature": "ATS Optimization Score",
+      "us": true,
+      "them": false,
+      "ourDescription": "Real-time ATS scoring and improvement suggestions",
+      "theirDescription": "No ATS optimization features"
+    },
+    {
+      "feature": "Cover Letter Generation",
+      "us": true,
+      "them": true,
+      "ourDescription": "AI generates matching cover letters automatically",
+      "theirDescription": "Cover letter builder with templates"
+    },
+    {
+      "feature": "Industry-Specific Content",
+      "us": true,
+      "them": false,
+      "ourDescription": "Content tailored to your specific industry and role",
+      "theirDescription": "Generic professional templates"
+    },
+    {
+      "feature": "Multiple Resume Versions",
+      "us": true,
+      "them": true,
+      "ourDescription": "Unlimited resume versions for different job applications",
+      "theirDescription": "Limited to subscription plan"
+    }
+  ],
+  "whyBetter": [
+    "Free resume creation - no subscription required",
+    "AI writes your content - saves hours of work",
+    "Built-in ATS optimization ensures your resume gets seen",
+    "Industry-specific content for better targeting",
+    "Matching cover letters included at no extra cost"
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "0$", "label": "Cost for Basic Resumes" },
+      { "value": "94%", "label": "User Satisfaction" },
+      { "value": "3x", "label": "Faster Than Zety" }
+    ],
+    "testimonial": {
+      "quote": "I was paying $24/month for Zety but switched to ResumeCraft Pro. The AI content is better, ATS scoring is included, and I save money every month!",
+      "author": "Sarah Johnson",
+      "role": "Marketing Manager"
+    }
+  },
+  "faq": [
+    {
+      "question": "Is ResumeCraft Pro really free unlike Zety?",
+      "answer": "Yes! ResumeCraft Pro offers completely free resume creation and downloads. Unlike Zety which requires a subscription for basic features, you can create professional resumes with our AI without paying anything."
+    },
+    {
+      "question": "How does the AI content compare to Zety's suggestions?",
+      "answer": "Zety provides writing suggestions, but ResumeCraft Pro's GPT-5-nano AI generates complete, professional content tailored to your target job. Our AI understands industry standards and creates compelling narratives that get interviews."
+    },
+    {
+      "question": "Does ResumeCraft Pro have as many templates as Zety?",
+      "answer": "While Zety offers more templates, our templates are specifically designed for ATS optimization and recruiter preferences. Quality over quantity - our templates get results, not just look pretty."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Start Building Free - No Card Required",
+    "href": "/sign-up?ref=vs-zety-resume"
+  },
+  "secondaryCTA": {
+    "text": "Compare Templates Side-by-Side",
+    "href": "/template-comparison?ref=vs-zety-resume"
+  },
+  "keywords": ["zety alternative", "better than zety", "free resume builder like zety", "zety vs resume builder", "zety competitor"]
+}

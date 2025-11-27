@@ -1,0 +1,119 @@
+{
+  "pageType": "useCase",
+  "slug": "tech-industry-resume-builder",
+  "title": "Tech Industry Resume Builder - Land Tech Jobs | ResumeCraft Pro",
+  "metaDescription": "Need a tech resume that gets past ATS and technical recruiters? Our AI creates optimized tech resumes with keywords, projects, and technical skills. Start today!",
+  "heroHeadline": "Tech Resume That Lands the Job",
+  "heroSubheadline": "AI-powered resume builder optimized for tech industry recruiters, ATS systems, and hiring managers",
+  "targetAudience": "Tech Professionals & Developers",
+  "painPoints": [
+    "Technical ATS keeps rejecting my resume",
+    "Don't know which tech keywords to include",
+    "Projects don't showcase real impact",
+    "Resume doesn't demonstrate problem-solving",
+    "Hard to balance technical and soft skills"
+  ],
+  "solutions": [
+    {
+      "pain": "Technical ATS keeps rejecting my resume",
+      "solution": "AI includes precise technical keywords and formatting that passes tech company ATS systems"
+    },
+    {
+      "pain": "Don't know which tech keywords to include",
+      "solution": "AI analyzes job descriptions and automatically includes relevant technical skills and buzzwords"
+    },
+    {
+      "pain": "Projects don't showcase real impact",
+      "solution": "AI reframes technical projects to demonstrate business value and problem-solving skills"
+    }
+  ],
+  "primaryCTA": {
+    "text": "Build Your Tech Resume",
+    "href": "/sign-up?use-case=tech-industry"
+  },
+  "secondaryCTA": {
+    "text": "View Tech Examples",
+    "href": "#examples"
+  },
+  "benefits": [
+    {
+      "title": "Technical Keyword Optimization",
+      "description": "AI includes exact technologies, frameworks, and languages that tech recruiters search for",
+      "icon": "code"
+    },
+    {
+      "title": "Project Impact Framing",
+      "description": "Transforms technical projects into business value and problem-solving demonstrations",
+      "icon": "git-branch"
+    },
+    {
+      "title": "Stack Showcase",
+      "description": "Optimized presentation of your tech stack, tools, and technical capabilities",
+      "icon": "layers"
+    },
+    {
+      "title": "Tech Culture Fit",
+      "description": "Language and formatting that resonates with startup, enterprise, and FAANG recruiters",
+      "icon": "cpu"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "25,000+", "label": "Tech Professionals Hired" },
+      { "value": "94%", "label": "Tech ATS Pass Rate" },
+      { "value": "4.9/5", "label": "Developer Rating" },
+      { "value": "150+", "label": "Tech Companies" }
+    ],
+    "testimonial": {
+      "quote": "After 6 months of job searching, my resume wasn't getting any traction. ResumeCraft Pro optimized my technical keywords and reframed my projects. Got 3 offers in 2 weeks!",
+      "author": "David Kim",
+      "role": "Full Stack Developer"
+    }
+  },
+  "features": [
+    "Technical keyword matching",
+    "Project impact quantification",
+    "Stack compatibility display",
+    "GitHub portfolio integration",
+    "Tech-specific ATS optimization",
+    "Problem-solving showcase"
+  ],
+  "faq": [
+    {
+      "question": "Which tech keywords should I include?",
+      "answer": "Our AI analyzes current job market trends and includes relevant technologies, frameworks, and tools specific to your target roles and experience level."
+    },
+    {
+      "question": "How do I showcase personal projects effectively?",
+      "answer": "The AI helps you frame projects to demonstrate problem-solving skills, technical challenges overcome, and measurable business or user impact."
+    },
+    {
+      "question": "Should I include a GitHub link?",
+      "answer": "Absolutely! Our AI creates compelling project descriptions and guides you on which repositories to highlight for maximum impact with recruiters."
+    },
+    {
+      "question": "How technical should the language be?",
+      "answer": "The AI balances technical depth with business impact, ensuring both technical and non-technical recruiters understand your value proposition."
+    },
+    {
+      "question": "Can you help with remote tech job resumes?",
+      "answer": "Yes! Our AI creates resumes optimized for remote work, highlighting asynchronous communication, self-management, and distributed collaboration skills."
+    }
+  ],
+  "keywords": [
+    "tech industry resume builder",
+    "developer resume maker",
+    "software engineer resume generator",
+    "tech resume ATS optimization",
+    "IT professional resume service",
+    "coding resume builder online"
+  ],
+  "targetKeywords": [
+    "how to write tech resume",
+    "software developer resume template",
+    "tech industry resume examples",
+    "programmer resume maker online",
+    "technical skills resume builder",
+    "IT resume writing service"
+  ]
+}

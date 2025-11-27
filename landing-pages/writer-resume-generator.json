@@ -1,0 +1,79 @@
+{
+  "pageType": "industry",
+  "slug": "writer-resume-generator",
+  "title": "Writer Resume Generator - Content & Copywriting Experts | ResumeCraft Pro",
+  "metaDescription": "Professional writer resume generator for copywriters, content creators, and technical writers. Showcase published work, writing samples, and portfolio achievements.",
+  "heroHeadline": "AI Resume Builder for Writers & Content Professionals",
+  "heroSubheadline": "Create compelling writer resumes that highlight your published work, writing expertise, and content creation achievements with professional formatting.",
+  "targetAudience": "Writers, Content Creators, Copywriters, Technical Writers",
+  "industrySpecificBenefits": [
+    {
+      "title": "Published Work Showcase",
+      "description": "Highlight your articles, books, blog posts, and published content with proper publication credits and circulation metrics."
+    },
+    {
+      "title": "Content Portfolio Integration",
+      "description": "Showcase your writing portfolio, content samples, and published works with embedded links and metrics."
+    },
+    {
+      "title": "Writing Impact Metrics",
+      "description": "Quantify your content performance in terms of engagement, conversions, SEO rankings, and audience growth."
+    },
+    {
+      "title": "Writing Style Specialization",
+      "description": "Present your expertise in technical writing, creative writing, marketing copy, journalism, or academic writing."
+    }
+  ],
+  "keyFeatures": [
+    "Publication portfolio integration",
+    "Content performance metrics",
+    "SEO writing achievements",
+    "Technical documentation expertise",
+    "Brand voice development",
+    "Editorial collaboration highlights"
+  ],
+  "caseStudy": {
+    "company": "Senior Content Writer at Tech Company",
+    "result": "Showcased content performance driving 300% traffic growth, received content director interviews",
+    "metric": "1M+ content views highlighted"
+  },
+  "socialProof": {
+    "stats": [
+      { "value": "6,800+", "label": "Writer Resumes Created" },
+      { "value": "87%", "label": "Writing Role Success" },
+      { "value": "4.7/5", "label": "Writer Rating" }
+    ],
+    "testimonial": {
+      "quote": "The AI helped me showcase my published work with actual traffic and engagement metrics. Editors were impressed that I could prove my content's business impact and audience reach!",
+      "author": "Thomas Anderson",
+      "role": "Senior Technical Writer & Editor"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How does it showcase published work?",
+      "answer": "Our AI helps you present your publications with circulation numbers, audience reach, SEO performance, and engagement metrics that demonstrate your writing impact."
+    },
+    {
+      "question": "Can it handle different writing specializations?",
+      "answer": "Yes. We have templates for copywriters, technical writers, content marketers, journalists, academic writers, and creative writers with relevant terminology."
+    },
+    {
+      "question": "How does it highlight writing portfolio?",
+      "answer": "The templates help you integrate portfolio links, writing samples, published articles, and content metrics while maintaining professional resume format for ATS systems."
+    },
+    {
+      "question": "Is it suitable for freelance writers?",
+      "answer": "Absolutely. We help freelance writers highlight client work, publication credits, content performance, and business development skills effectively."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Generate Writer Resume",
+    "href": "/sign-up?industry=writing"
+  },
+  "secondaryCTA": {
+    "text": "View Writer Resume Examples",
+    "href": "#examples"
+  },
+  "keywords": ["writer resume generator", "content writer resume template", "copywriter resume builder ai", "technical writer resume", "freelance writer resume optimizer"]
+}

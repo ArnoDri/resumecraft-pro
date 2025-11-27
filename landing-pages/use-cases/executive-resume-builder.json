@@ -1,0 +1,119 @@
+{
+  "pageType": "useCase",
+  "slug": "executive-resume-builder",
+  "title": "Executive Resume Builder - C-Level Leadership Resume | ResumeCraft Pro",
+  "metaDescription": "Need an executive resume that commands attention? Our AI crafts powerful C-level resumes showcasing leadership, strategic vision, and measurable business impact. Start today!",
+  "heroHeadline": "Executive Leadership, Professionally Framed",
+  "heroSubheadline": "AI-powered resume builder for senior executives that demonstrates strategic impact and visionary leadership",
+  "targetAudience": "Senior Executives & C-Level Leaders",
+  "painPoints": [
+    "Hard to quantify executive achievements",
+    "Resume doesn't reflect seniority level",
+    "Strategic vision gets lost in details",
+    "ATS systems don't understand executive roles",
+    "Need to balance brevity with impact"
+  ],
+  "solutions": [
+    {
+      "pain": "Hard to quantify executive achievements",
+      "solution": "AI translates strategic initiatives into measurable business outcomes and ROI"
+    },
+    {
+      "pain": "Resume doesn't reflect seniority level",
+      "solution": "AI creates executive-level formatting and language that commands authority"
+    },
+    {
+      "pain": "Strategic vision gets lost in details",
+      "solution": "AI focuses on high-level strategic impact rather than tactical achievements"
+    }
+  ],
+  "primaryCTA": {
+    "text": "Build Executive Resume",
+    "href": "/sign-up?use-case=executive"
+  },
+  "secondaryCTA": {
+    "text": "View Executive Examples",
+    "href": "#examples"
+  },
+  "benefits": [
+    {
+      "title": "Strategic Impact Focus",
+      "description": "AI highlights revenue growth, market expansion, and strategic initiatives",
+      "icon": "target"
+    },
+    {
+      "title": "Leadership Language",
+      "description": "Executive-level vocabulary that demonstrates vision, governance, and strategic thinking",
+      "icon": "crown"
+    },
+    {
+      "title": "Board-Level Appeal",
+      "description": "Resumes designed to resonate with board members and executive search firms",
+      "icon": "users"
+    },
+    {
+      "title": "Global Perspective",
+      "description": "Showcases international experience and multicultural leadership capabilities",
+      "icon": "globe"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "2,500+", "label": "Executive Placements" },
+      { "value": "92%", "label": "Board-Level Success" },
+      { "value": "4.9/5", "label": "Executive Rating" },
+      { "value": "$200K+", "label": "Average Salary Range" }
+    ],
+    "testimonial": {
+      "quote": "As a CMO transitioning to CEO, ResumeCraft Pro helped me reframe my achievements from marketing focus to strategic business leadership. Landed the CEO role!",
+      "author": "Robert Chang",
+      "role": "Chief Executive Officer"
+    }
+  },
+  "features": [
+    "Executive achievement quantification",
+    "Strategic initiative showcase",
+    "Board-readiness assessment",
+    "Compensation negotiation data",
+    "Executive networking strategies",
+    "Leadership philosophy articulation"
+  ],
+  "faq": [
+    {
+      "question": "How long should an executive resume be?",
+      "answer": "Our AI typically recommends 2-3 pages for C-level executives, focusing on strategic achievements rather than day-to-day responsibilities."
+    },
+    {
+      "question": "What's the difference between executive and professional resumes?",
+      "answer": "Executive resumes focus on strategic impact, leadership philosophy, and business transformation rather than tactical achievements. They use board-level language and quantify business outcomes."
+    },
+    {
+      "question": "Should I include salary information on an executive resume?",
+      "answer": "Generally no, but our AI can help you prepare compensation data for executive search firms and board negotiations separately."
+    },
+    {
+      "question": "How do you handle complex corporate structures?",
+      "answer": "The AI understands executive organizational structures and highlights your role in major corporate transformations, mergers, and strategic pivots."
+    },
+    {
+      "question": "Can you help with LinkedIn executive profiles?",
+      "answer": "Yes! Our AI creates LinkedIn-optimized executive content that complements your resume and enhances your digital executive presence."
+    }
+  ],
+  "keywords": [
+    "executive resume builder",
+    "c-level resume maker",
+    "ceo resume generator",
+    "executive leadership resume",
+    "senior executive resume service",
+    "board level resume creator"
+  ],
+  "targetKeywords": [
+    "how to write executive resume",
+    "ceo resume template examples",
+    "executive director resume maker",
+    "vp resume writing service",
+    "president resume builder online",
+    "executive level resume samples"
+  ]
+}

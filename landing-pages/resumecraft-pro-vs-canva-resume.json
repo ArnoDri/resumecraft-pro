@@ -1,0 +1,95 @@
+{
+  "pageType": "comparison",
+  "slug": "resumecraft-pro-vs-canva-resume",
+  "title": "ResumeCraft Pro vs Canva Resume - Which Builds Better Resumes?",
+  "metaDescription": "ResumeCraft Pro vs Canva Resume: Compare AI-powered resume building vs design templates. ResumeCraft Pro creates ATS-optimized resumes that get interviews. Try free!",
+  "heroHeadline": "The Ultimate Resume Builder Comparison: ResumeCraft Pro vs Canva",
+  "heroSubheadline": "AI-powered content generation vs design templates. Which gets you hired faster?",
+  "competitor": "Canva Resume",
+  "comparisonTable": [
+    {
+      "feature": "AI Resume Content Generation",
+      "us": true,
+      "them": false,
+      "ourDescription": "GPT-5-nano writes professional resume content tailored to your target job",
+      "theirDescription": "Requires manual content writing"
+    },
+    {
+      "feature": "ATS Optimization Scoring",
+      "us": true,
+      "them": false,
+      "ourDescription": "Built-in ATS scanner ensures your resume passes automated filters",
+      "theirDescription": "No ATS compatibility checking"
+    },
+    {
+      "feature": "Professional Resume Templates",
+      "us": true,
+      "them": true,
+      "ourDescription": "HR-approved templates designed for recruiters",
+      "theirDescription": "Creative design templates, not resume-optimized"
+    },
+    {
+      "feature": "Cover Letter Generation",
+      "us": true,
+      "them": false,
+      "ourDescription": "AI generates matching cover letters in seconds",
+      "theirDescription": "Must create cover letters separately"
+    },
+    {
+      "feature": "Industry-Specific Content",
+      "us": true,
+      "them": false,
+      "ourDescription": "Tailored content for tech, healthcare, finance, and more",
+      "theirDescription": "Generic templates only"
+    },
+    {
+      "feature": "PDF Export Optimization",
+      "us": true,
+      "them": true,
+      "ourDescription": "ATS-friendly PDF export with proper formatting",
+      "theirDescription": "Basic PDF export without ATS optimization"
+    }
+  ],
+  "whyBetter": [
+    "AI writes your resume content - no more staring at blank pages",
+    "ATS optimization ensures recruiters actually see your resume",
+    "Industry-specific content for your target role",
+    "Matching cover letters included automatically",
+    "Built by resume experts, not just designers"
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "3x", "label": "More Interview Callbacks" },
+      { "value": "85%", "label": "ATS Pass Rate" },
+      { "value": "15,000+", "label": "Resumes Created" }
+    ],
+    "testimonial": {
+      "quote": "I tried Canva first but kept getting rejected. ResumeCraft Pro's AI content and ATS scoring got me 5 interviews in 2 weeks!",
+      "author": "Michael Chen",
+      "role": "Software Engineer"
+    }
+  },
+  "faq": [
+    {
+      "question": "Is ResumeCraft Pro really better than Canva for resumes?",
+      "answer": "Yes. Canva is great for design, but ResumeCraft Pro combines AI content generation with ATS optimization. Canva creates beautiful resumes that may never be seen by recruiters due to ATS filters."
+    },
+    {
+      "question": "Can I use my own design preferences with ResumeCraft Pro?",
+      "answer": "Absolutely. We offer professional templates with customization options while maintaining ATS compatibility. You get the best of both worlds: professional design AND recruiter optimization."
+    },
+    {
+      "question": "How does the AI content compare to writing it myself?",
+      "answer": "Our GPT-5-nano AI analyzes job descriptions and industry standards to create compelling, keyword-optimized content. Most users report getting more interviews with AI-written resumes than self-written ones."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Build Your Resume with AI",
+    "href": "/sign-up?ref=vs-canva-resume"
+  },
+  "secondaryCTA": {
+    "text": "See Example Resumes",
+    "href": "/examples?ref=vs-canva-resume"
+  },
+  "keywords": ["resume vs canva", "alternative to canva resume", "better than canva resume", "canva resume builder", "ai resume builder"]
+}

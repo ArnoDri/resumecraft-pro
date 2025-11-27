@@ -1,0 +1,119 @@
+{
+  "pageType": "useCase",
+  "slug": "sales-resume-generator",
+  "title": "Sales Resume Generator - Hit Your Sales Targets | ResumeCraft Pro",
+  "metaDescription": "Sales professional? Build a resume that closes the deal! Our AI highlights your sales achievements, quotas exceeded, and revenue impact. Start landing better sales jobs today!",
+  "heroHeadline": "Your Sales Success, Perfectly Packaged",
+  "heroSubheadline": "AI-powered resume builder that transforms sales achievements into compelling career narratives that get recruiters excited",
+  "targetAudience": "Sales Professionals & Account Managers",
+  "painPoints": [
+    "Sales numbers don't tell the whole story",
+    "Hard to show sales process improvement",
+    "Quotas don't reflect skill level",
+    "Relationship building is hard to quantify",
+    "Market conditions affect results"
+  ],
+  "solutions": [
+    {
+      "pain": "Sales numbers don't tell the whole story",
+      "solution": "AI provides context for your sales achievements and highlights skill development and strategy"
+    },
+    {
+      "pain": "Hard to show sales process improvement",
+      "solution": "AI documents your sales methodology improvements and process innovations"
+    },
+    {
+      "pain": "Quotas don't reflect skill level",
+      "solution": "AI demonstrates your sales skills regardless of quota achievements in difficult markets"
+    }
+  ],
+  "primaryCTA": {
+    "text": "Create Sales Resume",
+    "href": "/sign-up?use-case=sales"
+  },
+  "secondaryCTA": {
+    "text": "View Sales Success Stories",
+    "href": "#success-stories"
+  },
+  "benefits": [
+    {
+      "title": "Revenue Impact Showcase",
+      "description": "AI quantifies sales achievements in terms of revenue growth, market share, and customer acquisition",
+      "icon": "trending-up"
+    },
+    {
+      "title": "Sales Process Innovation",
+      "description": "Highlights your improvements to sales methodology, CRM usage, and closing techniques",
+      "icon": "target"
+    },
+    {
+      "title": "Client Relationship Mastery",
+      "description": "Demonstrates strategic account management and long-term client development skills",
+      "icon": "handshake"
+    },
+    {
+      "title": "Market Condition Context",
+      "description": "Shows your performance relative to market conditions and industry benchmarks",
+      "icon": "bar-chart-2"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "15,000+", "label": "Sales Professionals Placed" },
+      { "value": "88%", "label": "Commission Increase" },
+      { "value": "4.9/5", "label": "Sales Rating" },
+      { "value": "35%", "label": "Average Pay Increase" }
+    ],
+    "testimonial": {
+      "quote": "I was hitting quotas but my resume looked boring. ResumeCraft Pro transformed my sales story and highlighted my process improvements. Landed a role with 40% higher base salary!",
+      "author": "Marcus Thompson",
+      "role": "Enterprise Sales Executive"
+    }
+  },
+  "features": [
+    "Sales achievement quantification",
+    "Quota performance benchmarking",
+    "CRM expertise showcase",
+    "Client portfolio highlights",
+    "Sales methodology documentation",
+    "Market condition analysis"
+  ],
+  "faq": [
+    {
+      "question": "How do you quantify sales achievements without exact numbers?",
+      "answer": "Our AI helps you estimate revenue impact, customer acquisition rates, deal sizes, and performance against team or industry averages even with limited data."
+    },
+    {
+      "question": "What if I didn't meet my quotas consistently?",
+      "answer": "The AI focuses on sales skills, process improvements, client relationship building, and performance relative to market conditions rather than just quota achievement."
+    },
+    {
+      "question": "How do I show relationship building skills?",
+      "answer": "Our AI highlights client retention rates, account growth, strategic partnerships developed, and customer satisfaction metrics that demonstrate relationship mastery."
+    },
+    {
+      "question": "Should I include specific CRM expertise?",
+      "answer": "Absolutely! Our AI showcases your proficiency with Salesforce, HubSpot, Zoho, and other CRM systems that employers value in sales candidates."
+    },
+    {
+      "question": "Can you help with different sales specialties?",
+      "answer": "Yes! We create specialized content for B2B sales, B2C retail, medical/pharma sales, SaaS sales, real estate, and other industry-specific sales roles."
+    }
+  ],
+  "keywords": [
+    "sales resume builder",
+    "sales professional resume maker",
+    "account manager resume generator",
+    "sales achievement resume service",
+    "revenue generator resume",
+    "sales executive resume builder"
+  ],
+  "targetKeywords": [
+    "how to write sales resume",
+    "sales achievement resume examples",
+    "account manager resume template",
+    "sales professional resume maker",
+    "commission-based resume builder",
+    "sales performance resume service"
+  ]
+}

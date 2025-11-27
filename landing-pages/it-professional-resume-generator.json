@@ -1,0 +1,79 @@
+{
+  "pageType": "industry",
+  "slug": "it-professional-resume-generator",
+  "title": "IT Professional Resume Generator - SysAdmin & Network Expert | ResumeCraft Pro",
+  "metaDescription": "Create professional IT resumes for sysadmins, network engineers, and IT managers. ATS-optimized templates showcasing technical skills and certifications.",
+  "heroHeadline": "AI Resume Generator for IT Professionals & System Administrators",
+  "heroSubheadline": "Build compelling IT resumes that highlight your technical expertise, certifications, and infrastructure management experience.",
+  "targetAudience": "IT Professionals, System Administrators, Network Engineers",
+  "industrySpecificBenefits": [
+    {
+      "title": "Certification Highlighting",
+      "description": "Showcase CompTIA, Cisco, Microsoft, and cloud certifications with proper emphasis and positioning."
+    },
+    {
+      "title": "Infrastructure Project Impact",
+      "description": "Quantify your system improvements, security implementations, and cost-saving IT initiatives."
+    },
+    {
+      "title": "Technical Support Metrics",
+      "description": "Present your helpdesk statistics, uptime improvements, and user satisfaction scores professionally."
+    },
+    {
+      "title": "Security & Compliance Focus",
+      "description": "Emphasize your security implementations, compliance achievements, and risk management successes."
+    }
+  ],
+  "keyFeatures": [
+    "ITIL process optimization showcase",
+    "Network architecture diagrams",
+    "System migration project descriptions",
+    "Security audit results formatting",
+    "Cloud migration achievements",
+    "Technical troubleshooting metrics"
+  ],
+  "caseStudy": {
+    "company": "Senior Network Administrator",
+    "result": "Improved system uptime statistics presentation, increased interview offers by 45%",
+    "metric": "5 interviews in 2 weeks"
+  },
+  "socialProof": {
+    "stats": [
+      { "value": "12,000+", "label": "IT Professional Resumes" },
+      { "value": "87%", "label": "Technical Resume Success" },
+      { "value": "4.7/5", "label": "IT Professional Rating" }
+    ],
+    "testimonial": {
+      "quote": "The AI helped me translate my technical IT accomplishments into business impact language. Recruiter called back within 24 hours saying my resume stood out immediately!",
+      "author": "David Martinez",
+      "role": "IT Infrastructure Manager"
+    }
+  },
+  "faq": [
+    {
+      "question": "How does it handle IT certifications?",
+      "answer": "Our AI automatically recognizes and properly formats IT certifications from CompTIA, Cisco, Microsoft, AWS, Google Cloud, and other providers, positioning them strategically on your resume."
+    },
+    {
+      "question": "Can it showcase system improvements?",
+      "answer": "Yes. The AI helps you quantify system uptime improvements, cost savings from infrastructure optimizations, and security enhancements in metrics recruiters understand."
+    },
+    {
+      "question": "Is this good for entry-level IT professionals?",
+      "answer": "Absolutely. We help entry-level IT professionals highlight internships, certifications, technical skills, and academic projects that demonstrate their potential and technical knowledge."
+    },
+    {
+      "question": "Does it work for specialized IT roles?",
+      "answer": "Yes. We have templates for DevOps engineers, cybersecurity specialists, cloud architects, database administrators, and other specialized IT roles."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Generate IT Professional Resume",
+    "href": "/sign-up?industry=it-professional"
+  },
+  "secondaryCTA": {
+    "text": "See IT Resume Examples",
+    "href": "#examples"
+  },
+  "keywords": ["it professional resume generator", "system administrator resume builder", "network engineer resume template", "it manager resume ai", "tech support resume optimizer"]
+}

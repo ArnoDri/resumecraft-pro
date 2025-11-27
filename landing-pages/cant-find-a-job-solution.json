@@ -1,0 +1,98 @@
+{
+  "pageType": "problemSolution",
+  "slug": "cant-find-a-job-solution",
+  "title": "Can't Find a Job? Here's the Solution | ResumeCraft Pro",
+  "metaDescription": "Stop the endless job search with no results. Our AI-powered resume gets you interviews faster. Proven solution for job seekers. Start free - no credit card required!",
+  "heroHeadline": "The Endless Job Search Ends Here",
+  "heroSubheadline": "When you can't find a job, the problem isn't you. It's your resume. We fix it.",
+  "problem": {
+    "title": "The Job Hunt from Hell",
+    "description": "Months of searching. Hundreds of applications. The silence is deafening. You're starting to think you'll never find a job.",
+    "painPoints": [
+      "Applying to jobs daily with zero responses",
+      "Doubting your skills and qualifications",
+      "Watching others land jobs while you struggle",
+      "Financial stress from unemployment",
+      "Losing confidence in your abilities",
+      "Getting ghosted after interviews"
+    ]
+  },
+  "solution": {
+    "title": "AI-Powered Solution That Actually Works",
+    "description": "The job search system is broken. We've built the solution that bypasses the broken parts and gets you real results.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Resume Transformation",
+        "description": "AI rewrites your resume to pass ATS and impress recruiters"
+      },
+      {
+        "step": 2,
+        "title": "Target Job Matching",
+        "description": "Optimize your resume for specific roles you want"
+      },
+      {
+        "step": 3,
+        "title": "Application Strategy",
+        "description": "Know exactly which jobs to apply for and how to stand out"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "title": "Break the Rejection Cycle",
+      "description": "Stop getting auto-rejected by ATS systems with optimized formatting",
+      "icon": "broken-chain"
+    },
+    {
+      "title": "Get Interview Calls",
+      "description": "Receive actual interview invitations instead of ghosting",
+      "icon": "phone"
+    },
+    {
+      "title": "Competitive Advantage",
+      "description": "Stand out with a resume that highlights your unique value",
+      "icon": "trophy"
+    },
+    {
+      "title": "Confidence Boost",
+      "description": "Know your resume represents you at your absolute best",
+      "icon": "shield-alt"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "73%", "label": "Job Search Success Rate" },
+      { "value": "3 weeks", "label": "Average Time to Hire" },
+      { "value": "4x", "label": "More Interview Responses" }
+    ],
+    "testimonial": {
+      "quote": "After 6 months of job searching with zero luck, I was desperate. ResumeCraft Pro transformed my resume and I landed a great job in 3 weeks. It works.",
+      "author": "Robert M.",
+      "role": "Project Manager"
+    }
+  ],
+  "primaryCTA": {
+    "text": "End My Job Search Now",
+    "href": "/sign-up?problem=cant-find-job"
+  },
+  "secondaryCTA": {
+    "text": "Free Job Search Analysis",
+    "href": "#analysis"
+  },
+  "faq": [
+    {
+      "question": "Why can't I find a job despite good experience?",
+      "answer": "Good experience gets filtered out by ATS systems if your resume isn't optimized correctly. Our AI ensures your experience gets seen by human recruiters."
+    },
+    {
+      "question": "How quickly will this help me find a job?",
+      "answer": "Most users see increased interview responses within 1-2 weeks. Our average user lands a job within 3 weeks of using our optimized resumes."
+    },
+    {
+      "question": "What if I'm still struggling after using this?",
+      "answer": "We provide comprehensive job search guidance and resume optimization. Plus, you can create unlimited resume variations for different applications until you succeed."
+    }
+  ],
+  "keywords": ["cant find a job", "job search help", "unemployment solutions", "ai resume builder", "resume for job seekers", "get hired faster"]
+}

@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeCraft Pro - Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="design-system.css">
+    <style>
+        /* Dashboard specific styles */
+        .sidebar {
+            width: var(--sidebar-width);
+            height: 100vh;
+            position: fixed;
+            left: 0;
+            top: 0;
+            background: var(--bg-secondary);
+            border-right: 1px solid var(--border-light);
+            z-index: var(--z-sticky);
+            transition: transform var(--transition-base);
+        }
+
+        .sidebar.collapsed {
+            transform: translateX(calc(-1 * var(--sidebar-width)));
+        }
+
+        .main-content {
+            margin-left: var(--sidebar-width);
+            transition: margin-left var(--transition-base);
+            min-height: 100vh;
+            background: var(--bg-primary);
+        }
+
+        .main-content.expanded {
+            margin-left: 0;
+        }
+
+        .resume-editor {
+            display: grid;
+            grid-template-columns: 1fr var(--resume-preview-width);
+            gap: var(--spacing-6);
+            height: calc(100vh - var(--header-height));
+        }
+
+        .resume-preview {
+            background: white;
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .resume-preview-content {
+            padding: var(--spacing-8);
+            font-size: 12px;
+            line-height: 1.4;
+        }
+
+        .nav-item {
+            display: flex;
+            align-items: center;
+            padding: var(--spacing-3) var(--spacing-4);
+            color: var(--text-secondary);
+            text-decoration: none;
+            border-radius: var(--radius-lg);
+            transition: all var(--transition-base);
+            margin-bottom: var(--spacing-1);
+        }
+
+        .nav-item:hover {
+            background: var(--bg-tertiary);
+            color: var(--text-primary);
+        }
+
+        .nav-item.active {
+            background: var(--color-primary);
+            color: white;
+        }
+
+        .nav-item i {
+            width: 20px;
+            margin-right: var(--spacing-3);
+        }
+
+        .ats-score {
+            background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+            color: white;
+            padding: var(--spacing-2) var(--spacing-4);
+            border-radius: var(--radius-full);
+            font-weight: var(--font-semibold);
+            font-size: var(--text-sm);
+        }
+
+        .ats-score.low {
+            background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);
+        }
+
+        .ats-score.medium {
+            background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+        }
+
+        .template-card {
+            background: white;
+            border: 2px solid var(--border-light);
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            cursor: pointer;
+            transition: all var(--transition-base);
+        }
+
+        .template-card:hover {
+            border-color: var(--color-primary);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .template-card.selected {
+            border-color: var(--color-primary);
+            box-shadow: var(--shadow-primary);
+        }
+
+        .template-preview {
+            height: 200px;
+            background: var(--bg-secondary);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ai-suggestion {
+            background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);
+            color: white;
+            padding: var(--spacing-4);
+            border-radius: var(--radius-lg);
+            margin-bottom: var(--spacing-4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ai-suggestion::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.1) 50%, transparent 70%);
+            animation: shimmer 2s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            position: fixed;
+            top: var(--spacing-4);
+            left: var(--spacing-4);
+            z-index: var(--z-max);
+            background: var(--color-primary);
+            color: white;
+            border: none;
+            padding: var(--spacing-2);
+            border-radius: var(--radius-lg);
+            cursor: pointer;
+        }
+
+        @media (max-width: 1024px) {
+            .sidebar {
+                transform: translateX(calc(-1 * var(--sidebar-width)));
+            }
+
+            .sidebar.open {
+                transform: translateX(0);
+            }
+
+            .main-content {
+                margin-left: 0;
+            }
+
+            .resume-editor {
+                grid-template-columns: 1fr;
+                height: auto;
+            }
+
+            .resume-preview {
+                position: sticky;
+                top: var(--header-height);
+                z-index: var(--z-sticky);
+            }
+
+            .mobile-menu-toggle {
+                display: block;
+            }
+        }
+
+        .form-section {
+            background: var(--bg-secondary);
+            border-radius: var(--radius-lg);
+            padding: var(--spacing-6);
+            margin-bottom: var(--spacing-6);
+        }
+
+        .form-section h3 {
+            color: var(--text-primary);
+            font-size: var(--text-lg);
+            font-weight: var(--font-semibold);
+            margin-bottom: var(--spacing-4);
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-2);
+        }
+
+        .form-group {
+            margin-bottom: var(--spacing-4);
+        }
+
+        .form-label {
+            display: block;
+            font-size: var(--text-sm);
+            font-weight: var(--font-medium);
+            color: var(--text-secondary);
+            margin-bottom: var(--spacing-2);
+        }
+
+        .form-input, .form-textarea {
+            width: 100%;
+            padding: var(--spacing-3);
+            border: 1px solid var(--border-medium);
+            border-radius: var(--radius-lg);
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-size: var(--text-sm);
+            transition: all var(--transition-base);
+        }
+
+        .form-input:focus, .form-textarea:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .btn {
+            padding: var(--spacing-3) var(--spacing-6);
+            border: none;
+            border-radius: var(--radius-lg);
+            font-weight: var(--font-medium);
+            cursor: pointer;
+            transition: all var(--transition-base);
+            display: inline-flex;
+            align-items: center;
+            gap: var(--spacing-2);
+            text-decoration: none;
+            font-size: var(--text-sm);
+        }
+
+        .btn-primary {
+            background: var(--gradient-primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-primary);
+        }
+
+        .btn-secondary {
+            background: var(--bg-tertiary);
+            color: var(--text-secondary);
+            border: 1px solid var(--border-medium);
+        }
+
+        .btn-secondary:hover {
+            background: var(--bg-quaternary);
+        }
+
+        .btn-success {
+            background: var(--gradient-secondary);
+            color: white;
+        }
+
+        .btn-success:hover {
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-success);
+        }
+
+        .btn-sm {
+            padding: var(--spacing-2) var(--spacing-4);
+            font-size: var(--text-xs);
+        }
+
+        .btn-lg {
+            padding: var(--spacing-4) var(--spacing-8);
+            font-size: var(--text-base);
+        }
+    </style>
+</head>
+<body class="font-normal">
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle" onclick="toggleSidebar()">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="p-6">
+            <div class="flex items-center gap-3 mb-8">
+                <div class="w-10 h-10 bg-gradient-to-r from-blue-500 to-blue-600 rounded-xl flex items-center justify-center">
+                    <i class="fas fa-file-alt text-white"></i>
+                </div>
+                <h1 class="text-xl font-bold text-gray-900">ResumeCraft Pro</h1>
+            </div>
+
+            <nav>
+                <a href="#" class="nav-item active">
+                    <i class="fas fa-edit"></i>
+                    <span>Resume Editor</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-folder"></i>
+                    <span>My Resumes</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-palette"></i>
+                    <span>Templates</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-file-alt"></i>
+                    <span>Cover Letters</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Analytics</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-cog"></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+        </div>
+
+        <div class="absolute bottom-0 left-0 right-0 p-6 border-t border-gray-200">
+            <div class="flex items-center gap-3">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop&crop=face" alt="User" class="w-10 h-10 rounded-full">
+                <div class="flex-1">
+                    <p class="font-medium text-gray-900">John Doe</p>
+                    <p class="text-sm text-gray-500">john@example.com</p>
+                </div>
+                <button class="text-gray-400 hover:text-gray-600">
+                    <i class="fas fa-sign-out-alt"></i>
+                </button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+        <!-- Header -->
+        <header class="bg-white border-b border-gray-200 px-6 py-4 flex items-center justify-between sticky top-0 z-40">
+            <div class="flex items-center gap-4">
+                <button class="lg:hidden text-gray-600 hover:text-gray-900" onclick="toggleSidebar()">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h2 class="text-xl font-semibold text-gray-900">Software Engineer Resume</h2>
+                <span class="ats-score">ATS Score: 85%</span>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <button class="btn btn-secondary btn-sm">
+                    <i class="fas fa-eye"></i>
+                    Preview
+                </button>
+                <button class="btn btn-secondary btn-sm">
+                    <i class="fas fa-save"></i>
+                    Save Draft
+                </button>
+                <button class="btn btn-success btn-sm">
+                    <i class="fas fa-download"></i>
+                    Export PDF
+                </button>
+            </div>
+        </header>
+
+        <!-- Resume Editor -->
+        <div class="flex-1 overflow-auto">
+            <div class="container mx-auto p-6 max-w-7xl">
+                <!-- AI Suggestion -->
+                <div class="ai-suggestion">
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-lightbulb text-yellow-300 text-xl"></i>
+                        <div>
+                            <h3 class="font-semibold mb-1">AI Enhancement Suggestion</h3>
+                            <p class="text-sm opacity-90">Add quantifiable achievements to your experience section. For example, "Increased code efficiency by 40%" instead of just "Improved code efficiency."</p>
+                            <button class="mt-3 bg-white/20 hover:bg-white/30 px-3 py-1 rounded-lg text-sm font-medium transition-colors">
+                                Apply Suggestion
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Editor Layout -->
+                <div class="resume-editor">
+                    <!-- Left Panel - Form -->
+                    <div class="space-y-6 overflow-auto">
+                        <!-- Personal Information -->
+                        <div class="form-section">
+                            <h3>
+                                <i class="fas fa-user text-blue-500"></i>
+                                Personal Information
+                            </h3>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="form-group">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-input" placeholder="John Doe" value="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Professional Title</label>
+                                    <input type="text" class="form-input" placeholder="Software Engineer" value="Senior Software Engineer">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-input" placeholder="john@example.com" value="john.doe@example.com">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Phone</label>
+                                    <input type="tel" class="form-input" placeholder="+1 (555) 123-4567" value="+1 (555) 123-4567">
+                                </div>
+                                <div class="form-group md:col-span-2">
+                                    <label class="form-label">Location</label>
+                                    <input type="text" class="form-input" placeholder="San Francisco, CA" value="San Francisco, CA">
+                                </div>
+                                <div class="form-group md:col-span-2">
+                                    <label class="form-label">LinkedIn Profile</label>
+                                    <input type="url" class="form-input" placeholder="https://linkedin.com/in/johndoe" value="https://linkedin.com/in/johndoe">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Professional Summary -->
+                        <div class="form-section">
+                            <h3>
+                                <i class="fas fa-align-left text-blue-500"></i>
+                                Professional Summary
+                            </h3>
+                            <div class="form-group">
+                                <label class="form-label">Summary</label>
+                                <textarea class="form-textarea" rows="4" placeholder="Write a compelling summary of your professional background...">Experienced Software Engineer with 8+ years of expertise in full-stack development, cloud architecture, and team leadership. Proven track record of delivering scalable solutions that drive business growth and improve operational efficiency.</textarea>
+                                <div class="mt-2 flex items-center gap-3">
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="fas fa-magic"></i>
+                                        AI Enhance
+                                    </button>
+                                    <span class="text-sm text-gray-500">156 words</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Work Experience -->
+                        <div class="form-section">
+                            <h3>
+                                <i class="fas fa-briefcase text-blue-500"></i>
+                                Work Experience
+                            </h3>
+
+                            <div class="border border-gray-200 rounded-lg p-4 mb-4">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h4 class="font-semibold text-gray-900">Senior Software Engineer</h4>
+                                    <button class="text-gray-400 hover:text-gray-600">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-3">
+                                    <input type="text" class="form-input" placeholder="Company" value="Tech Corp">
+                                    <input type="text" class="form-input" placeholder="Location" value="San Francisco, CA">
+                                </div>
+                                <div class="grid grid-cols-2 gap-3 mb-3">
+                                    <input type="month" class="form-input" value="2021-06">
+                                    <input type="month" class="form-input" value="2023-12">
+                                </div>
+                                <textarea class="form-textarea" rows="3" placeholder="Describe your responsibilities and achievements...">• Led development of microservices architecture serving 10M+ users
+• Improved application performance by 40% through optimization
+• Mentored team of 5 junior developers</textarea>
+                                <div class="mt-3 flex items-center gap-3">
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="fas fa-magic"></i>
+                                        AI Enhance
+                                    </button>
+                                    <button class="btn btn-secondary btn-sm">
+                                        <i class="fas fa-plus"></i>
+                                        Add Bullet Point
+                                    </button>
+                                </div>
+                            </div>
+
+                            <button class="btn btn-secondary w-full">
+                                <i class="fas fa-plus"></i>
+                                Add Experience
+                            </button>
+                        </div>
+
+                        <!-- Education -->
+                        <div class="form-section">
+                            <h3>
+                                <i class="fas fa-graduation-cap text-blue-500"></i>
+                                Education
+                            </h3>
+
+                            <div class="border border-gray-200 rounded-lg p-4 mb-4">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h4 class="font-semibold text-gray-900">Bachelor of Science in Computer Science</h4>
+                                    <button class="text-gray-400 hover:text-gray-600">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-3">
+                                    <input type="text" class="form-input" placeholder="University" value="Stanford University">
+                                    <input type="text" class="form-input" placeholder="Location" value="Stanford, CA">
+                                </div>
+                                <div class="grid grid-cols-2 gap-3 mb-3">
+                                    <input type="month" class="form-input" value="2015-09">
+                                    <input type="month" class="form-input" value="2019-06">
+                                </div>
+                                <input type="text" class="form-input" placeholder="GPA (optional)" value="3.8">
+                            </div>
+
+                            <button class="btn btn-secondary w-full">
+                                <i class="fas fa-plus"></i>
+                                Add Education
+                            </button>
+                        </div>
+
+                        <!-- Skills -->
+                        <div class="form-section">
+                            <h3>
+                                <i class="fas fa-code text-blue-500"></i>
+                                Skills
+                            </h3>
+                            <div class="space-y-3">
+                                <div>
+                                    <label class="form-label">Technical Skills</label>
+                                    <input type="text" class="form-input" placeholder="JavaScript, Python, React, Node.js..." value="JavaScript, Python, React, Node.js, AWS, Docker, PostgreSQL">
+                                </div>
+                                <div>
+                                    <label class="form-label">Soft Skills</label>
+                                    <input type="text" class="form-input" placeholder="Leadership, Communication..." value="Team Leadership, Problem Solving, Agile Methodology">
+                                </div>
+                                <div>
+                                    <label class="form-label">Languages</label>
+                                    <input type="text" class="form-input" placeholder="English, Spanish..." value="English (Native), Spanish (Fluent)">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Panel - Resume Preview -->
+                    <div class="hidden lg:block">
+                        <div class="sticky top-6">
+                            <div class="resume-preview">
+                                <div class="bg-gradient-to-r from-blue-500 to-blue-600 p-6 text-white">
+                                    <h1 class="text-2xl font-bold mb-1">John Doe</h1>
+                                    <p class="text-blue-100 mb-3">Senior Software Engineer</p>
+                                    <div class="flex flex-wrap gap-3 text-sm">
+                                        <span><i class="fas fa-envelope"></i> john.doe@example.com</span>
+                                        <span><i class="fas fa-phone"></i> +1 (555) 123-4567</span>
+                                        <span><i class="fas fa-map-marker-alt"></i> San Francisco, CA</span>
+                                    </div>
+                                </div>
+
+                                <div class="resume-preview-content">
+                                    <div class="mb-6">
+                                        <h3 class="font-bold text-gray-900 mb-2 border-b-2 border-blue-500 pb-1">PROFESSIONAL SUMMARY</h3>
+                                        <p class="text-gray-700 text-sm leading-relaxed">
+                                            Experienced Software Engineer with 8+ years of expertise in full-stack development, cloud architecture, and team leadership. Proven track record of delivering scalable solutions that drive business growth and improve operational efficiency.
+                                        </p>
+                                    </div>
+
+                                    <div class="mb-6">
+                                        <h3 class="font-bold text-gray-900 mb-2 border-b-2 border-blue-500 pb-1">PROFESSIONAL EXPERIENCE</h3>
+                                        <div class="mb-4">
+                                            <div class="flex justify-between items-start mb-1">
+                                                <h4 class="font-semibold text-gray-900">Senior Software Engineer</h4>
+                                                <span class="text-sm text-gray-600">2021 - 2023</span>
+                                            </div>
+                                            <p class="text-sm text-gray-700 mb-2">Tech Corp, San Francisco, CA</p>
+                                            <ul class="text-sm text-gray-700 space-y-1">
+                                                <li>• Led development of microservices architecture serving 10M+ users</li>
+                                                <li>• Improved application performance by 40% through optimization</li>
+                                                <li>• Mentored team of 5 junior developers</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="mb-6">
+                                        <h3 class="font-bold text-gray-900 mb-2 border-b-2 border-blue-500 pb-1">EDUCATION</h3>
+                                        <div class="mb-2">
+                                            <div class="flex justify-between items-start">
+                                                <h4 class="font-semibold text-gray-900">B.S. Computer Science</h4>
+                                                <span class="text-sm text-gray-600">2015 - 2019</span>
+                                            </div>
+                                            <p class="text-sm text-gray-700">Stanford University, Stanford, CA</p>
+                                            <p class="text-sm text-gray-600">GPA: 3.8</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="mb-6">
+                                        <h3 class="font-bold text-gray-900 mb-2 border-b-2 border-blue-500 pb-1">SKILLS</h3>
+                                        <div class="space-y-1">
+                                            <p class="text-sm"><span class="font-semibold">Technical:</span> JavaScript, Python, React, Node.js, AWS, Docker, PostgreSQL</p>
+                                            <p class="text-sm"><span class="font-semibold">Soft Skills:</span> Team Leadership, Problem Solving, Agile Methodology</p>
+                                            <p class="text-sm"><span class="font-semibold">Languages:</span> English (Native), Spanish (Fluent)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Template Selection -->
+                            <div class="mt-6">
+                                <h3 class="font-semibold text-gray-900 mb-3">Choose Template</h3>
+                                <div class="grid grid-cols-2 gap-3">
+                                    <div class="template-card selected">
+                                        <div class="template-preview bg-gradient-to-br from-blue-50 to-blue-100"></div>
+                                        <div class="p-2">
+                                            <p class="text-xs font-medium text-center">Professional</p>
+                                        </div>
+                                    </div>
+                                    <div class="template-card">
+                                        <div class="template-preview bg-gradient-to-br from-gray-50 to-gray-100"></div>
+                                        <div class="p-2">
+                                            <p class="text-xs font-medium text-center">Modern</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            const mainContent = document.getElementById('mainContent');
+
+            sidebar.classList.toggle('open');
+            sidebar.classList.toggle('collapsed');
+            mainContent.classList.toggle('expanded');
+        }
+
+        // Close sidebar when clicking outside on mobile
+        document.addEventListener('click', function(event) {
+            const sidebar = document.getElementById('sidebar');
+            const menuToggle = document.querySelector('.mobile-menu-toggle');
+
+            if (window.innerWidth <= 1024 &&
+                !sidebar.contains(event.target) &&
+                !menuToggle.contains(event.target) &&
+                sidebar.classList.contains('open')) {
+                toggleSidebar();
+            }
+        });
+
+        // Auto-save functionality
+        let saveTimeout;
+        const inputs = document.querySelectorAll('.form-input, .form-textarea');
+
+        inputs.forEach(input => {
+            input.addEventListener('input', function() {
+                clearTimeout(saveTimeout);
+                saveTimeout = setTimeout(() => {
+                    console.log('Auto-saving...');
+                    // Here you would implement actual save functionality
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>

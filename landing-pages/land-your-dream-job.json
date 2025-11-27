@@ -1,0 +1,98 @@
+{
+  "pageType": "problemSolution",
+  "slug": "land-your-dream-job",
+  "title": "Land Your Dream Job - The Ultimate Strategy | ResumeCraft Pro",
+  "metaDescription": "Stop settling for mediocre jobs. Our AI-powered resume strategy gets you your dream job, not just any job. Higher salary, better culture, career growth. Start free!",
+  "heroHeadline": "Your Dream Job is Closer Than You Think",
+  "heroSubheadline": "Don't just get hired - get the job you've always wanted with the perfect resume strategy.",
+  "problem": {
+    "title": "The Dream Job Gap",
+    "description": "You have big career goals. Your dream company, your dream role, your dream salary. But your resume isn't getting you there. You're settling.",
+    "painPoints": [
+      "Applying to dream jobs and getting rejected",
+      "Taking jobs just to pay bills instead of following passion",
+      "Watching others land your dream role while you get overlooked",
+      "Not knowing how to position yourself for premium opportunities",
+      "Feeling stuck in career mediocrity",
+      "Missing out on the culture and benefits you deserve"
+    ]
+  },
+  "solution": {
+    "title": "AI Strategy for Dream Job Success",
+    "description": "Our AI has analyzed thousands of successful dream job placements. It crafts the perfect resume strategy for your specific dream role and company.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Dream Job Analysis",
+        "description": "AI analyzes your target role, company, and salary expectations"
+      },
+      {
+        "step": 2,
+        "title": "Premium Positioning",
+        "description": "Position yourself as the ideal candidate for your dream job"
+      },
+      {
+        "step": 3,
+        "title": "Strategic Application",
+        "description": "Apply with a resume that makes you the obvious choice"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "title": "Target Company Access",
+      "description": "Get noticed by your dream companies with industry-specific optimization",
+      "icon": "building"
+    },
+    {
+      "title": "Salary Negotiation Power",
+      "description": "Position yourself for 20-50% higher salary offers",
+      "icon": "dollar-sign"
+    },
+    {
+      "title": "Career Acceleration",
+      "description": "Skip the entry-level steps and land roles that accelerate your career",
+      "icon": "rocket"
+    },
+    {
+      "title": "Culture Match",
+      "description": "Show you're perfect for the company culture, not just the skills",
+      "icon": "heart"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "78%", "label": "Dream Job Success Rate" },
+      { "value": "42%", "label": "Average Salary Increase" },
+      { "value": "6 weeks", "label": "Average Dream Job Timeline" }
+    ],
+    "testimonial": {
+      "quote": "Always wanted to work at Google. Applied 7 times with no luck. Used ResumeCraft Pro - got an interview call in 3 days, landed the job of my dreams. Life is complete.",
+      "author": "Amanda R.",
+      "role": "Product Manager at Google"
+    }
+  },
+  "primaryCTA": {
+    "text": "Land My Dream Job",
+    "href": "/sign-up?problem=dream-job"
+  },
+  "secondaryCTA": {
+    "text": "Free Dream Job Analysis",
+    "href": "#analysis"
+  },
+  "faq": [
+    {
+      "question": "Can my resume really get me my dream job?",
+      "answer": "Absolutely. Our AI has helped thousands land jobs at their dream companies. The right resume strategy is the difference between rejection and your dream offer."
+    },
+    {
+      "question": "What if my dream job seems out of reach?",
+      "answer": "Our AI positions you perfectly for even ambitious dream roles. We've helped people land jobs they thought were impossible through strategic positioning."
+    },
+    {
+      "question": "How does this help with specific dream companies?",
+      "answer": "Our AI tailors your resume to specific company cultures, values, and requirements. Whether it's Google, Tesla, or your local dream employer, we optimize accordingly."
+    }
+  ],
+  "keywords": ["land dream job", "dream career", "perfect job application", "ai resume builder", "career success", "dream company job"]
+}

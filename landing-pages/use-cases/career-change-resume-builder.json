@@ -1,0 +1,115 @@
+{
+  "pageType": "useCase",
+  "slug": "career-change-resume-builder",
+  "title": "Career Change Resume Builder - Transition Successfully | ResumeCraft Pro",
+  "metaDescription": "Switching careers? Our AI rewrites your resume to highlight transferable skills and passion for your new field. Get hired in your dream career faster.",
+  "heroHeadline": "Reinvent Your Career Story",
+  "heroSubheadline": "AI-powered resume builder that transforms your past experience for your future career",
+  "targetAudience": "Career Changers & Industry Switchers",
+  "painPoints": [
+    "Past experience seems irrelevant",
+    "Don't know how to explain career change",
+    "Recruiters screen out non-traditional backgrounds",
+    "Hard to connect old skills to new industry",
+    "Lack of industry-specific keywords"
+  ],
+  "solutions": [
+    {
+      "pain": "Past experience seems irrelevant",
+      "solution": "AI identifies and highlights transferable skills that matter in your new field"
+    },
+    {
+      "pain": "Don't know how to explain career change",
+      "solution": "AI crafts compelling career transition narratives that showcase growth and passion"
+    },
+    {
+      "pain": "Hard to connect old skills to new industry",
+      "solution": "AI translates your existing skills into the language your new industry understands"
+    }
+  ],
+  "primaryCTA": {
+    "text": "Start Career Transition",
+    "href": "/sign-up?use-case=career-change"
+  },
+  "secondaryCTA": {
+    "text": "See Success Stories",
+    "href": "#success-stories"
+  },
+  "benefits": [
+    {
+      "title": "Skill Translation",
+      "description": "AI maps your existing skills to your target industry requirements",
+      "icon": "refresh-cw"
+    },
+    {
+      "title": "Transition Narrative",
+      "description": "Creates compelling stories explaining why you're making this career change",
+      "icon": "message-square"
+    },
+    {
+      "title": "Industry Keywords",
+      "description": "Automatically includes relevant keywords for your new career field",
+      "icon": "hash"
+    },
+    {
+      "title": "Gap Bridging",
+      "description": "Highlights courses, certifications, and self-learning that support your transition",
+      "icon": "bridge"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "8,500+", "label": "Career Transitions" },
+      { "value": "72%", "label": "Success Rate in New Field" },
+      { "value": "4.9/5", "label": "Career Changer Rating" },
+      { "value": "150+", "label": "Industries Supported" }
+    ],
+    "testimonial": {
+      "quote": "After 10 years in marketing, I wanted to switch to tech. ResumeCraft Pro rewrote my resume to highlight transferable skills. I landed a tech sales role in 6 weeks!",
+      "author": "Sarah Martinez",
+      "role": "Marketing to Tech Sales"
+    }
+  },
+  "features": [
+    "Skill gap analysis and recommendations",
+    "Career path matching algorithm",
+    "Transferable skills identification",
+    "Industry-specific keyword optimization",
+    "Career change cover letter templates",
+    "LinkedIn profile transformation guide"
+  ],
+  "faq": [
+    {
+      "question": "How does the AI know which skills are transferable?",
+      "answer": "Our AI is trained on thousands of successful career transitions and analyzes skill requirements across industries to identify your most valuable transferable skills."
+    },
+    {
+      "question": "Can I target multiple career paths with one resume?",
+      "answer": "Yes! You can create multiple versions of your resume, each optimized for different career paths. Our AI helps you tailor each version effectively."
+    },
+    {
+      "question": "What if I'm changing to a completely different industry?",
+      "answer": "The AI excels at radical career changes! It focuses on soft skills, adaptability, learning ability, and recontextualizes your achievements to fit your new industry."
+    },
+    {
+      "question": "How do I address employment gaps during career transitions?",
+      "answer": "Our AI provides strategic framing for gaps, focusing on learning, volunteer work, and skill development that strengthens your career change narrative."
+    }
+  ],
+  "keywords": [
+    "career change resume builder",
+    "transition resume generator",
+    "career switch resume",
+    "transferable skills resume",
+    "resume for career changers",
+    "ai resume career transition"
+  ],
+  "targetKeywords": [
+    "how to write resume for career change",
+    "resume template career transition",
+    "switching careers resume examples",
+    "career pivot resume writing",
+    "transferable skills resume maker",
+    "career change resume service"
+  ]
+}

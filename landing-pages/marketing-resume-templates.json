@@ -1,0 +1,79 @@
+{
+  "pageType": "industry",
+  "slug": "marketing-resume-templates",
+  "title": "Marketing Resume Templates - Digital Marketing Experts | ResumeCraft Pro",
+  "metaDescription": "Professional marketing resume templates for digital marketers, brand managers, and marketing executives. Showcase campaign results and ROI achievements.",
+  "heroHeadline": "AI Resume Builder for Marketing Professionals & Digital Marketers",
+  "heroSubheadline": "Create compelling marketing resumes that highlight your campaign successes, ROI achievements, and digital marketing expertise.",
+  "targetAudience": "Marketing Professionals, Digital Marketers, Brand Managers",
+  "industrySpecificBenefits": [
+    {
+      "title": "Campaign Results Quantification",
+      "description": "Showcase your marketing ROI, conversion rates, lead generation, and campaign success metrics with professional formatting."
+    },
+    {
+      "title": "Digital Marketing Skills Showcase",
+      "description": "Highlight your expertise in SEO, SEM, social media marketing, content marketing, and marketing automation tools."
+    },
+    {
+      "title": "Brand Management Achievements",
+      "description": "Present your brand development, market positioning, and brand awareness growth accomplishments effectively."
+    },
+    {
+      "title": "Marketing Analytics Integration",
+      "description": "Display your data-driven marketing decisions, A/B testing results, and customer acquisition cost optimizations."
+    }
+  ],
+  "keyFeatures": [
+    "Marketing campaign metrics",
+    "Social media growth statistics",
+    "Content marketing portfolio",
+    "Marketing automation expertise",
+    "Customer acquisition optimization",
+    "Brand development achievements"
+  ],
+  "caseStudy": {
+    "company": "Digital Marketing Manager at Tech Startup",
+    "result": "Showcased 300% ROI marketing campaigns, received CMO interview opportunities",
+    "metric": "5x lead generation improvement highlighted"
+  },
+  "socialProof": {
+    "stats": [
+      { "value": "14,000+", "label": "Marketing Resumes Created" },
+      { "value": "86%", "label": "Marketing Role Success" },
+      { "value": "4.7/5", "label": "Marketing Professional Rating" }
+    ],
+    "testimonial": {
+      "quote": "The AI helped me quantify my marketing campaigns and show real business impact. Recruiters loved seeing specific numbers like 'increased conversion rates by 45%' and 'generated $2M in revenue'.",
+      "author": "Amanda Foster",
+      "role": "Senior Digital Marketing Manager"
+    }
+  },
+  "faq": [
+    {
+      "question": "How does it optimize marketing campaign descriptions?",
+      "answer": "Our AI helps you translate marketing activities into measurable results like ROI, conversion rates, customer acquisition costs, and brand awareness metrics that impress recruiters."
+    },
+    {
+      "question": "Can it handle digital marketing specializations?",
+      "answer": "Yes. We have specialized templates for SEO specialists, social media managers, content marketers, email marketing experts, and performance marketers."
+    },
+    {
+      "question": "How does it showcase marketing analytics?",
+      "answer": "The templates highlight your data-driven marketing approach, A/B testing results, customer journey optimization, and marketing technology stack proficiency."
+    },
+    {
+      "question": "Is it suitable for marketing students and entry-level roles?",
+      "answer": "Absolutely. We help marketing graduates highlight internships, academic projects, certifications, and relevant skills effectively to land their first marketing role."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Create Marketing Resume Free",
+    "href": "/sign-up?industry=marketing"
+  },
+  "secondaryCTA": {
+    "text": "View Marketing Resume Examples",
+    "href": "#examples"
+  },
+  "keywords": ["marketing resume templates", "digital marketing resume builder", "brand manager resume ai", "marketing professional resume template", "content marketing resume generator"]
+}

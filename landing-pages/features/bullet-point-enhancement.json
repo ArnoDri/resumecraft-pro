@@ -1,0 +1,120 @@
+{
+  "pageType": "feature",
+  "slug": "bullet-point-enhancement",
+  "title": "Bullet Point Enhancement - Transform Job Descriptions into Achievements | ResumeCraft Pro",
+  "metaDescription": "Turn boring job duties into impressive achievements. AI enhances your resume bullet points with action verbs, metrics, and impact. See the difference instantly!",
+  "heroHeadline": "Turn Job Duties into Career Achievements",
+  "heroSubheadline": "AI transforms every bullet point from simple responsibilities to powerful accomplishments that impress recruiters.",
+  "primaryCTA": {
+    "text": "Enhance My Bullet Points",
+    "href": "/sign-up?feature=bullet-enhancement"
+  },
+  "secondaryCTA": {
+    "text": "See Transformations",
+    "href": "#transformations"
+  },
+  "benefits": [
+    {
+      "title": "Action Verb Enhancement",
+      "description": "Replace passive verbs with powerful action words that demonstrate leadership and initiative.",
+      "icon": "zap"
+    },
+    {
+      "title": "Quantification Magic",
+      "description": "AI adds numbers, percentages, and metrics to show measurable impact and results.",
+      "icon": "percent"
+    },
+    {
+      "title": "Achievement Focus",
+      "description": "Transform responsibilities into accomplishments that highlight your value and success.",
+      "icon": "star"
+    },
+    {
+      "title": "Industry-Specific Impact",
+      "description": "Tailors bullet points with language and metrics that matter in your specific field.",
+      "icon": "target"
+    },
+    {
+      "title": "Result-Oriented Language",
+      "description": "Focuses on outcomes and benefits delivered rather than just tasks performed.",
+      "icon": "check-circle"
+    },
+    {
+      "title": "One-Click Enhancement",
+      "description": "Enhance multiple bullet points simultaneously with intelligent AI suggestions.",
+      "icon": "refresh-cw"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "95%", "label": "Bullet Point Improvement" },
+      { "value": "4x", "label": "More Impactful Content" },
+      { "value": "50,000+", "label": "Bullet Points Enhanced" },
+      { "value": "4.8/5", "label": "User Rating" }
+    ],
+    "testimonial": {
+      "quote": "The bullet point enhancement was incredible. My resume went from listing job duties to showcasing real achievements. I landed 3 interviews in the first week!",
+      "author": "Jennifer Liu",
+      "role": "Marketing Coordinator"
+    }
+  },
+  "transformations": [
+    {
+      "industry": "Sales",
+      "before": "Responsible for managing client accounts and making sales calls",
+      "after": "Generated $2M+ in revenue by managing 50+ enterprise accounts and conducting 100+ strategic sales calls quarterly"
+    },
+    {
+      "industry": "Software Development",
+      "before": "Wrote code and fixed bugs in the application",
+      "after": "Developed 15+ production features using React and Node.js, reducing bug count by 60% and improving user engagement by 35%"
+    },
+    {
+      "industry": "Project Management",
+      "before": "Managed projects and coordinated with team members",
+      "after": "Led cross-functional teams of 20+ to deliver 30+ projects on time and under budget, achieving 95% client satisfaction rate"
+    },
+    {
+      "industry": "Customer Service",
+      "before": "Answered customer questions and resolved issues",
+      "after": "Resolved 500+ customer inquiries monthly with 98% satisfaction rate, reducing ticket resolution time by 40%"
+    }
+  ],
+  "enhancementTypes": [
+    {
+      "type": "Metric Addition",
+      "description": "AI identifies opportunities to add numbers, percentages, and quantifiable results to demonstrate impact."
+    },
+    {
+      "type": "Verb Strengthening",
+      "description": "Replaces weak verbs like 'responsible for' with strong action verbs like 'led', 'developed', 'achieved'."
+    },
+    {
+      "type": "Result Framing",
+      "description": "Reframes tasks to focus on outcomes and benefits delivered to the organization or customers."
+    },
+    {
+      "type": "Scope and Scale",
+      "description": "Adds context about team size, budget managed, project scope, or reach to show the scale of your work."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How does AI know what metrics to add?",
+      "answer": "Our AI analyzes industry standards and similar successful resumes to suggest realistic, impressive metrics. It also asks you clarifying questions about your actual achievements."
+    },
+    {
+      "question": "Can I customize the enhanced bullet points?",
+      "answer": "Absolutely! AI provides suggestions that you can edit, modify, or accept as-is. You maintain full control over your final content."
+    },
+    {
+      "question": "Does this work if I don't have exact numbers?",
+      "answer": "Yes! AI helps estimate reasonable metrics based on industry standards and guides you to recall specific achievements you might have overlooked."
+    },
+    {
+      "question": "Will enhanced bullet points pass ATS systems?",
+      "answer": "Yes! All enhancements are ATS-friendly. AI focuses on adding impact without compromising ATS compatibility or using problematic formatting."
+    }
+  ],
+  "keywords": ["bullet point enhancement", "resume achievement writing", "action verb resume", "quantify resume achievements", "resume impact statements", "professional resume accomplishments"]
+}

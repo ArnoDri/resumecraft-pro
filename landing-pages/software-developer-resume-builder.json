@@ -1,0 +1,79 @@
+{
+  "pageType": "industry",
+  "slug": "software-developer-resume-builder",
+  "title": "Software Developer Resume Builder - Stand Out to Tech Recruiters | ResumeCraft Pro",
+  "metaDescription": "Create the perfect software developer resume with AI. ATS-friendly templates, GitHub integration, and tech skills optimization. Get hired faster at top tech companies.",
+  "heroHeadline": "AI-Powered Resume Builder for Software Developers",
+  "heroSubheadline": "Build ATS-optimized resumes that showcase your coding skills and get you interviews at FAANG companies.",
+  "targetAudience": "Software Developers, Programmers, Engineers",
+  "industrySpecificBenefits": [
+    {
+      "title": "GitHub & Portfolio Integration",
+      "description": "Automatically import your projects and contributions to showcase your actual coding work."
+    },
+    {
+      "title": "Tech Skills Optimization",
+      "description": "AI optimizes your technical skills section with the exact keywords recruiters search for."
+    },
+    {
+      "title": "Project Showcase Templates",
+      "description": "Professional templates designed to highlight your development projects and achievements."
+    },
+    {
+      "title": "ATS-Friendly Tech Format",
+      "description": "Ensure your resume passes applicant tracking systems used by Google, Meta, and Amazon."
+    }
+  ],
+  "keyFeatures": [
+    "Automatic tech stack keyword optimization",
+    "Project impact quantification suggestions",
+    "GitHub project import and formatting",
+    "Technical achievements to business value translation",
+    "Stack Overflow and Kaggle profile integration",
+    "Certification and course highlighting"
+  ],
+  "caseStudy": {
+    "company": "Senior Full-Stack Developer",
+    "result": "Increased interview rate from 15% to 65% with optimized technical resume",
+    "metric": "4.3x more interviews in 2 weeks"
+  },
+  "socialProof": {
+    "stats": [
+      { "value": "15,000+", "label": "Developer Resumes Created" },
+      { "value": "89%", "label": "ATS Pass Rate" },
+      { "value": "4.8/5", "label": "Developer Rating" }
+    ],
+    "testimonial": {
+      "quote": "The AI understood my complex project architecture and helped me present it in a way recruiters actually understand. Got 3 interviews in the first week!",
+      "author": "Michael Chen",
+      "role": "Senior Software Engineer"
+    }
+  },
+  "faq": [
+    {
+      "question": "How does the AI optimize technical skills?",
+      "answer": "Our AI analyzes millions of developer job postings to identify the exact technical skills, frameworks, and tools that recruiters are searching for, then optimizes your resume accordingly."
+    },
+    {
+      "question": "Can I integrate my GitHub projects?",
+      "answer": "Yes! You can automatically import your GitHub repositories, and our AI will help you describe your contributions, technologies used, and measurable impact on each project."
+    },
+    {
+      "question": "Is this suitable for junior developers?",
+      "answer": "Absolutely. Our AI helps junior developers highlight their potential, learning abilities, and relevant projects even with limited work experience."
+    },
+    {
+      "question": "Does it work for specialized developer roles?",
+      "answer": "Yes. We have specialized templates and optimizations for frontend, backend, full-stack, mobile, DevOps, data engineering, and specialized developer roles."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Build Your Developer Resume Free",
+    "href": "/sign-up?industry=software-development"
+  },
+  "secondaryCTA": {
+    "text": "See Developer Examples",
+    "href": "#examples"
+  },
+  "keywords": ["software developer resume builder", "programmer resume template", "tech resume ai", "developer resume optimizer", "coding resume builder"]
+}

@@ -1,0 +1,97 @@
+{
+  "pageType": "feature",
+  "slug": "ai-resume-builder",
+  "title": "AI Resume Builder - Create Perfect Resumes in 5 Minutes | ResumeCraft Pro",
+  "metaDescription": "Build professional resumes with AI in minutes. Our AI resume builder powered by GPT-5-nano creates ATS-optimized resumes that get interviews. Try free!",
+  "heroHeadline": "Build Your Perfect Resume with AI",
+  "heroSubheadline": "Professional resumes in minutes, not hours. AI-powered content that impresses recruiters and passes ATS systems.",
+  "primaryCTA": {
+    "text": "Start Building Free",
+    "href": "/sign-up?feature=ai-resume-builder"
+  },
+  "secondaryCTA": {
+    "text": "See AI Examples",
+    "href": "#examples"
+  },
+  "benefits": [
+    {
+      "title": "AI-Powered Content",
+      "description": "GPT-5-nano generates professional bullet points and summaries tailored to your industry.",
+      "icon": "brain"
+    },
+    {
+      "title": "5-Minute Creation",
+      "description": "Go from blank page to polished resume in just 5 minutes with our smart AI assistant.",
+      "icon": "zap"
+    },
+    {
+      "title": "ATS Optimization",
+      "description": "Every resume is optimized to pass through Applicant Tracking Systems and reach human eyes.",
+      "icon": "check-circle"
+    },
+    {
+      "title": "Industry-Specific",
+      "description": "AI understands your industry and creates content that speaks the language recruiters expect.",
+      "icon": "briefcase"
+    },
+    {
+      "title": "Real-Time Preview",
+      "description": "See changes instantly as AI crafts your resume. Edit and refine with live updates.",
+      "icon": "eye"
+    },
+    {
+      "title": "Multiple Formats",
+      "description": "Export your AI-generated resume as PDF, Word, or share directly with recruiters.",
+      "icon": "download"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "50,000+", "label": "Resumes Created" },
+      { "value": "92%", "label": "ATS Pass Rate" },
+      { "value": "4.9/5", "label": "User Rating" },
+      { "value": "3x", "label": "More Interviews" }
+    ],
+    "testimonial": {
+      "quote": "I went from spending hours on my resume to having a professional one in 5 minutes. The AI content was perfect for my tech industry role.",
+      "author": "Michael Chen",
+      "role": "Software Engineer"
+    }
+  },
+  "howItWorks": [
+    {
+      "step": 1,
+      "title": "Enter Your Info",
+      "description": "Tell AI about your experience, skills, and target role in a simple conversation."
+    },
+    {
+      "step": 2,
+      "title": "AI Generates Content",
+      "description": "GPT-5-nano creates professional bullet points, summaries, and tailored content."
+    },
+    {
+      "step": 3,
+      "title": "Review & Export",
+      "description": "Edit if needed, then export your ATS-optimized resume in any format."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How good is the AI-generated content?",
+      "answer": "Our GPT-5-nano AI is trained on millions of successful resumes across industries. It creates professional, ATS-optimized content that matches what recruiters look for."
+    },
+    {
+      "question": "Can I edit the AI-generated content?",
+      "answer": "Absolutely! You have full control. AI provides the foundation, then you can tweak every word to perfectly match your voice and experience."
+    },
+    {
+      "question": "Will my resume pass ATS systems?",
+      "answer": "Yes! Our AI is specifically trained on ATS requirements and optimizes your resume with the right keywords and formatting to pass through automated screening."
+    },
+    {
+      "question": "How is this different from other resume builders?",
+      "answer": "While others just provide templates, we use advanced AI to generate actual content. No writer's block, no staring at blank pages - just professional results in minutes."
+    }
+  ],
+  "keywords": ["ai resume builder", "resume generator ai", "automatic resume creator", "gpt resume builder", "ats resume optimizer", "smart resume builder"]
+}

@@ -1,0 +1,141 @@
+{
+  "pageType": "feature",
+  "slug": "cover-letter-generator",
+  "title": "AI Cover Letter Generator - Perfect Cover Letters in Minutes | ResumeCraft Pro",
+  "metaDescription": "Create compelling cover letters that get you interviews. AI writes personalized cover letters matched to job descriptions. Professional templates included. Try free!",
+  "heroHeadline": "Write Perfect Cover Letters with AI",
+  "heroSubheadline": "Personalized, compelling cover letters that match job descriptions and showcase your unique value. Generated in minutes.",
+  "primaryCTA": {
+    "text": "Create My Cover Letter",
+    "href": "/sign-up?feature=cover-letter"
+  },
+  "secondaryCTA": {
+    "text": "See Cover Letter Examples",
+    "href": "#examples"
+  },
+  "benefits": [
+    {
+      "title": "Job Description Matching",
+      "description": "AI analyzes job postings and creates cover letters that perfectly match employer requirements.",
+      "icon": "target"
+    },
+    {
+      "title": "Personalized Content",
+      "description": "No generic templates. AI creates unique content based on your experience and the specific role.",
+      "icon": "user-check"
+    },
+    {
+      "title": "Professional Templates",
+      "description": "Choose from multiple professional templates designed by HR experts for maximum impact.",
+      "icon": "layout"
+    },
+    {
+      "title": "Industry-Specific Language",
+      "description": "Uses the right terminology and tone for your specific industry and company culture.",
+      "icon": "briefcase"
+    },
+    {
+      "title": "Value Proposition Focus",
+      "description": "Highlights what makes you unique and why you're the perfect fit for the role.",
+      "icon": "star"
+    },
+    {
+      "title": "One-Click Customization",
+      "description": "Easily adjust tone, length, and focus areas to match different application strategies.",
+      "icon": "sliders"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "40,000+", "label": "Cover Letters Created" },
+      { "value": "3x", "label": "Higher Response Rate" },
+      { "value": "88%", "label": "User Success Rate" },
+      { "value": "4.9/5", "label": "Quality Rating" }
+    ],
+    "testimonial": {
+      "quote": "I used to dread writing cover letters. Now AI creates personalized ones that get responses. I landed my dream job thanks to an AI-generated cover letter!",
+      "author": "Robert Thompson",
+      "role": "Business Analyst"
+    }
+  },
+  "coverLetterTypes": [
+    {
+      "type": "Application Cover Letter",
+      "description": "Traditional cover letter responding to specific job postings with tailored content and value proposition.",
+      "useCase": "When applying for advertised positions"
+    },
+    {
+      "type": "Networking Cover Letter",
+      "description": "Professional introduction letter for reaching out to contacts or exploring opportunities.",
+      "useCase": "For networking and informational interviews"
+    },
+    {
+      "type": "Career Change Cover Letter",
+      "description": "Strategic letter explaining career transition and highlighting transferable skills.",
+      "useCase": "When switching industries or roles"
+    },
+    {
+      "type": "Follow-Up Cover Letter",
+      "description": "Polite follow-up letter after interviews or application submissions.",
+      "useCase": "Post-interview or application follow-up"
+    }
+  ],
+  "howItWorks": [
+    {
+      "step": 1,
+      "title": "Provide Job Details",
+      "description": "Paste the job description or provide details about the role you're applying for."
+    },
+    {
+      "step": 2,
+      "title": "Share Your Experience",
+      "description": "Tell AI about your background, skills, and relevant achievements for this position."
+    },
+    {
+      "step": 3,
+      "title": "Generate & Customize",
+      "description": "AI creates a compelling cover letter. Edit, refine, and export in your preferred format."
+    }
+  ],
+  "templates": [
+    {
+      "name": "Professional Classic",
+      "style": "Traditional format perfect for corporate positions",
+      "tone": "Formal and professional"
+    },
+    {
+      "name": "Modern Creative",
+      "style": "Contemporary design for creative industries and startups",
+      "tone": "Professional yet approachable"
+    },
+    {
+      "name": "Executive Impact",
+      "style": "Strategic format for leadership and senior positions",
+      "tone": "Confident and results-focused"
+    },
+    {
+      "name": "Entry-Level Enthusiasm",
+      "style": "Warm format for recent graduates and early career",
+      "tone": "Energetic and growth-oriented"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How personalized are the AI-generated cover letters?",
+      "answer": "Highly personalized! AI analyzes both your experience and the job description to create unique content that specifically addresses employer needs and highlights your relevant achievements."
+    },
+    {
+      "question": "Can I use this for any type of job application?",
+      "answer": "Yes! Our AI works for all industries and career levels, from entry-level positions to executive roles, and adapts tone and content accordingly."
+    },
+    {
+      "question": "How long does it take to generate a cover letter?",
+      "answer": "Most users generate a complete, personalized cover letter in under 2 minutes. The AI analyzes everything and creates compelling content instantly."
+    },
+    {
+      "question": "Do the cover letters sound robotic or generic?",
+      "answer": "Not at all! Our AI is trained on thousands of successful cover letters and creates human-like, personalized content that sounds natural and authentic."
+    }
+  ],
+  "keywords": ["ai cover letter generator", "cover letter builder", "professional cover letter templates", "job application cover letter", "cover letter creator", "personalized cover letters"]
+}

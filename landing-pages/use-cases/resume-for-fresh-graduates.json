@@ -1,0 +1,115 @@
+{
+  "pageType": "useCase",
+  "slug": "resume-for-fresh-graduates",
+  "title": "Resume Builder for Fresh Graduates - Get Hired Fast | ResumeCraft Pro",
+  "metaDescription": "Struggling with your first resume? Our AI creates impressive resumes for fresh graduates. Get past ATS and land interviews with no experience needed.",
+  "heroHeadline": "Your First Resume, Perfectly Crafted",
+  "heroSubheadline": "AI-powered resume builder designed for recent graduates with little to no work experience",
+  "targetAudience": "Fresh Graduates & Students",
+  "painPoints": [
+    "No work experience to list",
+    "Don't know what recruiters want",
+    "ATS keeps rejecting your resume",
+    "Struggling to sound professional",
+    "Competing against experienced candidates"
+  ],
+  "solutions": [
+    {
+      "pain": "No work experience to list",
+      "solution": "AI highlights your education, projects, internships, and skills effectively"
+    },
+    {
+      "pain": "Don't know what recruiters want",
+      "solution": "AI crafts content based on thousands of successful graduate resumes"
+    },
+    {
+      "pain": "ATS keeps rejecting your resume",
+      "solution": "Built-in ATS optimization ensures your resume gets through filters"
+    }
+  ],
+  "primaryCTA": {
+    "text": "Build Your Graduate Resume",
+    "href": "/sign-up?use-case=fresh-graduates"
+  },
+  "secondaryCTA": {
+    "text": "View Graduate Examples",
+    "href": "#examples"
+  },
+  "benefits": [
+    {
+      "title": "Experience Highlighting",
+      "description": "AI transforms your internships, projects, and coursework into impressive professional experience",
+      "icon": "star"
+    },
+    {
+      "title": "Entry-Level Focus",
+      "description": "Templates and content optimized specifically for graduate and entry-level positions",
+      "icon": "graduation-cap"
+    },
+    {
+      "title": "ATS-Friendly",
+      "description": "95% ATS pass rate with optimized keywords and formatting for entry-level roles",
+      "icon": "shield-check"
+    },
+    {
+      "title": "Professional Language",
+      "description": "AI elevates your achievements with powerful action verbs and professional tone",
+      "icon": "pen-tool"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "15,000+", "label": "Graduates Hired" },
+      { "value": "87%", "label": "Interview Rate" },
+      { "value": "4.8/5", "label": "Student Rating" },
+      { "value": "2,000+", "label": "Universities Recommended" }
+    ],
+    "testimonial": {
+      "quote": "ResumeCraft Pro turned my minimal experience into a standout resume. I landed 3 interviews in the first week!",
+      "author": "Alex Chen",
+      "role": "Computer Science Graduate"
+    }
+  },
+  "features": [
+    "AI-powered achievement rephrasing",
+    "Education section optimization",
+    "Project experience showcase",
+    "Skills assessment and matching",
+    "Cover letter generator for graduates",
+    "LinkedIn profile sync"
+  ],
+  "faq": [
+    {
+      "question": "What if I have no work experience at all?",
+      "answer": "Our AI is trained to highlight academic projects, volunteer work, extracurricular activities, and skills as relevant experience for entry-level positions."
+    },
+    {
+      "question": "Can you help me choose the right resume format?",
+      "answer": "Absolutely! Our AI analyzes your background and suggests the best format (chronological, functional, or combination) for fresh graduates."
+    },
+    {
+      "question": "Do you have templates for different majors?",
+      "answer": "Yes! We have specialized templates for technical, creative, business, and healthcare fields, each optimized for graduates in those industries."
+    },
+    {
+      "question": "How do I make my resume stand out against experienced candidates?",
+      "answer": "Our AI focuses on your potential, achievements, and modern skills. We emphasize what makes graduates valuable: fresh perspectives, latest education, and adaptability."
+    }
+  ],
+  "keywords": [
+    "resume builder for fresh graduates",
+    "graduate resume generator",
+    "entry level resume builder",
+    "resume for students with no experience",
+    "college graduate resume template",
+    "ai resume maker for freshers"
+  ],
+  "targetKeywords": [
+    "resume for recent graduate",
+    "how to write resume after graduation",
+    "resume template fresh graduate",
+    "entry level resume examples",
+    "graduate resume writing service",
+    "student resume builder online"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "pageType": "useCase",
+  "slug": "internal-promotion-resume",
+  "title": "Internal Promotion Resume Builder - Get Promoted | ResumeCraft Pro",
+  "metaDescription": "Ready for a promotion? Our AI crafts the perfect internal promotion resume highlighting achievements, leadership potential, and company impact. Start today!",
+  "heroHeadline": "Your Promotion Journey Starts Here",
+  "heroSubheadline": "AI-powered resume builder that positions you as the obvious choice for internal advancement",
+  "targetAudience": "Internal Candidates Seeking Promotion",
+  "painPoints": [
+    "Managers don't know about my achievements",
+    "Hard to showcase growth within the company",
+    "Don't know how to write a promotion request",
+    "Competing with external candidates",
+    "Uncertain about formatting internal resume"
+  ],
+  "solutions": [
+    {
+      "pain": "Managers don't know about my achievements",
+      "solution": "AI quantifies your impact and presents achievements in a way that gets management attention"
+    },
+    {
+      "pain": "Hard to showcase growth within the company",
+      "solution": "AI maps your career progression and highlights readiness for the next level"
+    },
+    {
+      "pain": "Don't know how to write a promotion request",
+      "solution": "AI crafts compelling promotion narratives that demonstrate your value and potential"
+    }
+  ],
+  "primaryCTA": {
+    "text": "Create Promotion Resume",
+    "href": "/sign-up?use-case=internal-promotion"
+  },
+  "secondaryCTA": {
+    "text": "View Promotion Examples",
+    "href": "#examples"
+  },
+  "benefits": [
+    {
+      "title": "Achievement Quantification",
+      "description": "AI translates your daily work into measurable business impact and leadership potential",
+      "icon": "trending-up"
+    },
+    {
+      "title": "Company Knowledge Leverage",
+      "description": "Highlights your deep understanding of company culture, processes, and relationships",
+      "icon": "building"
+    },
+    {
+      "title": "Leadership Potential",
+      "description": "Showcases mentorship, initiative-taking, and decision-making abilities",
+      "icon": "users"
+    },
+    {
+      "title": "Next-Level Readiness",
+      "description": "Demonstrates you've already performing at the level you want to reach",
+      "icon": "arrow-up-circle"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "5,000+", "label": "Internal Promotions" },
+      { "value": "78%", "label": "Promotion Success Rate" },
+      { "value": "4.9/5", "label": "Career Growth Rating" },
+      { "value": "50%", "label": "Faster Promotions" }
+    ],
+    "testimonial": {
+      "quote": "I was overlooked twice for promotions. ResumeCraft Pro helped me document my achievements properly. Got promoted to Senior Manager in just 3 months!",
+      "author": "Jennifer Liu",
+      "role": "Project Manager to Senior Manager"
+    }
+  },
+  "features": [
+    "Internal achievement tracking",
+    "Company impact measurement",
+    "Leadership skill showcase",
+    "Cross-department collaboration highlights",
+    "Promotion readiness assessment",
+    "Internal networking features"
+  ],
+  "faq": [
+    {
+      "question": "How is an internal promotion resume different?",
+      "answer": "Internal promotion resumes focus more on company-specific achievements, leadership within the organization, and future value. They leverage your insider knowledge of the company."
+    },
+    {
+      "question": "Should I mention specific managers or teams?",
+      "answer": "Yes! Our AI helps you strategically mention collaborations with key stakeholders and your positive impact on various departments, demonstrating your cross-functional value."
+    },
+    {
+      "question": "What if I don't have formal leadership experience?",
+      "answer": "The AI identifies informal leadership opportunities you've taken, mentorship roles, and initiative-driven projects that demonstrate leadership potential."
+    },
+    {
+      "question": "How do I address gaps in my internal role?",
+      "answer": "Our AI frames any role transitions or challenges as learning opportunities that prepared you for the next level of responsibility."
+    },
+    {
+      "question": "Can this help me negotiate salary with promotion?",
+      "answer": "Absolutely! The AI quantifies your achievements and market value, giving you strong data points for salary negotiation discussions."
+    }
+  ],
+  "keywords": [
+    "internal promotion resume",
+    "promotion resume builder",
+    "job advancement resume",
+    "internal application resume",
+    "resume for promotion within company",
+    "career advancement resume maker"
+  ],
+  "targetKeywords": [
+    "how to write resume for promotion",
+    "internal promotion resume examples",
+    "promotion application template",
+    "resume for job advancement",
+    "corporate promotion resume",
+    "career growth resume builder"
+  ]
+}

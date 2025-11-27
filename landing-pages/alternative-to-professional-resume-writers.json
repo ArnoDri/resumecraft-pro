@@ -1,0 +1,96 @@
+{
+  "pageType": "comparison",
+  "slug": "alternative-to-professional-resume-writers",
+  "title": "Professional Resume Writers Alternative - AI ResumeCraft Pro",
+  "metaDescription": "Skip expensive resume writers! ResumeCraft Pro's AI creates ATS-optimized resumes in minutes, not weeks. Professional results at 10% of the cost. Try free!",
+  "heroHeadline": "The $500 Resume Writer Alternative That Works Better",
+  "heroSubheadline": "Why pay for expensive resume writers when AI can create better resumes, faster, for a fraction of the cost?",
+  "competitor": "Professional Resume Writers",
+  "comparisonTable": [
+    {
+      "feature": "Cost",
+      "us": "$0-29",
+      "them": "$200-1000",
+      "ourDescription": "Professional AI resume creation at affordable prices",
+      "theirDescription": "Expensive hourly rates and package deals"
+    },
+    {
+      "feature": "Turnaround Time",
+      "us": "5 minutes",
+      "them": "1-2 weeks",
+      "ourDescription": "Instant resume creation and downloading",
+      "theirDescription": "Long consultation and revision cycles"
+    },
+    {
+      "feature": "ATS Optimization",
+      "us": true,
+      "them": "Sometimes",
+      "ourDescription": "Built-in ATS scoring and guaranteed optimization",
+      "theirDescription": "Varies by writer - many lack ATS expertise"
+    },
+    {
+      "feature": "Industry Expertise",
+      "us": true,
+      "them": "Sometimes",
+      "ourDescription": "AI trained on thousands of successful resumes across all industries",
+      "theirDescription": "Limited to writer's specific experience"
+    },
+    {
+      "feature": "Unlimited Revisions",
+      "us": true,
+      "them": false,
+      "ourDescription": "Edit and improve your resume anytime",
+      "theirDescription": "Limited revisions included in package"
+    },
+    {
+      "feature": "Cover Letter Included",
+      "us": true,
+      "them": "Usually Extra",
+      "ourDescription": "Matching cover letters generated automatically",
+      "theirDescription": "Additional cost for cover letter writing"
+    }
+  ],
+  "whyBetter": [
+    "Save 90% compared to traditional resume writers",
+    "Get your resume in 5 minutes, not 2 weeks",
+    "AI has analyzed more successful resumes than any human",
+    "Built-in ATS optimization most writers don't offer",
+    "Unlimited edits and multiple versions",
+    "Cover letters included automatically"
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "95%", "label": "Cost Savings" },
+      { "value": "1000x", "label": "Faster Turnaround" },
+      { "value": "8,000+", "label": "Users Saved from Expensive Writers" }
+    ],
+    "testimonial": {
+      "quote": "I was about to pay $750 for a resume writer. Tried ResumeCraft Pro first and got more interviews with the AI resume than my friend who paid $800 to a professional writer!",
+      "author": "Michelle Chen",
+      "role": "Healthcare Administrator"
+    }
+  },
+  "faq": [
+    {
+      "question": "Can AI really replace professional resume writers?",
+      "answer": "Our AI has analyzed thousands of successful resumes across all industries and understands ATS optimization better than most human writers. Plus, you get instant results, unlimited revisions, and cover letters included - all at a fraction of the cost."
+    },
+    {
+      "question": "What if I need industry-specific expertise?",
+      "answer": "Our AI is trained on successful resumes from every industry - tech, healthcare, finance, education, and more. It understands industry-specific keywords and formatting that many writers don't know across multiple fields."
+    },
+    {
+      "question": "Can I still use a human writer to review my AI resume?",
+      "answer": "Absolutely! Many users create their resume with our AI first, then have a human review it for personal touch. You'll save money and time while getting the best of both worlds."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Try AI Resume Builder - Save $500",
+    "href": "/sign-up?ref=vs-resume-writers"
+  },
+  "secondaryCTA": {
+    "text": "Compare Cost Calculator",
+    "href": "/cost-comparison?ref=vs-resume-writers"
+  },
+  "keywords": ["alternative to resume writers", "ai vs human resume writers", "cheap resume writers", "resume writing services alternative", "professional resume builder"]
+}

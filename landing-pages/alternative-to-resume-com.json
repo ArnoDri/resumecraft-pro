@@ -1,0 +1,96 @@
+{
+  "pageType": "comparison",
+  "slug": "alternative-to-resume-com",
+  "title": "Best Resume.com Alternative - ResumeCraft Pro with AI Content",
+  "metaDescription": "Looking for a Resume.com alternative? ResumeCraft Pro offers AI resume generation, ATS optimization, and free downloads. Switch today and get more interviews!",
+  "heroHeadline": "The Resume.com Alternative That Actually Gets You Hired",
+  "heroSubheadline": "Why thousands are switching from Resume.com to AI-powered resume building with ResumeCraft Pro.",
+  "competitor": "Resume.com",
+  "comparisonTable": [
+    {
+      "feature": "AI Resume Writing",
+      "us": true,
+      "them": false,
+      "ourDescription": "GPT-5-nano generates professional resume content instantly",
+      "theirDescription": "Manual content writing with basic suggestions only"
+    },
+    {
+      "feature": "ATS Optimization",
+      "us": true,
+      "them": false,
+      "ourDescription": "Built-in ATS scanner and optimization scoring",
+      "theirDescription": "No ATS compatibility checking or optimization"
+    },
+    {
+      "feature": "Free Resume Downloads",
+      "us": true,
+      "them": false,
+      "ourDescription": "Unlimited free PDF downloads with no watermarks",
+      "theirDescription": "Subscription required for download features"
+    },
+    {
+      "feature": "Cover Letter Creation",
+      "us": true,
+      "them": false,
+      "ourDescription": "AI generates matching cover letters automatically",
+      "theirDescription": "Basic cover letter templates only"
+    },
+    {
+      "feature": "Industry Content",
+      "us": true,
+      "them": false,
+      "ourDescription": "Content tailored to specific industries and job roles",
+      "theirDescription": "Generic professional templates"
+    },
+    {
+      "feature": "Real-time Preview",
+      "us": true,
+      "them": true,
+      "ourDescription": "Live preview with instant formatting and content updates",
+      "theirDescription": "Basic preview without AI enhancements"
+    }
+  ],
+  "whyBetter": [
+    "AI writes your resume - no more staring at blank templates",
+    "ATS optimization ensures recruiters see your application",
+    "Free unlimited downloads - no subscription traps",
+    "Industry-specific content for better job targeting",
+    "Matching cover letters created automatically",
+    "Modern interface designed for 2025 job seekers"
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "80%", "label": "Cost Savings vs Resume.com" },
+      { "value": "3.5x", "label": "More Interview Callbacks" },
+      { "value": "12,000+", "label": "Users Switched This Month" }
+    ],
+    "testimonial": {
+      "quote": "Resume.com was costing me $29/month and I wasn't getting any interviews. ResumeCraft Pro is free and the AI content and ATS scoring got me hired in 2 weeks!",
+      "author": "Amanda Rodriguez",
+      "role": "Sales Representative"
+    }
+  },
+  "faq": [
+    {
+      "question": "Why switch from Resume.com to ResumeCraft Pro?",
+      "answer": "ResumeCraft Pro offers AI content generation and ATS optimization that Resume.com lacks. Plus, we provide free resume creation and downloads instead of subscription fees. Most importantly, our users get significantly more interviews."
+    },
+    {
+      "question": "Can I transfer my resume from Resume.com?",
+      "answer": "Yes! Simply copy your resume content from Resume.com and paste it into ResumeCraft Pro. Our AI will then enhance it with better keywords, formatting, and ATS optimization to improve your interview chances."
+    },
+    {
+      "question": "Is the free version really comparable to Resume.com's paid version?",
+      "answer": "Our free version is actually better than Resume.com's paid version. You get AI content generation, ATS optimization, unlimited downloads, and matching cover letters - all features that Resume.com charges for or doesn't offer at all."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Switch Now - Start Free",
+    "href": "/sign-up?ref=alternative-to-resume-com"
+  },
+  "secondaryCTA": {
+    "text": "Transfer Your Resume Now",
+    "href": "/import-resume?ref=alternative-to-resume-com"
+  },
+  "keywords": ["resume.com alternative", "better than resume.com", "resume.com competitor", "free resume builder", "ai resume generator"]
+}

@@ -1,0 +1,98 @@
+{
+  "pageType": "problemSolution",
+  "slug": "professional-resume-help",
+  "title": "Professional Resume Help That Gets Hired | ResumeCraft Pro",
+  "metaDescription": "Need professional resume help? Our AI creates executive-level resumes that impress recruiters. ATS-optimized, professionally written, interview-proven. Start free!",
+  "heroHeadline": "Professional Resume Help That Actually Works",
+  "heroSubheadline": "Executive-quality resumes without the executive price tag. AI-powered help for career success.",
+  "problem": {
+    "title": "Professional Resume Help is Expensive and Hit-or-Miss",
+    "description": "You need a professional resume. But resume writers charge $500-2000+ and results vary wildly. You can't afford to gamble with your career.",
+    "painPoints": [
+      "Resume writers cost more than your monthly rent",
+      "No guarantee of results or interviews",
+      "Weeks of back-and-forth with writers",
+      "Generic templates that don't stand out",
+      "Not knowing if the writer actually understands your industry",
+      "Wasting money on services that don't deliver"
+    ]
+  },
+  "solution": {
+    "title": "AI-Powered Professional Help at a Fraction of the Cost",
+    "description": "Get the same quality as top resume writers, powered by AI trained on thousands of successful resumes across every industry.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Expert Analysis",
+        "description": "AI analyzes your experience against industry standards and job requirements"
+      },
+      {
+        "step": 2,
+        "title": "Professional Writing",
+        "description": "Executive-level content written in professional language that impresses"
+      },
+      {
+        "step": 3,
+        "title": "Strategic Optimization",
+        "description": "Optimized for both human readers and ATS systems for maximum impact"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "title": "Executive Quality",
+      "description": "Same caliber as $2000+ professional resume writers",
+      "icon": "gem"
+    },
+    {
+      "title": "Industry Expertise",
+      "description": "AI trained on successful resumes in every professional field",
+      "icon": "briefcase"
+    },
+    {
+      "title": "Instant Results",
+      "description": "No waiting weeks - get your professional resume in minutes",
+      "icon": "bolt"
+    },
+    {
+      "title": "Affordable Excellence",
+      "description": "Professional resume help at 1/10th the traditional cost",
+      "icon": "piggy-bank"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "95%", "label": "Client Satisfaction" },
+      { "value": "93%", "label": "Interview Rate" },
+      { "value": "$1,800", "label": "Saved vs Traditional Writers" }
+    ],
+    "testimonial": {
+      "quote": "Was going to pay $1500 for a professional resume writer. Found ResumeCraft Pro instead. Got a better resume in 20 minutes and landed my dream job. Best decision ever.",
+      "author": "Jennifer L.",
+      "role": "Senior Director"
+    }
+  },
+  "primaryCTA": {
+    "text": "Get Professional Resume Help",
+    "href": "/sign-up?problem=professional-help"
+  },
+  "secondaryCTA": {
+    "text": "Compare to Traditional Writers",
+    "href": "#comparison"
+  },
+  "faq": [
+    {
+      "question": "How does this compare to professional resume writers?",
+      "answer": "Our AI produces the same quality as top resume writers but costs 90% less and delivers results in minutes instead of weeks."
+    },
+    {
+      "question": "Is AI really better than human writers?",
+      "answer": "Our AI has analyzed thousands of successful resumes across all industries, giving it more data and expertise than most human writers."
+    },
+    {
+      "question": "What if I need industry-specific expertise?",
+      "answer": "Our AI has been trained on successful resumes from every major industry and understands what recruiters look for in your specific field."
+    }
+  ],
+  "keywords": ["professional resume help", "resume writer alternative", "executive resume service", "ai resume builder", "professional resume writing", "resume expert help"]
+}

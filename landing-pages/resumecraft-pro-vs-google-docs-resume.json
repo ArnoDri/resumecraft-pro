@@ -1,0 +1,96 @@
+{
+  "pageType": "comparison",
+  "slug": "resumecraft-pro-vs-google-docs-resume",
+  "title": "ResumeCraft Pro vs Google Docs - Build Resumes 10x Faster",
+  "metaDescription": "Why ResumeCraft Pro beats Google Docs for resumes: AI content generation, ATS optimization, professional templates, and instant export. Try free today!",
+  "heroHeadline": "ResumeCraft Pro vs Google Docs: The Modern Resume Battle",
+  "heroSubheadline": "AI-powered resume building vs blank document. One gets you hired, the other leaves you staring at a cursor.",
+  "competitor": "Google Docs Resume",
+  "comparisonTable": [
+    {
+      "feature": "AI Resume Content Generation",
+      "us": true,
+      "them": false,
+      "ourDescription": "GPT-5-nano writes professional resume content in seconds",
+      "theirDescription": "Completely blank document - you write everything"
+    },
+    {
+      "feature": "Professional Templates",
+      "us": true,
+      "them": false,
+      "ourDescription": "ATS-optimized resume templates designed by HR experts",
+      "theirDescription": "Generic document templates, not resume-specific"
+    },
+    {
+      "feature": "ATS Optimization",
+      "us": true,
+      "them": false,
+      "ourDescription": "Built-in scoring ensures your resume passes applicant tracking systems",
+      "theirDescription": "No formatting optimization for recruiters"
+    },
+    {
+      "feature": "Cover Letter Generation",
+      "us": true,
+      "them": false,
+      "ourDescription": "AI creates matching cover letters automatically",
+      "theirDescription": "Must create from scratch"
+    },
+    {
+      "feature": "Format Consistency",
+      "us": true,
+      "them": false,
+      "ourDescription": "Perfect formatting maintained automatically",
+      "theirDescription": "Manual formatting often breaks during editing"
+    },
+    {
+      "feature": "Time to Complete Resume",
+      "us": "5 minutes",
+      "them": "2-4 hours",
+      "ourDescription": "Complete professional resume in under 5 minutes",
+      "theirDescription": "Hours of research, writing, and formatting"
+    }
+  ],
+  "whyBetter": [
+    "Stop staring at blank pages - AI writes your resume content",
+    "ATS optimization ensures recruiters actually see your application",
+    "Professional formatting that never breaks",
+    "Matching cover letters included automatically",
+    "Complete resume in 5 minutes, not 4 hours",
+    "Export-optimized PDFs for online applications"
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "30x", "label": "Faster Than Google Docs" },
+      { "value": "95%", "label": "Formatting Success Rate" },
+      { "value": "25,000+", "label": "Users Switched from Docs" }
+    ],
+    "testimonial": {
+      "quote": "I spent 3 days trying to create a resume in Google Docs. With ResumeCraft Pro, I had a better, ATS-optimized resume in 7 minutes. The AI content is incredible!",
+      "author": "David Martinez",
+      "role": "Recent Graduate"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can't I just use a Google Docs template for free?",
+      "answer": "Google Docs templates are generic documents, not professional resume templates. They lack ATS optimization, industry-specific content, and professional formatting. Plus, you still have to write everything from scratch."
+    },
+    {
+      "question": "What happens if I want to edit my resume later?",
+      "answer": "Your resume is saved in your ResumeCraft Pro account and can be edited anytime. Unlike Google Docs where you might lose formatting, our templates maintain perfect consistency across all edits."
+    },
+    {
+      "question": "Is the AI content really better than writing it myself?",
+      "answer": "Our AI analyzes thousands of successful resumes and job descriptions to create optimized content. Most users report 3x more interview callbacks with AI-written resumes than self-written ones from Google Docs."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Create Your Resume in 5 Minutes",
+    "href": "/sign-up?ref=vs-google-docs"
+  },
+  "secondaryCTA": {
+    "text": "See AI Content Examples",
+    "href": "/examples?ref=vs-google-docs"
+  },
+  "keywords": ["google docs resume", "alternative to google docs resume", "resume builder better than docs", "ats resume template", "google docs resume template"]
+}

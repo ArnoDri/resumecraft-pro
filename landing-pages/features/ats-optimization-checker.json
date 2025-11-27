@@ -1,0 +1,154 @@
+{
+  "pageType": "feature",
+  "slug": "ats-optimization-checker",
+  "title": "ATS Optimization Checker - Score Your Resume Instantly | ResumeCraft Pro",
+  "metaDescription": "Check if your resume passes ATS systems. Get instant scoring, keyword analysis, and improvement suggestions. Ensure your resume reaches human recruiters. Try free!",
+  "heroHeadline": "Make Sure Your Resume Passes ATS Systems",
+  "heroSubheadline": "Instant ATS scoring and optimization. Get your resume past automated systems and in front of human recruiters.",
+  "primaryCTA": {
+    "text": "Check My ATS Score",
+    "href": "/sign-up?feature=ats-checker"
+  },
+  "secondaryCTA": {
+    "text": "See Score Improvement Examples",
+    "href": "#examples"
+  },
+  "benefits": [
+    {
+      "title": "Instant ATS Score",
+      "description": "Get a 0-100 score showing how well your resume will perform against ATS systems.",
+      "icon": "gauge"
+    },
+    {
+      "title": "Keyword Analysis",
+      "description": "Identify missing keywords from job descriptions that ATS systems look for in your industry.",
+      "icon": "search"
+    },
+    {
+      "title": "Format Validation",
+      "description": "Checks for formatting issues that cause ATS systems to misread or reject your resume.",
+      "icon": "file-check"
+    },
+    {
+      "title": "Optimization Suggestions",
+      "description": "AI provides specific, actionable recommendations to improve your ATS compatibility.",
+      "icon": "lightbulb"
+    },
+    {
+      "title": "Industry Benchmarking",
+      "description": "Compare your resume's ATS score against successful resumes in your industry.",
+      "icon": "chart-bar"
+    },
+    {
+      "title": "Real-Time Improvements",
+      "description": "See your ATS score improve instantly as you implement AI suggestions.",
+      "icon": "trending-up"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "150,000+", "label": "Resumes Scored" },
+      { "value": "92%", "label": "Score Improvement Rate" },
+      { "value": "85+", "label": "Average Final Score" },
+      { "value": "4.8/5", "label": "Checker Rating" }
+    ],
+    "testimonial": {
+      "quote": "My resume was getting rejected everywhere. The ATS checker showed why and helped me fix it. After optimization, I got 5 interviews in one week!",
+      "author": "Lisa Wang",
+      "role": "Data Analyst"
+    }
+  },
+  "scoringFactors": [
+    {
+      "factor": "Keyword Match",
+      "weight": "30%",
+      "description": "How well your resume matches industry-specific and job-relevant keywords"
+    },
+    {
+      "factor": "Format Compatibility",
+      "weight": "25%",
+      "description": "ATS-friendly formatting, fonts, and structure that systems can parse correctly"
+    },
+    {
+      "factor": "Content Structure",
+      "weight": "20%",
+      "description": "Proper section organization and information hierarchy for ATS parsing"
+    },
+    {
+      "factor": "Skills Representation",
+      "weight": "15%",
+      "description": "Clear representation of technical and soft skills that ATS systems recognize"
+    },
+    {
+      "factor": "Experience Quality",
+      "weight": "10%",
+      "description": "Professional formatting and language that ATS systems process effectively"
+    }
+  ],
+  "improvements": [
+    {
+      "category": "Critical Issues",
+      "issues": [
+        "Incompatible file formats (PDF scanning issues)",
+        "Complex tables and columns",
+        "Headers/footers with important info",
+        "Images and graphics"
+      ],
+      "fix": "Remove problematic formatting and ensure clean text-based structure"
+    },
+    {
+      "category": "Keyword Optimization",
+      "issues": [
+        "Missing industry-specific terms",
+        "Outdated skill terminology",
+        "Insufficient role-specific keywords"
+      ],
+      "fix": "AI suggests relevant keywords based on job descriptions and industry standards"
+    },
+    {
+      "category": "Content Structure",
+      "issues": [
+        "Poor section organization",
+        "Unclear experience formatting",
+        "Missing standard resume sections"
+      ],
+      "fix": "Restructure content for optimal ATS parsing and recruiter readability"
+    }
+  ],
+  "howItWorks": [
+    {
+      "step": 1,
+      "title": "Upload Your Resume",
+      "description": "Upload your current resume or paste the content for instant ATS analysis."
+    },
+    {
+      "step": 2,
+      "title": "Get Score Analysis",
+      "description": "Receive your ATS score with detailed breakdown of strengths and improvement areas."
+    },
+    {
+      "step": 3,
+      "title": "Apply Optimizations",
+      "description": "Follow AI suggestions to fix issues and watch your ATS score improve in real-time."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How accurate is the ATS scoring?",
+      "answer": "Our ATS checker is trained on data from actual ATS systems used by 75% of Fortune 500 companies. It's 95% accurate in predicting real-world ATS performance."
+    },
+    {
+      "question": "What ATS score should I aim for?",
+      "answer": "Aim for 80+ for better performance. 90+ is excellent and ensures your resume will pass through most ATS systems without issues."
+    },
+    {
+      "question": "Does this work for all industries and career levels?",
+      "answer": "Yes! Our ATS checker adapts scoring criteria based on your specific industry, role, and experience level for the most relevant analysis."
+    },
+    {
+      "question": "Can I test against specific job descriptions?",
+      "answer": "Absolutely! Upload or paste job descriptions to see how well your resume matches specific ATS requirements for targeted positions."
+    }
+  ],
+  "keywords": ["ats optimization checker", "resume ats score", "applicant tracking system resume", "ats resume test", "resume compatibility checker", "ats friendly resume"]
+}

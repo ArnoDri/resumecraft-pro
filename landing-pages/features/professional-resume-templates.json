@@ -1,0 +1,107 @@
+{
+  "pageType": "feature",
+  "slug": "professional-resume-templates",
+  "title": "Professional Resume Templates - 100+ ATS-Friendly Designs | ResumeCraft Pro",
+  "metaDescription": "Choose from 100+ professional resume templates designed by recruiters. All templates are ATS-optimized and fully customizable. Start with a free template!",
+  "heroHeadline": "Professional Templates That Get You Hired",
+  "heroSubheadline": "100+ recruiter-approved templates designed to pass ATS and impress hiring managers. Customize instantly with AI.",
+  "primaryCTA": {
+    "text": "Browse Templates Free",
+    "href": "/sign-up?feature=resume-templates"
+  },
+  "secondaryCTA": {
+    "text": "View Template Gallery",
+    "href": "#gallery"
+  },
+  "benefits": [
+    {
+      "title": "100+ Premium Templates",
+      "description": "Professional designs for every industry and career level, from entry-level to executive positions.",
+      "icon": "layers"
+    },
+    {
+      "title": "ATS-Optimized Design",
+      "description": "Every template is tested and proven to pass through Applicant Tracking Systems without formatting issues.",
+      "icon": "shield-check"
+    },
+    {
+      "title": "Industry-Specific Layouts",
+      "description": "Specialized templates for tech, healthcare, finance, creative, and other professional industries.",
+      "icon": "compass"
+    },
+    {
+      "title": "One-Click Customization",
+      "description": "Change colors, fonts, and layouts instantly. All templates are fully customizable to match your brand.",
+      "icon": "palette"
+    },
+    {
+      "title": "Mobile-Responsive Preview",
+      "description": "See exactly how your resume looks on any device before you send it to recruiters.",
+      "icon": "smartphone"
+    },
+    {
+      "title": "Recruiter-Approved",
+      "description": "All templates designed with input from HR professionals and hiring managers.",
+      "icon": "award"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "100+", "label": "Template Designs" },
+      { "value": "50+", "label": "Industries Covered" },
+      { "value": "98%", "label": "ATS Compatibility" },
+      { "value": "4.8/5", "label": "Template Rating" }
+    ],
+    "testimonial": {
+      "quote": "The template selection is incredible. I found the perfect modern design for my marketing role that got me compliments in multiple interviews.",
+      "author": "Sarah Johnson",
+      "role": "Marketing Manager"
+    }
+  },
+  "templateCategories": [
+    {
+      "category": "Modern & Creative",
+      "description": "Clean, contemporary designs perfect for creative industries and modern companies.",
+      "count": 25
+    },
+    {
+      "category": "Professional & Corporate",
+      "description": "Traditional, conservative layouts ideal for finance, law, and executive positions.",
+      "count": 30
+    },
+    {
+      "category": "Technical & IT",
+      "description": "Optimized layouts for tech professionals with skills and project showcases.",
+      "count": 20
+    },
+    {
+      "category": "Executive & Leadership",
+      "description": "Sophisticated designs for C-level and senior management positions.",
+      "count": 15
+    },
+    {
+      "category": "Entry-Level & Student",
+      "description": "Clean layouts perfect for recent graduates and early-career professionals.",
+      "count": 10
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are all templates ATS-compatible?",
+      "answer": "Yes! Every template is specifically designed and tested to work perfectly with ATS systems. We avoid complex formatting, graphics, and layouts that cause issues."
+    },
+    {
+      "question": "Can I customize the templates?",
+      "answer": "Absolutely! Change colors, fonts, section order, and layout elements. All templates are fully customizable while maintaining ATS compatibility."
+    },
+    {
+      "question": "Do you have templates for my industry?",
+      "answer": "We cover 50+ industries including tech, healthcare, finance, creative, education, and more. Each industry has specialized templates highlighting what matters most."
+    },
+    {
+      "question": "Can I use these templates for multiple resumes?",
+      "answer": "Yes! Create unlimited resumes using any template. Perfect for tailoring different versions for different job applications."
+    }
+  ],
+  "keywords": ["professional resume templates", "ats resume templates", "free resume templates", "modern resume designs", "resume layout templates", "recruiter approved templates"]
+}

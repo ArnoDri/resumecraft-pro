@@ -1,0 +1,98 @@
+{
+  "pageType": "problemSolution",
+  "slug": "resume-writing-made-easy",
+  "title": "Resume Writing Made Easy in 5 Minutes | ResumeCraft Pro",
+  "metaDescription": "Hate writing resumes? Our AI does the hard work for you. Professional resumes in minutes, not hours. No writing skills required. Start creating free today!",
+  "heroHeadline": "Resume Writing Doesn't Have to Be Hard",
+  "heroSubheadline": "Let AI write your perfect resume while you focus on what matters - getting hired.",
+  "problem": {
+    "title": "Resume Writing is Pure Torture",
+    "description": "Staring at a blank page. Wondering what to write. Hours pass. The result? A resume that doesn't sound like you and doesn't get results.",
+    "painPoints": [
+      "Writer's block when describing your own experience",
+      "Not knowing what achievements to highlight",
+      "Struggling with formatting and structure",
+      "Writing boring bullet points that don't stand out",
+      "Spending entire weekends on one resume",
+      "Hating every minute of the process"
+    ]
+  },
+  "solution": {
+    "title": "AI Resume Writing That's Actually Easy",
+    "description": "Just talk to our AI like you're talking to a friend. It understands your experience and writes a professional resume that gets interviews.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Tell AI About Yourself",
+        "description": "Simple conversation about your jobs, skills, and goals"
+      },
+      {
+        "step": 2,
+        "title": "AI Writes Your Resume",
+        "description": "Professional content generated in seconds, not hours"
+      },
+      {
+        "step": 3,
+        "title": "Pick Your Style",
+        "description": "Choose from professional templates that look amazing"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "title": "No Writing Required",
+      "description": "AI does all the writing - you just answer simple questions",
+      "icon": "pen-fancy"
+    },
+    {
+      "title": "5-Minute Process",
+      "description": "What takes hours manually, AI does in minutes",
+      "icon": "stopwatch"
+    },
+    {
+      "title": "Professional Results",
+      "description": "Get resume content that would cost $500+ from professional writers",
+      "icon": "award"
+    },
+    {
+      "title": "Multiple Versions",
+      "description": "Create different versions for different jobs instantly",
+      "icon": "copy"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "2 minutes", "label": "Average Creation Time" },
+      { "value": "98%", "label": "User Satisfaction" },
+      { "value": "0", "label": "Writing Skills Needed" }
+    ],
+    "testimonial": {
+      "quote": "I hate writing resumes. Spent 8 hours on my last one and hated it. Used ResumeCraft Pro - finished in 7 minutes and got 3 interviews. Life-changing.",
+      "author": "Mike T.",
+      "role": "Operations Manager"
+    }
+  },
+  "primaryCTA": {
+    "text": "Write My Resume Easy",
+    "href": "/sign-up?problem=easy-writing"
+  },
+  "secondaryCTA": {
+    "text": "See How Easy It Is",
+    "href": "#demo"
+  },
+  "faq": [
+    {
+      "question": "Do I need to be good at writing to use this?",
+      "answer": "No writing skills required! You just have a simple conversation with our AI, and it handles all the professional writing for you."
+    },
+    {
+      "question": "How long does it really take to create a resume?",
+      "answer": "Most users create a complete, professional resume in under 5 minutes. The AI writes everything - you just review and approve."
+    },
+    {
+      "question": "Can the AI really capture my experience accurately?",
+      "answer": "Yes, our AI is trained on thousands of professional resumes and knows how to translate your experience into compelling content that recruiters love."
+    }
+  ],
+  "keywords": ["resume writing made easy", "easy resume builder", "ai resume writing", "no writing skills", "simple resume creator", "quick resume"]
+}

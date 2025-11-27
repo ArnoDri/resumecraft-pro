@@ -1,0 +1,96 @@
+{
+  "pageType": "comparison",
+  "slug": "resumecraft-pro-vs-linkedin-resume",
+  "title": "ResumeCraft Pro vs LinkedIn Resume - Which Builds Better Careers?",
+  "metaDescription": "ResumeCraft Pro vs LinkedIn resume builder: AI content generation vs profile summary. Create ATS-optimized resumes that get more interviews than LinkedIn profiles.",
+  "heroHeadline": "ResumeCraft Pro vs LinkedIn Resume: The Professional Choice",
+  "heroSubheadline": "LinkedIn profiles are for networking. ResumeCraft Pro resumes are for getting hired.",
+  "competitor": "LinkedIn Resume",
+  "comparisonTable": [
+    {
+      "feature": "Professional Resume Format",
+      "us": true,
+      "them": false,
+      "ourDescription": "ATS-optimized resume format designed for job applications",
+      "theirDescription": "Profile format designed for networking, not applications"
+    },
+    {
+      "feature": "AI Content Generation",
+      "us": true,
+      "them": false,
+      "ourDescription": "GPT-5-nano writes professional resume content tailored to job applications",
+      "theirDescription": "Manual profile writing with AI assistance for posts only"
+    },
+    {
+      "feature": "ATS Optimization",
+      "us": true,
+      "them": false,
+      "ourDescription": "Built-in ATS scoring and keyword optimization",
+      "theirDescription": "No ATS optimization - profiles not designed for screening"
+    },
+    {
+      "feature": "Downloadable PDF",
+      "us": true,
+      "them": false,
+      "ourDescription": "Professional ATS-friendly PDF export for all applications",
+      "theirDescription": "No professional resume download option"
+    },
+    {
+      "feature": "Cover Letter Generation",
+      "us": true,
+      "them": false,
+      "ourDescription": "AI creates matching cover letters for each application",
+      "theirDescription": "No cover letter features"
+    },
+    {
+      "feature": "Job Application Ready",
+      "us": true,
+      "them": false,
+      "ourDescription": "Optimized for all job application systems and formats",
+      "theirDescription": "Profile format incompatible with most ATS systems"
+    }
+  ],
+  "whyBetter": [
+    "Professional resume format, not just a profile summary",
+    "AI generates application-specific content, not networking content",
+    "ATS optimization ensures recruiters actually see your resume",
+    "Downloadable PDFs work everywhere - LinkedIn doesn't",
+    "Matching cover letters included automatically",
+    "Designed for job applications, not online networking"
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "5x", "label": "More Application Responses" },
+      { "value": "96%", "label": "ATS Compatibility" },
+      { "value": "22,000+", "label": "Professionals Using Both" }
+    ],
+    "testimonial": {
+      "quote": "I had a great LinkedIn profile but wasn't getting interviews. ResumeCraft Pro helped me create a proper resume that got me 8 interviews in a month. LinkedIn is for networking, ResumeCraft Pro is for hiring!",
+      "author": "Thomas Lee",
+      "role": "Software Developer"
+    }
+  },
+  "faq": [
+    {
+      "question": "Should I use both LinkedIn and ResumeCraft Pro?",
+      "answer": "Absolutely! Use LinkedIn for networking and showcasing your professional brand, but use ResumeCraft Pro for actual job applications. Most recruiters require traditional resumes, not LinkedIn profiles.",
+    },
+    {
+      "question": "Can I import my LinkedIn profile to ResumeCraft Pro?",
+      "answer": "Yes! You can copy your LinkedIn profile content into ResumeCraft Pro, and our AI will transform it from profile format into a professional, ATS-optimized resume format that recruiters prefer.",
+    },
+    {
+      "question": "Why can't I just use my LinkedIn profile for applications?",
+      "answer": "LinkedIn profiles aren't designed for ATS systems that 98% of companies use to screen resumes. Professional resumes with proper formatting and keyword optimization are essential for getting through initial screening."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Create Professional Resume from LinkedIn",
+    "href": "/sign-up?ref=vs-linkedin-resume"
+  },
+  "secondaryCTA": {
+    "text": "Import LinkedIn Profile",
+    "href": "/import-linkedin?ref=vs-linkedin-resume"
+  },
+  "keywords": ["linkedin resume alternative", "linkedin profile to resume", "professional resume builder", "ats resume vs linkedin", "resume builder for professionals"]
+}

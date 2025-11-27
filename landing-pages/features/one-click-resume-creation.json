@@ -1,0 +1,119 @@
+{
+  "pageType": "feature",
+  "slug": "one-click-resume-creation",
+  "title": "One-Click Resume Creation - Instant Professional Resumes | ResumeCraft Pro",
+  "metaDescription": "Create a complete professional resume in one click. Our AI builds perfect resumes from your LinkedIn profile or job description. Try it free!",
+  "heroHeadline": "Your Perfect Resume in One Click",
+  "heroSubheadline": "AI creates a complete, professional resume instantly. Just paste your LinkedIn URL or job description and watch the magic happen.",
+  "primaryCTA": {
+    "text": "Create Resume in One Click",
+    "href": "/sign-up?feature=one-click-creation"
+  },
+  "secondaryCTA": {
+    "text": "Watch Live Demo",
+    "href": "#demo"
+  },
+  "benefits": [
+    {
+      "title": "LinkedIn Integration",
+      "description": "Import your entire LinkedIn profile with one click. AI organizes everything into a perfect resume format.",
+      "icon": "link"
+    },
+    {
+      "title": "Job Description Analysis",
+      "description": "Paste any job posting and AI creates a tailored resume that matches exactly what the employer wants.",
+      "icon": "search"
+    },
+    {
+      "title": "Smart Content Generation",
+      "description": "GPT-5-nano transforms basic info into compelling professional content that highlights your achievements.",
+      "icon": "magic"
+    },
+    {
+      "title": "Automatic Formatting",
+      "description": "Perfect formatting, spacing, and structure applied automatically. No design skills needed.",
+      "icon": "layout"
+    },
+    {
+      "title": "Instant Keyword Optimization",
+      "description": "AI identifies and includes the right keywords to pass ATS and impress recruiters.",
+      "icon": "target"
+    },
+    {
+      "title": "Multiple Versions",
+      "description": "Create different versions for different jobs with just one click each time.",
+      "icon": "copy"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "30 seconds", "label": "Average Creation Time" },
+      { "value": "95%", "label": "User Satisfaction" },
+      { "value": "10x", "label": "Faster Than Manual" },
+      { "value": "100,000+", "label": "One-Click Resumes Created" }
+    ],
+    "testimonial": {
+      "quote": "I couldn't believe it! I pasted a job description and had a perfect, tailored resume in 30 seconds. It landed me an interview the same week.",
+      "author": "Emily Rodriguez",
+      "role": "Product Manager"
+    }
+  },
+  "howItWorks": [
+    {
+      "step": 1,
+      "title": "Choose Your Source",
+      "description": "Import from LinkedIn, paste a job description, or enter basic info about yourself."
+    },
+    {
+      "step": 2,
+      "title": "Click 'Create Resume'",
+      "description": "Our AI analyzes the information and generates a complete, professional resume instantly."
+    },
+    {
+      "step": 3,
+      "title": "Download or Edit",
+      "description": "Download immediately or make quick edits. Your perfect resume is ready to apply!"
+    }
+  ],
+  "features": [
+    {
+      "title": "LinkedIn Resume Builder",
+      "description": "Turn your LinkedIn profile into a beautiful, ATS-optimized resume in one click.",
+      "highlight": true
+    },
+    {
+      "title": "Job Description Matcher",
+      "description": "AI analyzes job postings and creates resumes that perfectly match what employers want.",
+      "highlight": true
+    },
+    {
+      "title": "Smart Section Creation",
+      "description": "Automatically creates the right sections - experience, skills, education, achievements.",
+      "highlight": false
+    },
+    {
+      "title": "Professional Summary Generator",
+      "description": "AI writes compelling professional summaries that grab recruiter attention.",
+      "highlight": false
+    }
+  ],
+  "faq": [
+    {
+      "question": "How fast is the one-click creation really?",
+      "answer": "Most users create a complete resume in under 30 seconds. The AI processes your information and generates everything instantly."
+    },
+    {
+      "question": "Does it work with any LinkedIn profile?",
+      "answer": "Yes! Our LinkedIn integration works with any public LinkedIn profile and extracts all relevant information automatically."
+    },
+    {
+      "question": "Can I still edit the one-click resume?",
+      "question": "Absolutely! The one-click creation gives you a perfect starting point, then you can edit anything you want to add your personal touch."
+    },
+    {
+      "question": "Is the job description matching accurate?",
+      "answer": "Our AI analyzes job descriptions in detail and creates highly targeted resumes that include the right keywords and highlight matching experience."
+    }
+  ],
+  "keywords": ["one click resume builder", "instant resume creator", "linkedin resume maker", "job description resume", "quick resume generator", "automatic resume creation"]
+}

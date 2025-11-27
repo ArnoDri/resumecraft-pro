@@ -1,0 +1,154 @@
+{
+  "pageType": "feature",
+  "slug": "resume-version-management",
+  "title": "Resume Version Management - Track & Compare All Your Resumes | ResumeCraft Pro",
+  "metaDescription": "Organize unlimited resume versions with smart version control. Compare versions, track changes, and manage resumes for different jobs. Stay organized with AI-powered management.",
+  "heroHeadline": "Never Lose Track of Resume Versions Again",
+  "heroSubheadline": "Smart version management for all your resumes. Compare, organize, and track changes across unlimited versions for different job applications.",
+  "primaryCTA": {
+    "text": "Start Managing Versions",
+    "href": "/sign-up?feature=version-management"
+  },
+  "secondaryCTA": {
+    "text": "See Version Comparison Demo",
+    "href": "#demo"
+  },
+  "benefits": [
+    {
+      "title": "Unlimited Resume Versions",
+      "description": "Create and manage unlimited resume versions without any limits or extra storage concerns.",
+      "icon": "layers"
+    },
+    {
+      "title": "Smart Comparison Tool",
+      "description": "Side-by-side comparison of any two resume versions with highlighted differences.",
+      "icon": "compare"
+    },
+    {
+      "title": "Automatic Version History",
+      "description": "Every save creates a new version with automatic timestamps and change tracking.",
+      "icon": "history"
+    },
+    {
+      "title": "Job-Specific Organization",
+      "description": "Organize resumes by job application, company, or industry with smart tagging.",
+      "icon": "folder"
+    },
+    {
+      "title": "Performance Tracking",
+      "description": "Track which resume versions get the best response rates and interview callbacks.",
+      "icon": "trending-up"
+    },
+    {
+      "title": "Quick Duplicate Creation",
+      "description": "Create new versions instantly by duplicating and modifying existing resumes.",
+      "icon": "copy"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "500,000+", "label": "Resume Versions Created" },
+      { "value": "4.8/5", "label": "Management Rating" },
+      { "value": "85%", "label": "Time Saved on Organization" },
+      { "value": "32%", "label": "More Applications Sent" }
+    ],
+    "testimonial": {
+      "quote": "I used to have 15 different resume files on my desktop with confusing names. Now everything is organized and I can instantly find the perfect version for any application.",
+      "author": "Rachel Green",
+      "role": "Marketing Consultant"
+    }
+  },
+  "managementFeatures": [
+    {
+      "feature": "Version Comparison",
+      "description": "See detailed differences between any two versions with color-coded changes and additions."
+    },
+    {
+      "feature": "Smart Naming",
+      "description": "AI suggests descriptive names for each version based on content and target applications."
+    },
+    {
+      "feature": "Tag System",
+      "description": "Organize resumes with custom tags like 'Technical', 'Leadership', 'Startup', 'Enterprise'."
+    },
+    {
+      "feature": "Application Tracking",
+      "description": "Link each resume version to specific job applications and track response rates."
+    },
+    {
+      "feature": "Performance Analytics",
+      "description": "Identify which resume styles and content generate the most interview opportunities."
+    },
+    {
+      "feature": "Cloud Sync",
+      "description": "Access all your resume versions from any device with automatic cloud synchronization."
+    }
+  ],
+  "organizationStrategies": [
+    {
+      "strategy": "By Job Type",
+      "description": "Organize versions for different types of roles - Manager, Individual Contributor, Consultant, etc."
+    },
+    {
+      "strategy": "By Industry",
+      "description": "Maintain tailored versions for Tech, Healthcare, Finance, Creative, and other industries."
+    },
+    {
+      "strategy": "By Company Size",
+      "description": "Different versions for Startups, Mid-size Companies, and Enterprise organizations."
+    },
+    {
+      "strategy": "By Experience Level",
+      "description": "Versions emphasizing different aspects of your experience for senior vs. entry-level roles."
+    }
+  ],
+  "workflowExamples": [
+    {
+      "scenario": "Job Application Campaign",
+      "steps": [
+        "Create master resume with all experience",
+        "Duplicate for each target company",
+        "Tailor each version with company-specific keywords",
+        "Track which versions get responses",
+        "Optimize based on performance data"
+      ]
+    },
+    {
+      "scenario": "Career Progression",
+      "steps": [
+        "Update master resume with new achievements",
+        "Create specialized versions for new career level",
+        "Archive old versions for reference",
+        "Maintain different versions for different career paths"
+      ]
+    },
+    {
+      "scenario": "Freelancer Portfolio",
+      "steps": [
+        "Create versions highlighting different skill sets",
+        "Organize by project type or client industry",
+        "Quickly customize for each proposal",
+        "Track which versions win more projects"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How many resume versions can I create?",
+      "answer": "Unlimited! Create as many versions as you need for different applications, industries, or career paths. No storage limits or extra charges."
+    },
+    {
+      "question": "Can I compare more than two versions at once?",
+      "answer": "Yes! While the main comparison shows two versions side-by-side, you can sequentially compare multiple versions to track evolution over time."
+    },
+    {
+      "question": "Does version management work with all file formats?",
+      "answer": "Version management works seamlessly within the platform. You can also export any version to PDF, Word, or other formats while maintaining version history."
+    },
+    {
+      "question": "Can I recover accidentally deleted versions?",
+      "answer": "Yes! We maintain a 30-day recovery period for deleted versions, allowing you to restore accidentally removed resumes."
+    }
+  ],
+  "keywords": ["resume version management", "multiple resume versions", "resume organization tool", "resume version control", "compare resume versions", "resume backup system"]
+}

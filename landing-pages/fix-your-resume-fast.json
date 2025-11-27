@@ -1,0 +1,97 @@
+{
+  "pageType": "problemSolution",
+  "slug": "fix-your-resume-fast",
+  "title": "Fix Your Resume Fast in 5 Minutes | ResumeCraft Pro",
+  "metaDescription": "Stop struggling with resume issues. Our AI fixes common resume problems instantly. No more formatting errors, weak descriptions, or rejection letters. Try free!",
+  "heroHeadline": "Fix Your Resume Fast",
+  "heroSubheadline": "AI-powered resume fixes in minutes, not hours. Get interview-ready instantly.",
+  "problem": {
+    "title": "Your Resume Has Problems That Cost You Interviews",
+    "description": "You've sent out dozens of applications. Nothing. The silence is deafening. Your resume has hidden problems that recruiters see instantly.",
+    "painPoints": [
+      "Poor formatting that gets rejected by ATS systems",
+      "Weak bullet points that don't showcase achievements",
+      "Missing keywords that recruiters are searching for",
+      "Typos and grammar mistakes that scream unprofessional",
+      "Wrong structure for your experience level"
+    ]
+  },
+  "solution": {
+    "title": "AI Fixes Your Resume in Minutes",
+    "description": "Our AI analyzes 1,000+ resume problems and fixes them automatically. No guessing, no frustration, just results.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Upload Your Resume",
+        "description": "Simply upload your current resume in any format"
+      },
+      {
+        "step": 2,
+        "title": "AI Detects Issues",
+        "description": "Our AI scans for 50+ common resume problems instantly"
+      },
+      {
+        "step": 3,
+        "title": "Get Instant Fixes",
+        "description": "Apply AI-generated fixes with one click or customize as needed"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "title": "Fix 50+ Common Issues",
+      "description": "ATS formatting, weak verbs, missing keywords - all fixed automatically",
+      "icon": "check-circle"
+    },
+    {
+      "title": "5-Minute Turnaround",
+      "description": "What takes hours manually, our AI does in minutes",
+      "icon": "zap"
+    },
+    {
+      "title": "Professional Results",
+      "description": "HR-approved templates and industry-standard formatting",
+      "icon": "award"
+    },
+    {
+      "title": "Before & After Preview",
+      "description": "See exactly what changed and why it matters",
+      "icon": "eye"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "15,000+", "label": "Resumes Fixed" },
+      { "value": "3x", "label": "More Interviews" },
+      { "value": "94%", "label": "Success Rate" }
+    ],
+    "testimonial": {
+      "quote": "My resume was getting zero responses. ResumeCraft Pro fixed 7 issues I didn't even know about. Got 3 interviews the first week.",
+      "author": "Michael T.",
+      "role": "Software Developer"
+    }
+  },
+  "primaryCTA": {
+    "text": "Fix My Resume Free",
+    "href": "/sign-up?problem=fix-resume"
+  },
+  "secondaryCTA": {
+    "text": "See Before & After Examples",
+    "href": "#examples"
+  },
+  "faq": [
+    {
+      "question": "What resume problems can the AI fix?",
+      "answer": "Our AI fixes formatting issues, weak bullet points, missing keywords, grammar errors, wrong structure, and ATS optimization problems."
+    },
+    {
+      "question": "How long does it take to fix a resume?",
+      "answer": "Most resumes are fixed in under 5 minutes. The AI analysis takes seconds, and you can apply fixes instantly."
+    },
+    {
+      "question": "Will I still have to edit the resume myself?",
+      "answer": "The AI does 90% of the work. You can review and make minor adjustments if needed, but most users are happy with the AI-generated fixes."
+    }
+  ],
+  "keywords": ["fix resume fast", "resume problems", "resume help", "ai resume fixer", "resume issues", "resume optimization"]
+}

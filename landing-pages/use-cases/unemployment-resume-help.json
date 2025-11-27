@@ -1,0 +1,119 @@
+{
+  "pageType": "useCase",
+  "slug": "unemployment-resume-help",
+  "title": "Resume Help for Unemployed - Get Hired Quickly | ResumeCraft Pro",
+  "metaDescription": "Unemployed and need a resume that works? Our AI rebuilds your resume to address gaps, showcase growth, and help you land interviews fast. Start today!",
+  "heroHeadline": "Turn Unemployment Into Opportunity",
+  "heroSubheadline": "AI-powered resume builder that transforms gaps and setbacks into growth stories that impress employers",
+  "targetAudience": "Currently Unemployed Job Seekers",
+  "painPoints": [
+    "Unemployment gaps look bad on resume",
+    "Recruiters pass over unemployed candidates",
+    "Lost confidence in job applications",
+    "Not getting any interview calls",
+    "Resume seems outdated"
+  ],
+  "solutions": [
+    {
+      "pain": "Unemployment gaps look bad on resume",
+      "solution": "AI strategically frames gaps to show growth, learning, and development during unemployment"
+    },
+    {
+      "pain": "Recruiters pass over unemployed candidates",
+      "solution": "AI creates resumes that focus on recent skills and qualifications rather than employment status"
+    },
+    {
+      "pain": "Lost confidence in job applications",
+      "solution": "AI generates powerful language that showcases your value and rebuilds professional confidence"
+    }
+  ],
+  "primaryCTA": {
+    "text": "Rebuild Your Resume Now",
+    "href": "/sign-up?use-case=unemployment"
+  },
+  "secondaryCTA": {
+    "text": "See Gap-Framing Examples",
+    "href": "#examples"
+  },
+  "benefits": [
+    {
+      "title": "Gap Framing Strategy",
+      "description": "AI transforms employment gaps into periods of growth, learning, and skill development",
+      "icon": "calendar-check"
+    },
+    {
+      "title": "Recent Skills Highlight",
+      "description": "Showcases new certifications, online courses, and self-improvement during unemployment",
+      "icon": "trending-up"
+    },
+    {
+      "title": "Confidence Boosting Language",
+      "description": "Uses powerful phrasing that rebuilds your professional voice and value proposition",
+      "icon": "shield"
+    },
+    {
+      "title": "Modern Formatting",
+      "description": "Creates contemporary resume designs that don't scream 'unemployed' or 'outdated'",
+      "icon": "layout"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "12,000+", "label": "Unemployed Hired" },
+      { "value": "89%", "label": "Reduced Job Search Time" },
+      { "value": "4.7/5", "label": "Recovery Rating" },
+      { "value": "3x", "label": "More Interview Calls" }
+    ],
+    "testimonial": {
+      "quote": "After 8 months unemployed, I was desperate. ResumeCraft Pro transformed my resume from desperate to desirable. Got 5 interviews in 2 weeks and landed my dream job!",
+      "author": "Michael Rodriguez",
+      "role": "Marketing Professional"
+    }
+  },
+  "features": [
+    "Employment gap analysis and framing",
+    "Recent skill acquisition showcase",
+    "Volunteer work highlighting",
+    "Online course integration",
+    "Comeback narrative creation",
+    "Confidence-building language generator"
+  ],
+  "faq": [
+    {
+      "question": "How do you address long employment gaps?",
+      "answer": "Our AI frames gaps as periods of skill development, learning, volunteering, or industry research. It highlights what you gained during unemployment, not what you lost."
+    },
+    {
+      "question": "Should I mention being unemployed on my resume?",
+      "answer": "Our AI strategically addresses this by focusing on recent skills and activities. Instead of saying 'unemployed,' it showcases relevant activities and growth during that period."
+    },
+    {
+      "question": "What if I've been unemployed for over a year?",
+      "answer": "The AI excels at longer gaps! It identifies any learning, volunteering, freelance work, or skill development during unemployment and presents it professionally."
+    },
+    {
+      "question": "How do you explain being laid off vs fired?",
+      "answer": "Our AI uses neutral, professional language that doesn't require explaining the circumstances. It focuses on skills, achievements, and forward-looking potential."
+    },
+    {
+      "question": "Can you help me explain career changes after unemployment?",
+      "answer": "Yes! The AI creates compelling narratives that position career pivots as strategic moves based on market insights and personal growth during unemployment."
+    }
+  ],
+  "keywords": [
+    "resume help for unemployed",
+    "unemployment resume builder",
+    "job gap resume maker",
+    "resume after being laid off",
+    "unemployed resume service",
+    "resume builder for job seekers"
+  ],
+  "targetKeywords": [
+    "how to explain unemployment on resume",
+    "resume gaps filler tool",
+    "unemployed resume examples",
+    "resume help for long term unemployed",
+    "job search resume maker",
+    "resume service for unemployed"
+  ]
+}

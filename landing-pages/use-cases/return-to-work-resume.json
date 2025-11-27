@@ -1,0 +1,119 @@
+{
+  "pageType": "useCase",
+  "slug": "return-to-work-resume",
+  "title": "Return to Work Resume - Rebuild Your Career | ResumeCraft Pro",
+  "metaDescription": "Returning to work after a break? Our AI creates powerful resumes that address career gaps and showcase growth. Rebuild your career confidence today!",
+  "heroHeadline": "Comeback Story, Professionally Told",
+  "heroSubheadline": "AI-powered resume builder that transforms career breaks into growth stories and positions you for workplace re-entry",
+  "targetAudience": "Parents, Caregivers & Those Returning to Work",
+  "painPoints": [
+    "Career gaps look unimpressive",
+    "Skills seem outdated or rusty",
+    "Confidence shaken by time away",
+    "Industry changes overwhelming",
+    "Workforce transition intimidating"
+  ],
+  "solutions": [
+    {
+      "pain": "Career gaps look unimpressive",
+      "solution": "AI reframes career breaks as periods of skill development, leadership, and personal growth"
+    },
+    {
+      "pain": "Skills seem outdated or rusty",
+      "solution": "AI highlights transferable skills and recent learning during your career break"
+    },
+    {
+      "pain": "Confidence shaken by time away",
+      "solution": "AI creates powerful language that rebuilds professional confidence and market value"
+    }
+  ],
+  "primaryCTA": {
+    "text": "Start Your Comeback",
+    "href": "/sign-up?use-case=return-to-work"
+  },
+  "secondaryCTA": {
+    "text": "View Success Stories",
+    "href": "#success-stories"
+  },
+  "benefits": [
+    {
+      "title": "Gap Reframing Strategy",
+      "description": "AI transforms career breaks into compelling stories of growth and development",
+      "icon": "refresh-cw"
+    },
+    {
+      "title": "Transferable Skills Focus",
+      "description": "Highlights skills developed during career break that employers value",
+      "icon": "arrow-right"
+    },
+    {
+      "title": "Modern Skill Integration",
+      "description": "Showcases recent learning, certifications, and digital literacy acquisition",
+      "icon": "trending-up"
+    },
+    {
+      "title": "Confidence Building",
+      "description": "Uses powerful language that rebuilds professional voice and market value",
+      "icon": "shield"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "9,000+", "label": "Return-to-Work Successes" },
+      { "value": "83%", "label": "Job Placement Rate" },
+      { "value": "4.9/5", "label": "Returner Rating" },
+      { "value": "3 months", "label": "Average Job Search" }
+    ],
+    "testimonial": {
+      "quote": "After 7 years raising kids, I was terrified to return to work. ResumeCraft Pro helped me frame my break as leadership development. Landed a manager role in 8 weeks!",
+      "author": "Michelle Chen",
+      "role": "Operations Manager"
+    }
+  },
+  "features": [
+    "Career gap analysis and framing",
+    "Skill refreshment showcase",
+    "Modern workplace readiness",
+    "Leadership development documentation",
+    "Confidence-rebuilding language",
+    "Industry transition support"
+  ],
+  "faq": [
+    {
+      "question": "How do you explain career breaks positively?",
+      "answer": "Our AI highlights leadership skills, project management, budgeting, mentoring, and other capabilities developed during your break that are valuable in the workplace."
+    },
+    {
+      "question": "What if my skills feel outdated?",
+      "answer": "The AI focuses on transferable skills and helps you document any recent learning, volunteering, or skill development during your career break."
+    },
+    {
+      "question": "How long should I mention my career gap?",
+      "answer": "Our AI strategically addresses gaps without dwelling on them, focusing on recent relevant skills and future value rather than past absence."
+    },
+    {
+      "question": "Can you help with transitioning to a different career?",
+      "answer": "Yes! The AI helps you leverage skills from your previous career and break to position you effectively for new career opportunities."
+    },
+    {
+      "question": "What if I've been away for over 5 years?",
+      "answer": "The AI is excellent with longer career breaks! It focuses on timeless skills, leadership qualities, and recent learning or certifications that show your readiness to return."
+    }
+  ],
+  "keywords": [
+    "return to work resume builder",
+    "career comeback resume maker",
+    "return to work program resume",
+    "parent return to work service",
+    "career break resume generator",
+    "workforce reentry resume builder"
+  ],
+  "targetKeywords": [
+    "how to write resume after career break",
+    "return to work resume examples",
+    "career gap resume template",
+    "parent returning to work resume",
+    "workforce reentry resume maker",
+    "career transition resume service"
+  ]
+}

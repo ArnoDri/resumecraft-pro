@@ -1,0 +1,79 @@
+{
+  "pageType": "industry",
+  "slug": "teacher-resume-builder",
+  "title": "Teacher Resume Builder - Education Professionals | ResumeCraft Pro",
+  "metaDescription": "Create professional teacher resumes for educators. Showcase student achievement improvements, curriculum development, and teaching certifications. ATS-friendly templates.",
+  "heroHeadline": "AI Resume Builder for Teachers & Education Professionals",
+  "heroSubheadline": "Build compelling teaching resumes that highlight your educational impact, student achievements, and curriculum development expertise.",
+  "targetAudience": "Teachers, Educators, Academic Professionals",
+  "industrySpecificBenefits": [
+    {
+      "title": "Student Achievement Metrics",
+      "description": "Quantify your impact on student test scores, graduation rates, and educational outcomes with measurable results."
+    },
+    {
+      "title": "Curriculum Development Showcase",
+      "description": "Highlight your curriculum design, educational technology integration, and teaching methodology innovations."
+    },
+    {
+      "title": "Teaching Certification Optimization",
+      "description": "Properly display your teaching licenses, certifications, endorsements, and professional development achievements."
+    },
+    {
+      "title": "Educational Leadership Impact",
+      "description": "Present your mentoring, department leadership, and extracurricular activity contributions effectively."
+    }
+  ],
+  "keyFeatures": [
+    "Student performance improvements",
+    "Educational technology integration",
+    "Special education expertise",
+    "Parent communication successes",
+    "Professional development achievements",
+    "Cross-curriculum collaboration"
+  ],
+  "caseStudy": {
+    "company": "High School Mathematics Teacher",
+    "result": "Showcased 25% student test score improvement, received leadership position offers",
+    "metric": "85% student achievement rate highlighted"
+  },
+  "socialProof": {
+    "stats": [
+      { "value": "16,500+", "label": "Teacher Resumes Created" },
+      { "value": "93%", "label": "Education ATS Success" },
+      { "value": "4.9/5", "label": "Teacher Rating" }
+    ],
+    "testimonial": {
+      "quote": "The AI helped me quantify my student achievement improvements and curriculum development work. School administrators were impressed with the measurable impact I showed on student learning!",
+      "author": "Patricia Miller",
+      "role": "Elementary School Teacher (MA Education)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How does it optimize teacher achievements?",
+      "answer": "Our AI helps you quantify student learning outcomes, test score improvements, graduation rates, and educational impact in measurable terms that school administrators value."
+    },
+    {
+      "question": "Can it handle different teaching specializations?",
+      "answer": "Yes. We have specialized templates for elementary, middle school, high school, special education, ESL, and subject-specific teachers with relevant terminology."
+    },
+    {
+      "question": "How does it showcase curriculum development?",
+      "answer": "The templates highlight your curriculum design, educational technology integration, teaching methodology innovations, and cross-curricular collaboration achievements."
+    },
+    {
+      "question": "Is it suitable for new teachers and education graduates?",
+      "answer": "Absolutely. We help new teachers highlight student teaching experience, educational philosophy, relevant certifications, and academic achievements effectively."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Build Your Teaching Resume",
+    "href": "/sign-up?industry=education"
+  },
+  "secondaryCTA": {
+    "text": "View Teacher Resume Examples",
+    "href": "#examples"
+  },
+  "keywords": ["teacher resume builder", "educator resume template", "teaching resume ai", "academic professional resume", "school teacher resume generator"]
+}

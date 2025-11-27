@@ -1,0 +1,119 @@
+{
+  "pageType": "useCase",
+  "slug": "salary-negotiation-resume",
+  "title": "Resume for Salary Negotiation - Increase Your Salary | ResumeCraft Pro",
+  "metaDescription": "Ready to negotiate a higher salary? Our AI builds resumes that justify premium pay with quantified achievements and market value. Start earning more today!",
+  "heroHeadline": "Justify Your Worth, Maximize Your Pay",
+  "heroSubheadline": "AI-powered resume builder that quantifies your value and positions you for top salary negotiations",
+  "targetAudience": "Professionals Seeking Higher Salaries",
+  "painPoints": [
+    "Don't know how to quantify my value",
+    "Salary discussions feel uncomfortable",
+    "Resume doesn't justify desired salary",
+    "Unsure about market compensation",
+    "Hard to negotiate with current employer"
+  ],
+  "solutions": [
+    {
+      "pain": "Don't know how to quantify my value",
+      "solution": "AI translates your work into revenue impact, cost savings, and measurable business outcomes"
+    },
+    {
+      "pain": "Resume doesn't justify desired salary",
+      "solution": "AI crafts achievement-focused resumes that provide concrete evidence for salary requests"
+    },
+    {
+      "pain": "Unsure about market compensation",
+      "solution": "AI benchmarks your achievements against industry standards to support salary negotiations"
+    }
+  ],
+  "primaryCTA": {
+    "text": "Build Negotiation Resume",
+    "href": "/sign-up?use-case=salary-negotiation"
+  },
+  "secondaryCTA": {
+    "text": "See Salary Success Stories",
+    "href": "#success-stories"
+  },
+  "benefits": [
+    {
+      "title": "Value Quantification",
+      "description": "AI translates your work into revenue impact, cost savings, and ROI metrics",
+      "icon": "dollar-sign"
+    },
+    {
+      "title": "Market Benchmarking",
+      "description": "Compares your achievements to industry standards for salary justification",
+      "icon": "bar-chart"
+    },
+    {
+      "title": "Negotiation Data Points",
+      "description": "Provides concrete examples and metrics to support salary discussions",
+      "icon": "trending-up"
+    },
+    {
+      "title": "Confidence Building",
+      "description": "Creates powerful language that positions you as a high-value candidate",
+      "icon": "shield"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "18,500+", "label": "Salary Increases" },
+      { "value": "27%", "label": "Average Salary Increase" },
+      { "value": "4.8/5", "label": "Negotiation Rating" },
+      { "value": "$12K", "label": "Average Annual Increase" }
+    ],
+    "testimonial": {
+      "quote": "I was earning $65K and felt undervalued. ResumeCraft Pro helped me quantify my achievements. Negotiated to $85K in my current role and $95K for my new job!",
+      "author": "Amanda Wright",
+      "role": "Marketing Manager"
+    }
+  },
+  "features": [
+    "Revenue impact calculation",
+    "Cost savings documentation",
+    "Market salary benchmarking",
+    "Negotiation strategy guide",
+    "Achievement metrics database",
+    "Industry compensation insights"
+  ],
+  "faq": [
+    {
+      "question": "How does the resume help with salary negotiation?",
+      "answer": "Our AI quantifies your achievements in monetary terms (revenue generated, costs saved, efficiency gains), providing concrete evidence for your salary requests."
+    },
+    {
+      "question": "What if I work in a role that doesn't directly generate revenue?",
+      "answer": "The AI identifies indirect financial impacts like process improvements, cost reductions, efficiency gains, risk mitigation, and team productivity improvements."
+    },
+    {
+      "question": "Should I mention my current salary?",
+      "answer": "Our AI helps you position your market value based on achievements rather than current salary, giving you leverage to negotiate above your current compensation."
+    },
+    {
+      "question": "How do I justify a salary increase with my current employer?",
+      "answer": "The AI creates achievement-focused resumes that demonstrate increased value since your last salary adjustment, supporting internal negotiation discussions."
+    },
+    {
+      "question": "Can you help me research market rates?",
+      "answer": "Yes! Our AI benchmarks your experience and achievements against industry standards to provide data points for salary negotiation discussions."
+    }
+  ],
+  "keywords": [
+    "resume for salary negotiation",
+    "salary increase resume builder",
+    "negotiation resume maker",
+    "resume to justify higher salary",
+    "salary justification resume service",
+    "compensation negotiation resume"
+  ],
+  "targetKeywords": [
+    "how to negotiate salary with resume",
+    "resume for asking for raise",
+    "salary negotiation resume examples",
+    "higher pay resume maker",
+    "market value resume builder",
+    "compensation increase resume service"
+  ]
+}

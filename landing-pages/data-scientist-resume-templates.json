@@ -1,0 +1,79 @@
+{
+  "pageType": "industry",
+  "slug": "data-scientist-resume-templates",
+  "title": "Data Scientist Resume Templates - ML & AI Experts | ResumeCraft Pro",
+  "metaDescription": "Professional data scientist resume templates with AI optimization. Showcase ML models, data analysis, and Python/R expertise. Stand out to top tech companies.",
+  "heroHeadline": "AI Resume Builder for Data Scientists & ML Engineers",
+  "heroSubheadline": "Highlight your machine learning expertise, data projects, and analytical skills with templates designed by data science hiring managers.",
+  "targetAudience": "Data Scientists, ML Engineers, Data Analysts",
+  "industrySpecificBenefits": [
+    {
+      "title": "Project Impact Quantification",
+      "description": "AI helps you quantify the business impact of your ML models and data analysis projects."
+    },
+    {
+      "title": "Technical Tools Showcase",
+      "description": "Optimize your skills section with Python, R, TensorFlow, PyTorch, and data science tools."
+    },
+    {
+      "title": "Research & Publication Highlighting",
+      "description": "Professional templates to showcase your research papers, publications, and conference presentations."
+    },
+    {
+      "title": "Kaggle & Competition Integration",
+      "description": "Automatically import and format your Kaggle competitions and data science achievements."
+    }
+  ],
+  "keyFeatures": [
+    "Machine learning project descriptions",
+    "Model performance metrics showcase",
+    "Python/R code snippet integration",
+    "Research paper formatting",
+    "Data visualization portfolio",
+    "Statistical analysis highlighting"
+  ],
+  "caseStudy": {
+    "company": "Data Scientist at Fortune 500",
+    "result": "Showcased ML project impact, leading to $50K salary increase",
+    "metric": "3 job offers in first month"
+  },
+  "socialProof": {
+    "stats": [
+      { "value": "8,500+", "label": "Data Science Resumes" },
+      { "value": "92%", "label": "ML Optimization Rate" },
+      { "value": "4.9/5", "label": "Data Scientist Rating" }
+    ],
+    "testimonial": {
+      "quote": "The AI helped me translate my complex ML models into business impact metrics that recruiters could understand. Landed a role at Google within 3 weeks!",
+      "author": "Sarah Rodriguez",
+      "role": "Senior Data Scientist"
+    }
+  },
+  "faq": [
+    {
+      "question": "How does it optimize ML project descriptions?",
+      "answer": "Our AI analyzes successful data scientist resumes and helps you describe your ML models in terms of business value, accuracy improvements, cost savings, and revenue impact."
+    },
+    {
+      "question": "Can it handle research publications?",
+      "answer": "Yes. The templates include sections for academic research, publications, conference presentations, and citations with proper formatting for data science roles."
+    },
+    {
+      "question": "Does it work for data engineers too?",
+      "answer": "Absolutely. We have specialized templates for data engineers focusing on pipeline architecture, big data technologies, and ETL processes alongside data scientist templates."
+    },
+    {
+      "question": "How does it handle technical skills?",
+      "answer": "Our AI organizes your technical skills into logical categories (programming, ML frameworks, databases, cloud platforms) and ensures you're using industry-standard terminology."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Create Data Scientist Resume",
+    "href": "/sign-up?industry=data-science"
+  },
+  "secondaryCTA": {
+    "text": "View Data Science Examples",
+    "href": "#examples"
+  },
+  "keywords": ["data scientist resume templates", "machine learning resume builder", "data analyst resume ai", "ml engineer resume template", "data science resume examples"]
+}

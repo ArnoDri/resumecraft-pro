@@ -1,0 +1,98 @@
+{
+  "pageType": "problemSolution",
+  "slug": "career-change-resume-help",
+  "title": "Career Change Resume Help That Works | ResumeCraft Pro",
+  "metaDescription": "Changing careers? Our AI resume builder transforms your experience for new industries. Get hired in your new field with a resume that bridges the gap. Try free!",
+  "heroHeadline": "Career Change Made Easy",
+  "heroSubheadline": "Your experience is valuable. Our AI shows recruiters exactly how it applies to your new career.",
+  "problem": {
+    "title": "The Career Change Resume Challenge",
+    "description": "You want to switch careers. You have valuable experience. But your resume screams 'wrong industry' and gets instantly rejected.",
+    "painPoints": [
+      "Recruiters can't see transferable skills",
+      "Experience seems irrelevant to new industry",
+      "Don't know how to frame past accomplishments",
+      "Fear of taking a pay cut or entry-level position",
+      "Competition from industry insiders",
+      "Unsure which skills to highlight"
+    ]
+  },
+  "solution": {
+    "title": "AI Translates Your Experience for Any Industry",
+    "description": "Our AI identifies your transferable skills and reframes your experience to match your target career, even if you have no direct experience.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Skill Translation",
+        "description": "AI identifies and highlights your transferable skills for the new industry"
+      },
+      {
+        "step": 2,
+        "title": "Experience Reframing",
+        "description": "Rewrite your accomplishments to resonate with new career requirements"
+      },
+      {
+        "step": 3,
+        "title": "Industry Optimization",
+        "description": "Add the specific keywords and format preferred in your target field"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "title": "Transferable Skills Magic",
+      "description": "AI finds and highlights relevant skills you didn't know you had",
+      "icon": "exchange-alt"
+    },
+    {
+      "title": "Industry Bridges",
+      "description": "Connect your past experience to future career requirements",
+      "icon": "bridge"
+    },
+    {
+      "title": "Salary Protection",
+      "description": "Position yourself for lateral moves instead of entry-level positions",
+      "icon": "dollar-sign"
+    },
+    {
+      "title": "Confidence Builder",
+      "description": "Show recruiters you're serious and qualified for the career change",
+      "icon": "star"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "78%", "label": "Career Change Success" },
+      { "value": "90%", "label": "Maintained Salary Level" },
+      { "value": "4 weeks", "label": "Average Transition Time" }
+    ],
+    "testimonial": {
+      "quote": "Changed careers from teaching to software development. Everyone said I'd have to start over. ResumeCraft Pro helped me land a junior dev position with my experience translated perfectly.",
+      "author": "Sarah J.",
+      "role": "Software Developer (Former Teacher)"
+    }
+  },
+  "primaryCTA": {
+    "text": "Change My Career Now",
+    "href": "/sign-up?problem=career-change"
+  },
+  "secondaryCTA": {
+    "text": "Free Career Match Analysis",
+    "href": "#career-analysis"
+  },
+  "faq": [
+    {
+      "question": "How do I write a resume for a career change with no direct experience?",
+      "answer": "Our AI identifies your transferable skills and reframes your experience to show how your background is valuable in the new industry."
+    },
+    {
+      "question": "Will I have to take a pay cut for a career change?",
+      "answer": "Not necessarily. Our AI helps position your experience to qualify for lateral moves or junior-mid level positions instead of starting from scratch."
+    },
+    {
+      "question": "What if my career change is completely different?",
+      "answer": "We specialize in dramatic career changes. Our AI has successfully helped people transition from teaching to tech, sales to marketing, and many other fields."
+    }
+  ],
+  "keywords": ["career change resume", "resume for career change", "transferable skills", "ai resume builder", "career transition", "new industry resume"]
+}

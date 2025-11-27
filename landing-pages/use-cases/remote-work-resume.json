@@ -1,0 +1,119 @@
+{
+  "pageType": "useCase",
+  "slug": "remote-work-resume",
+  "title": "Remote Work Resume - Land Work From Home Jobs | ResumeCraft Pro",
+  "metaDescription": "Want to work remotely? Our AI creates resumes that showcase remote work skills, async communication, and self-management. Start your remote career journey today!",
+  "heroHeadline": "Remote-Ready Resume for Remote-First Opportunities",
+  "heroSubheadline": "AI-powered resume builder that highlights your remote work capabilities and appeals to distributed companies",
+  "targetAudience": "Remote Work Seekers & Digital Nomads",
+  "painPoints": [
+    "Employers question remote work ability",
+    "Self-management hard to demonstrate",
+    "Async communication skills invisible",
+    "Remote tools experience not showcased",
+    "Home office setup not professional"
+  ],
+  "solutions": [
+    {
+      "pain": "Employers question remote work ability",
+      "solution": "AI creates compelling evidence of your remote work success and productivity"
+    },
+    {
+      "pain": "Self-management hard to demonstrate",
+      "solution": "AI showcases your ability to work independently and manage multiple projects remotely"
+    },
+    {
+      "pain": "Async communication skills invisible",
+      "solution": "AI highlights your proficiency in written communication and time-zone collaboration"
+    }
+  ],
+  "primaryCTA": {
+    "text": "Build Remote Resume",
+    "href": "/sign-up?use-case=remote-work"
+  },
+  "secondaryCTA": {
+    "text": "View Remote Examples",
+    "href": "#examples"
+  },
+  "benefits": [
+    {
+      "title": "Remote Skills Showcase",
+      "description": "AI demonstrates async communication, self-management, and distributed collaboration abilities",
+      "icon": "wifi"
+    },
+    {
+      "title": "Tool Proficiency Display",
+      "description": "Highlights expertise in Slack, Zoom, Teams, Asana, and other remote work tools",
+      "icon": "monitor"
+    },
+    {
+      "title": "Time Zone Navigation",
+      "description": "Showcases your experience working across time zones and with global teams",
+      "icon": "globe"
+    },
+    {
+      "title": "Home Professionalism",
+      "description": "Presents your home office setup and remote work infrastructure as professional assets",
+      "icon": "home"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "8,500+", "label": "Remote Jobs Landed" },
+      { "value": "76%", "label": "Remote-First Success" },
+      { "value": "4.8/5", "label": "Remote Worker Rating" },
+      { "value": "25+", "label": "Countries Placed" }
+    ],
+    "testimonial": {
+      "quote": "I wanted to work remotely but my resume looked traditional. ResumeCraft Pro helped me showcase my async communication skills and remote project success. Landed a fully remote job with a US company!",
+      "author": "Lisa Park",
+      "role": "Digital Marketing Specialist"
+    }
+  },
+  "features": [
+    "Remote work skills assessment",
+    "Async communication showcase",
+    "Time zone collaboration evidence",
+    "Home office setup highlights",
+    "Remote tool proficiency display",
+    "Self-management documentation"
+  ],
+  "faq": [
+    {
+      "question": "How do you prove remote work skills on a resume?",
+      "answer": "Our AI documents your experience with remote collaboration tools, async communication success, independent project management, and time zone navigation."
+    },
+    {
+      "question": "What if I've never worked remotely before?",
+      "answer": "The AI helps you highlight transferable skills like self-motivation, written communication, digital literacy, and experience with remote collaboration tools."
+    },
+    {
+      "question": "Should I mention my home office setup?",
+      "answer": "Yes! Our AI presents your technical setup, reliable internet, dedicated workspace, and backup systems as professional assets that appeal to remote employers."
+    },
+    {
+      "question": "How do you address time zone differences?",
+      "answer": "The AI showcases your experience working across time zones, async communication skills, and global collaboration abilities that remote employers value."
+    },
+    {
+      "question": "Can you help with digital nomad resumes?",
+      "answer": "Absolutely! We create resumes that highlight location independence, cultural adaptability, and experience working from different environments and time zones."
+    }
+  ],
+  "keywords": [
+    "remote work resume builder",
+    "work from home resume maker",
+    "remote job resume generator",
+    "digital nomad resume service",
+    "async communication resume",
+    "remote worker resume builder"
+  ],
+  "targetKeywords": [
+    "how to write remote work resume",
+    "work from home resume examples",
+    "remote job resume template",
+    "digital nomad resume maker",
+    "async skills resume builder",
+    "remote collaboration resume service"
+  ]
+}

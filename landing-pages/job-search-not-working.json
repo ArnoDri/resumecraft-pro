@@ -1,0 +1,98 @@
+{
+  "pageType": "problemSolution",
+  "slug": "job-search-not-working",
+  "title": "Job Search Not Working? Try This Instead | ResumeCraft Pro",
+  "metaDescription": "When traditional job search fails, AI-powered resumes succeed. Stop wasting time on dead-end applications. Get interviews with our proven method. Try free today!",
+  "heroHeadline": "When Your Job Search Isn't Working",
+  "heroSubheadline": "The traditional approach is broken. Here's what actually gets you hired.",
+  "problem": {
+    "title": "Everything You're Doing Is Wrong",
+    "description": "You're following all the advice. Networking, applying daily, customizing cover letters. But your job search still isn't working.",
+    "painPoints": [
+      "Doing everything 'right' but getting no results",
+      "Spending 40+ hours per week on applications with zero interviews",
+      "Questioning if you're even employable anymore",
+      "Watching less qualified people get jobs easily",
+      "Running out of money and motivation",
+      "Wondering if you should just give up"
+    ]
+  },
+  "solution": {
+    "title": "The AI-Powered Job Search Strategy",
+    "description": "Stop playing by broken rules. Our AI reverses the job search game - instead of you chasing jobs, make recruiters chase you.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Audit Your Current Approach",
+        "description": "AI identifies exactly what's failing in your current strategy"
+      },
+      {
+        "step": 2,
+        "title": "Resume Transformation",
+        "description": "Create a resume that bypasses filters and impresses instantly"
+      },
+      {
+        "step": 3,
+        "title": "Smart Application Strategy",
+        "description": "Apply to fewer jobs but with much higher success rates"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "title": "Stop Wasting Time",
+      "description": "Apply to 10 jobs and get 5 interviews instead of 100 jobs and 0 interviews",
+      "icon": "clock"
+    },
+    {
+      "title": "Beat the System",
+      "description": "Learn how to work with ATS systems instead of against them",
+      "icon": "robot"
+    },
+    {
+      "title": "Recruiter Magnet",
+      "description": "Make your resume so compelling that recruiters reach out to you",
+      "icon": "magnet"
+    },
+    {
+      "title": "Psychological Relief",
+      "description": "End the stress and anxiety of job searching with a proven method",
+      "icon": "brain"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "85%", "label": "Strategy Success Rate" },
+      { "value": "10x", "label": "Higher Application Success" },
+      { "value": "95%", "label": "Would Recommend" }
+    ],
+    "testimonial": {
+      "quote": "I was about to give up after 8 months of failed job searching. ResumeCraft Pro showed me why everything I was doing was wrong. Got interviews in the first week.",
+      "author": "Amanda R.",
+      "role": "HR Specialist"
+    }
+  },
+  "primaryCTA": {
+    "text": "Fix My Job Search Strategy",
+    "href": "/sign-up?problem=job-search-failing"
+  },
+  "secondaryCTA": {
+    "text": "Free Strategy Analysis",
+    "href": "#strategy-analysis"
+  },
+  "faq": [
+    {
+      "question": "Why isn't my job search working?",
+      "answer": "Most job searches fail because resumes get filtered out by ATS systems before reaching human eyes. Our AI optimizes your resume to pass these automated filters."
+    },
+    {
+      "question": "How quickly will I see improvement in my job search?",
+      "answer": "Most users see increased interview responses within the first week of using our optimized resumes and strategy."
+    },
+    {
+      "question": "What if I've been unemployed for months?",
+      "answer": "Our AI has helped people unemployed for 6+ months land great jobs. It's never too late to fix your approach and start getting results."
+    }
+  ],
+  "keywords": ["job search not working", "failed job search", "job search strategy", "ai resume builder", "resume optimization", "get interviews"]
+}

@@ -1,0 +1,79 @@
+{
+  "pageType": "industry",
+  "slug": "medical-resume-templates",
+  "title": "Medical Resume Templates - Doctors & Healthcare Executives | ResumeCraft Pro",
+  "metaDescription": "Professional medical resume templates for doctors, physicians, and healthcare executives. Showcase clinical expertise, research, and medical achievements.",
+  "heroHeadline": "AI Resume Builder for Medical Professionals & Physicians",
+  "heroSubheadline": "Create prestigious medical resumes that highlight your clinical expertise, research achievements, and healthcare leadership experience.",
+  "targetAudience": "Doctors, Physicians, Medical Executives",
+  "industrySpecificBenefits": [
+    {
+      "title": "Medical Specialization Showcase",
+      "description": "Highlight your medical specialization, fellowships, and clinical expertise with professional healthcare terminology."
+    },
+    {
+      "title": "Research & Publication Integration",
+      "description": "Showcase your medical research, publications, conference presentations, and academic contributions."
+    },
+    {
+      "title": "Patient Care Outcomes",
+      "description": "Quantify your clinical achievements, patient outcomes, and quality improvement initiatives in healthcare."
+    },
+    {
+      "title": "Medical Licensure & Credentials",
+      "description": "Properly display your medical licenses, board certifications, and healthcare credentials."
+    }
+  ],
+  "keyFeatures": [
+    "Medical residency formatting",
+    "Clinical research publications",
+    "Hospital department leadership",
+    "Patient care metrics",
+    "Medical teaching experience",
+    "Healthcare policy contributions"
+  ],
+  "caseStudy": {
+    "company": "Cardiologist at Leading Medical Center",
+    "result": "Showcased research publications and clinical outcomes, received multiple faculty offers",
+    "metric": "5 university hospital interviews"
+  },
+  "socialProof": {
+    "stats": [
+      { "value": "7,500+", "label": "Medical Professional Resumes" },
+      { "value": "91%", "label": "Medical Institution Success" },
+      { "value": "4.9/5", "label": "Medical Professional Rating" }
+    ],
+    "testimonial": {
+      "quote": "The AI helped me structure my complex medical experience and research into a compelling narrative. My department chair was impressed with the professional presentation!",
+      "author": "Dr. Robert Chang",
+      "role": "Physician & Researcher"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How does it handle medical publications?",
+      "answer": "Our AI formats medical publications using proper citation styles, highlights impact factors, and positions research strategically for academic and clinical positions."
+    },
+    {
+      "question": "Can it showcase clinical trials and research?",
+      "answer": "Yes. The templates include sections for clinical trials, research grants, NIH funding, and other medical research achievements with proper healthcare terminology."
+    },
+    {
+      "question": "Is it suitable for medical residents and fellows?",
+      "answer": "Absolutely. We help medical residents and fellows highlight their training, clinical rotations, research projects, and academic achievements effectively."
+    },
+    {
+      "question": "How does it handle medical specializations?",
+      "answer": "Our AI recognizes and properly formats specializations in cardiology, neurology, oncology, pediatrics, surgery, and other medical fields with relevant terminology."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Create Medical Professional Resume",
+    "href": "/sign-up?industry=medical"
+  },
+  "secondaryCTA": {
+    "text": "View Medical Resume Examples",
+    "href": "#examples"
+  },
+  "keywords": ["medical resume templates", "doctor resume builder", "physician resume ai", "healthcare executive resume", "medical professional resume generator"]
+}

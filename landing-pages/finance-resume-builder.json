@@ -1,0 +1,79 @@
+{
+  "pageType": "industry",
+  "slug": "finance-resume-builder",
+  "title": "Finance Resume Builder - Banking & Investment Professionals | ResumeCraft Pro",
+  "metaDescription": "Create professional finance resumes for banking, investment, and financial professionals. Showcase financial analysis, modeling, and risk management expertise.",
+  "heroHeadline": "AI Resume Builder for Finance & Banking Professionals",
+  "heroSubheadline": "Build compelling finance resumes that highlight your analytical skills, financial modeling expertise, and quantitative achievements.",
+  "targetAudience": "Finance Professionals, Bankers, Investment Analysts",
+  "industrySpecificBenefits": [
+    {
+      "title": "Financial Metrics Quantification",
+      "description": "Showcase your ROI achievements, portfolio performance, revenue growth, and cost optimization in measurable terms."
+    },
+    {
+      "title": "Risk Management Highlights",
+      "description": "Emphasize your risk assessment, compliance achievements, and financial control implementations."
+    },
+    {
+      "title": "Investment Analysis Showcase",
+      "description": "Present your investment research, market analysis, and financial modeling expertise professionally."
+    },
+    {
+      "title": "Certification Optimization",
+      "description": "Properly display CFA, CPA, and other financial certifications with strategic positioning."
+    }
+  ],
+  "keyFeatures": [
+    "Financial modeling project descriptions",
+    "Portfolio performance metrics",
+    "M&A deal experience highlighting",
+    "Financial audit achievements",
+    "Budget management successes",
+    "Trading strategy optimization"
+  ],
+  "caseStudy": {
+    "company": "Investment Banking Analyst",
+    "result": "Quantified deal value contributions and analytical achievements, received 4 bulge bracket offers",
+    "metric": "$50M+ deal experience highlighted"
+  },
+  "socialProof": {
+    "stats": [
+      { "value": "11,000+", "label": "Finance Professional Resumes" },
+      { "value": "90%", "label": "Financial ATS Success" },
+      { "value": "4.8/5", "label": "Finance Professional Rating" }
+    ],
+    "testimonial": {
+      "quote": "The AI helped me quantify my M&A deals and financial modeling achievements. Recruiters specifically mentioned how impressed they were with the measurable results on my resume!",
+      "author": "James Richardson",
+      "role": "Senior Financial Analyst"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How does it optimize financial achievements?",
+      "answer": "Our AI helps you translate complex financial activities into measurable metrics like ROI, cost savings, revenue growth, and portfolio performance that recruiters understand."
+    },
+    {
+      "question": "Can it handle different finance specializations?",
+      "answer": "Yes. We have templates for investment banking, corporate finance, wealth management, risk management, and other finance specializations with relevant terminology."
+    },
+    {
+      "question": "How does it showcase financial modeling?",
+      "answer": "The templates highlight your financial modeling expertise, valuation techniques, and analytical methodologies with proper financial industry terminology."
+    },
+    {
+      "question": "Is it good for entry-level finance roles?",
+      "answer": "Absolutely. We help entry-level finance professionals highlight internships, academic projects, relevant coursework, and financial certifications effectively."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Create Finance Professional Resume",
+    "href": "/sign-up?industry=finance"
+  },
+  "secondaryCTA": {
+    "text": "View Finance Resume Examples",
+    "href": "#examples"
+  },
+  "keywords": ["finance resume builder", "investment banking resume template", "financial analyst resume ai", "cpa resume generator", "banking resume optimizer"]
+}

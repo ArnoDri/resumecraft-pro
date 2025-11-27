@@ -1,0 +1,79 @@
+{
+  "pageType": "industry",
+  "slug": "nurse-resume-builder",
+  "title": "Nurse Resume Builder - RN, BSN & Healthcare Professionals | ResumeCraft Pro",
+  "metaDescription": "Create professional nursing resumes with AI optimization. Showcase clinical skills, patient care achievements, and certifications. Stand out to top hospitals.",
+  "heroHeadline": "AI Resume Builder for Nurses & Healthcare Professionals",
+  "heroSubheadline": "Build compelling nursing resumes that highlight your clinical expertise, patient care achievements, and specialized skills.",
+  "targetAudience": "Registered Nurses, BSNs, Healthcare Professionals",
+  "industrySpecificBenefits": [
+    {
+      "title": "Clinical Skills Showcase",
+      "description": "Highlight your specialized nursing skills, certifications, and clinical competencies with professional formatting."
+    },
+    {
+      "title": "Patient Care Metrics",
+      "description": "Quantify your patient care achievements, recovery rates, and quality improvement initiatives."
+    },
+    {
+      "title": "License & Certification Highlighting",
+      "description": "Properly display your RN license, BSN degree, and specialized nursing certifications."
+    },
+    {
+      "title": "Healthcare Facility Experience",
+      "description": "Showcase your experience across hospitals, clinics, and specialized healthcare settings."
+    }
+  ],
+  "keyFeatures": [
+    "Nursing specialization templates",
+    "Clinical rotation descriptions",
+    "Patient care outcome metrics",
+    "Healthcare compliance achievements",
+    "Training and supervision experience",
+    "Medical emergency response highlights"
+  ],
+  "caseStudy": {
+    "company": "Registered Nurse at Top Hospital",
+    "result": "Showcased patient care quality improvements, landed job at preferred specialty unit",
+    "metric": "Interview callback rate 70%"
+  },
+  "socialProof": {
+    "stats": [
+      { "value": "18,000+", "label": "Nurse Resumes Created" },
+      { "value": "94%", "label": "Healthcare ATS Success" },
+      { "value": "4.8/5", "label": "Nurse Rating" }
+    ],
+    "testimonial": {
+      "quote": "The AI helped me present my patient care metrics and clinical achievements professionally. Got interviews at 3 top hospitals in my specialty area!",
+      "author": "Jennifer Williams",
+      "role": "Registered Nurse (BSN)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How does it optimize nursing clinical skills?",
+      "answer": "Our AI analyzes nursing job descriptions to identify the most in-demand clinical skills and helps you position your expertise prominently with proper medical terminology."
+    },
+    {
+      "question": "Can it handle different nursing specialties?",
+      "answer": "Yes. We have specialized templates for ICU, ER, OR, pediatric, psychiatric, geriatric, oncology, and other nursing specialties with relevant skill highlights."
+    },
+    {
+      "question": "How does it showcase patient care achievements?",
+      "answer": "The AI helps you quantify patient outcomes, quality improvement initiatives, patient satisfaction scores, and clinical excellence awards in meaningful ways."
+    },
+    {
+      "question": "Is it suitable for new nursing graduates?",
+      "answer": "Absolutely. We help new graduates highlight clinical rotations, nursing school achievements, certifications, and relevant healthcare experience effectively."
+    }
+  ],
+  "primaryCTA": {
+    "text": "Build Your Nursing Resume",
+    "href": "/sign-up?industry=nursing"
+  },
+  "secondaryCTA": {
+    "text": "View Nurse Resume Examples",
+    "href": "#examples"
+  },
+  "keywords": ["nurse resume builder", "registered nurse resume template", "bsn resume ai", "healthcare professional resume", "nursing resume generator"]
+}

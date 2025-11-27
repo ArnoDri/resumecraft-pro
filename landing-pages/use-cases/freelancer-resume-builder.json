@@ -1,0 +1,119 @@
+{
+  "pageType": "useCase",
+  "slug": "freelancer-resume-builder",
+  "title": "Freelancer Resume Builder - Win More Clients | ResumeCraft Pro",
+  "metaDescription": "Freelancer? Build a resume that wins clients! Our AI showcases your portfolio, client success stories, and diverse skills. Attract better clients and projects today!",
+  "heroHeadline": "Your Freelance Business, Professionally Presented",
+  "heroSubheadline": "AI-powered resume builder that transforms your freelance experience into compelling client-winning narratives",
+  "targetAudience": "Freelancers & Independent Contractors",
+  "painPoints": [
+    "Gig work doesn't look professional",
+    "Client success stories hard to showcase",
+    "Diverse skills seem unfocused",
+    "Self-employment gaps look negative",
+    "Portfolio integration is confusing"
+  ],
+  "solutions": [
+    {
+      "pain": "Gig work doesn't look professional",
+      "solution": "AI frames your freelance work as strategic business ownership and expertise development"
+    },
+    {
+      "pain": "Client success stories hard to showcase",
+      "solution": "AI transforms client feedback and project outcomes into measurable business impact"
+    },
+    {
+      "pain": "Diverse skills seem unfocused",
+      "solution": "AI connects your varied skills into a cohesive value proposition for target clients"
+    }
+  ],
+  "primaryCTA": {
+    "text": "Create Freelancer Resume",
+    "href": "/sign-up?use-case=freelancer"
+  },
+  "secondaryCTA": {
+    "text": "View Freelancer Examples",
+    "href": "#examples"
+  },
+  "benefits": [
+    {
+      "title": "Business Owner Framing",
+      "description": "AI presents your freelance work as strategic business ownership and entrepreneurship",
+      "icon": "briefcase"
+    },
+    {
+      "title": "Client Success Showcase",
+      "description": "Transforms client testimonials and project results into compelling success stories",
+      "icon": "star"
+    },
+    {
+      "title": "Diverse Expertise Integration",
+      "description": "Connects your varied skills into a unified service offering for target markets",
+      "icon": "layers"
+    },
+    {
+      "title": "Portfolio Integration",
+      "description": "Seamlessly links to your portfolio, website, and client work samples",
+      "icon": "link"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "6,000+", "label": "Freelancers Helped" },
+      { "value": "82%", "label": "Client Acquisition Rate" },
+      { "value": "4.8/5", "label": "Freelancer Rating" },
+      { "value": "45%", "label": "Income Increase" }
+    ],
+    "testimonial": {
+      "quote": "My freelance work looked scattered and unprofessional. ResumeCraft Pro helped me package my diverse skills and client successes. Landed 3 new premium clients in the first month!",
+      "author": "Jordan Taylor",
+      "role": "Freelance Web Designer"
+    }
+  },
+  "features": [
+    "Client success quantification",
+    "Service package creation",
+    "Business metrics showcase",
+    "Portfolio integration strategy",
+    "Industry expertise demonstration",
+    "Self-employment optimization"
+  ],
+  "faq": [
+    {
+      "question": "How do you make freelance work look professional?",
+      "answer": "Our AI frames your freelance experience as business ownership, highlighting client satisfaction, project management skills, and revenue generation capabilities."
+    },
+    {
+      "question": "What if I work in multiple industries?",
+      "answer": "The AI helps you create a cohesive narrative around your transferable skills and expertise, positioning you as a versatile specialist rather than unfocused generalist."
+    },
+    {
+      "question": "Should I include client names or keep them anonymous?",
+      "answer": "Our AI helps you strategically decide which clients to name (with permission) and how to reference confidential work to build credibility without breaking NDAs."
+    },
+    {
+      "question": "How do you handle income gaps between freelance projects?",
+      "answer": "The AI presents these as business development, marketing, or skill-building periods rather than unemployment, highlighting continuous professional growth."
+    },
+    {
+      "question": "Can you help me target specific types of clients?",
+      "answer": "Yes! Our AI can create different versions of your resume targeting enterprise clients, startups, agencies, or specific industries where you want more business."
+    }
+  ],
+  "keywords": [
+    "freelancer resume builder",
+    "freelance resume maker",
+    "independent contractor resume generator",
+    "client acquisition resume service",
+    "freelance business resume builder",
+    "self-employed resume maker"
+  ],
+  "targetKeywords": [
+    "how to write freelancer resume",
+    "freelance portfolio resume template",
+    "independent contractor resume examples",
+    "self-employment resume builder online",
+    "freelance business resume service",
+    "client acquisition resume maker"
+  ]
+}

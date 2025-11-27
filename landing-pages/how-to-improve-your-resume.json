@@ -1,0 +1,97 @@
+{
+  "pageType": "problemSolution",
+  "slug": "how-to-improve-your-resume",
+  "title": "How to Improve Your Resume in 10 Minutes | ResumeCraft Pro",
+  "metaDescription": "Transform your resume from good to great in minutes. AI-powered improvements that recruiters love. Better results, guaranteed. Start improving free today!",
+  "heroHeadline": "How to Improve Your Resume Fast",
+  "heroSubheadline": "Stop guessing. Let AI show you exactly what to improve and how.",
+  "problem": {
+    "title": "Your Resume Could Be So Much Better",
+    "description": "You know your resume isn't perfect. You're missing opportunities. But you don't know exactly what to improve or how to fix it.",
+    "painPoints": [
+      "Uncertain which sections need improvement",
+      "Struggling to write compelling achievement statements",
+      "Not sure which keywords to include",
+      "Resume looks basic compared to competitors",
+      "No clear strategy for resume improvement"
+    ]
+  },
+  "solution": {
+    "title": "AI Gives You a Step-by-Step Improvement Plan",
+    "description": "Our AI analyzes your resume against thousands of successful examples and tells you exactly what to improve and how.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Resume Assessment",
+        "description": "AI scores your resume on 20 key improvement areas"
+      },
+      {
+        "step": 2,
+        "title": "Priority Recommendations",
+        "description": "Get the most impactful changes ranked by importance"
+      },
+      {
+        "step": 3,
+        "title": "One-Click Improvements",
+        "description": "Apply AI-generated enhancements instantly"
+      }
+    ]
+  },
+  "benefits": [
+    {
+      "title": "Expert Guidance",
+      "description": "Get advice from AI trained on 100,000+ successful resumes",
+      "icon": "graduation-cap"
+    },
+    {
+      "title": "Measurable Improvement",
+      "description": "Track your resume score from 0 to 100+ with clear benchmarks",
+      "icon": "trending-up"
+    },
+    {
+      "title": "Industry-Specific Tips",
+      "description": "Tailored improvements for your specific career field",
+      "icon": "briefcase"
+    },
+    {
+      "title": "Continuous Learning",
+      "description": "Learn why each change matters for future resume writing",
+      "icon": "lightbulb"
+    }
+  ],
+  "socialProof": {
+    "stats": [
+      { "value": "45%", "label": "Average Score Improvement" },
+      { "value": "92%", "label": "User Satisfaction Rate" },
+      { "value": "3x", "label": "More Callbacks" }
+    ],
+    "testimonial": {
+      "quote": "My resume score went from 62 to 94 in just 10 minutes. The AI showed me exactly what was missing and how to fix it. Best investment ever.",
+      "author": "David K.",
+      "role": "Sales Executive"
+    }
+  },
+  "primaryCTA": {
+    "text": "Improve My Resume Now",
+    "href": "/sign-up?problem=improve-resume"
+  },
+  "secondaryCTA": {
+    "text": "Free Resume Score Check",
+    "href": "#score-check"
+  },
+  "faq": [
+    {
+      "question": "What areas of my resume can be improved?",
+      "answer": "Our AI improves formatting, keyword usage, achievement statements, skills section, summary, work experience descriptions, and overall impact."
+    },
+    {
+      "question": "How long does it take to see improvements?",
+      "answer": "The AI analysis takes seconds, and most improvements can be applied in under 10 minutes. You'll see your resume score increase immediately."
+    },
+    {
+      "question": "Will the improvements work for my industry?",
+      "answer": "Yes, our AI is trained on successful resumes across all industries and tailors improvements to your specific career field and target roles."
+    }
+  ],
+  "keywords": ["how to improve resume", "resume improvement tips", "better resume", "ai resume builder", "resume enhancement", "professional resume help"]
+}
